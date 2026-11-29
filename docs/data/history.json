@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:25:53.814Z",
+  "generatedAt": "2026-11-29T03:07:41.397Z",
   "retentionDays": 30,
   "days": [
     "2026-11-29",
@@ -373,6 +373,20 @@
       "snapshotDate": "2026-11-29"
     },
     {
+      "id": "2495ad2c09ea",
+      "title": "조정식, 미래대응기금법 등 예산부수법안 49건 지정…\"12월 2일까지 처리해 달라\"",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904742",
+      "source": "뉴스웍스",
+      "kind": "domestic",
+      "publishedAt": "2026-11-27T07:52:00.000Z",
+      "description": "[뉴스웍스=원성훈 기자] 조정식 국회의장은 27일 미래대응기금 설치법과 지방교육재정교부금법 개정안 등 49건을 '2027년도 세입예산안 부수 법률안'으로 지정했다. 조 의장은 이를 재정경제기획위원회와 교육위원회 등 6개 소관 상임위원회와 법제사법위원회에 통지했다. 정부 제출 법안이 18건, 여야 의원 발의 법안이 31건이다. 정부 제출 법안에는 ...",
+      "category": "재정·법령",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 84,
+      "snapshotDate": "2026-11-29"
+    },
+    {
       "id": "c7bb9fcfdc6b",
       "title": "대전시교육청, 충청권 교육감 정책협의회서 AI 보안 공동 대응 제안",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxQnBmTnV3UjcxdWp4SUtVTm9XT05GN2kwb1g0ZTdoSHZwQS0tRWxxT1dVNnVwT3U0dEM2MTNFZjVrTkE5QjdXakVXZTZJN25xMHNvYm53aVQtV0xpcldGa0Zoak5GeVVHc1R5NkdtbE9RN1HSAXdBVV95cUxQUGhHT1ZKMWxiR29zb3RtMkJtUDFMX18zWFk4U015Q1FrLWdhXzF3clpJWlR0RU0tTFJiQWhSSFRkOUcySU10UGR5RklKMHBUS3hfazlDZldSb0hQekc5QVNmeTc1ejJEd0RNblFqZklDSEhxa3VoOA?oc=5",
@@ -538,6 +552,20 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 66,
+      "snapshotDate": "2026-11-29"
+    },
+    {
+      "id": "7c6bb37c4438",
+      "title": "경북교육청, 서․논술형 평가 확대 앞두고 학교 현장 의견 수렴",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVVXpIS3U3enk2RUhDTHJraW1ud0JaLVlzZDFlOWhRVHo1cE5Yem9FREVGb1lPTkRFZzdIRlBqYUFsMHhsanFHdDBvaEY2Z184VXJvMDZ1VVBCUzhpeUZlTHF3?oc=5",
+      "source": "누리일보",
+      "kind": "domestic",
+      "publishedAt": "2026-11-27T01:10:18.000Z",
+      "description": "경북교육청, 서․논술형 평가 확대 앞두고 학교 현장 의견 수렴 누리일보",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 57,
+      "score": 69,
       "snapshotDate": "2026-11-29"
     },
     {
@@ -791,6 +819,20 @@
       "snapshotDate": "2026-11-29"
     },
     {
+      "id": "324392f80c05",
+      "title": "충북교육청, 대한민국교육감협의회 총회서 교육 현안 해결 방안 제시",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15OEFGMF96eXVxdDk1SThXTlBiaEtDbVRjcDV0ZnVZUHhrbU1BNlI2T1BpMzVwbHVFSU5zYnZ0LWNJaGdXVndNQXJPSjdTeW93X0xVblZsMmtMZlJFSlFQU1lVY3o?oc=5",
+      "source": "누리일보",
+      "kind": "domestic",
+      "publishedAt": "2026-11-26T09:32:06.000Z",
+      "description": "충북교육청, 대한민국교육감협의회 총회서 교육 현안 해결 방안 제시 누리일보",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 64,
+      "snapshotDate": "2026-11-29"
+    },
+    {
       "id": "0d2f75fbd628",
       "title": "교육부, 수능 시험지 보관기간 '5년' 연장 추진",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Gb3BZMHpacTdnUngxektnUmdaVk45QWprcVJnaE5LeThJcU8zSWQ3cGYwU3NGWk5SekFzcDBzQTl1NE90RS1XNTJZa1dYSDd2MHpFSktEdEhBTG9vYUE1bWpOd0s1QQ?oc=5",
@@ -829,8 +871,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 63,
-      "snapshotDate": "2026-11-29"
+      "score": 73,
+      "snapshotDate": "2026-11-27"
     },
     {
       "id": "b70737f2539b",
@@ -931,6 +973,20 @@
       "snapshotDate": "2026-11-29"
     },
     {
+      "id": "d664fb9c4892",
+      "title": "어린이집 다닌다고 교육권 차별 안 돼…국회서 장애영유아 선행적 유보통합 한목소리",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91-%EB%8B%A4%EB%8B%8C%EB%8B%A4%EA%B3%A0-%EA%B5%90%EC%9C%A1%EA%B6%8C-%EC%B0%A8%EB%B3%84-%EC%95%88-%EB%8F%BC-%EA%B5%AD%ED%9A%8C%EC%84%9C-%EC%9E%A5%EC%95%A0%EC%98%81%EC%9C%A0%EC%95%84-%EC%84%A0%ED%96%89%EC%A0%81-%EC%9C%A0%EB%B3%B4%ED%86%B5%ED%95%A9-%ED%95%9C%EB%AA%A9%EC%86%8C%EB%A6%AC/ar-AA2ihr5a",
+      "source": "아주경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-11-26T03:14:37.000Z",
+      "description": "유치원과 어린이집의 관리체계를 일원화하는 유보통합이 추진되고 있지만 장애영유아는 여전히 다니는 기관에 따라 특수교육과 치료·재정 지원에서 큰 격차를 겪고 있어 ‘선행적 장애영유아 유보통합’이 시급하다는 지적이 국회에서 제기됐다. 더불어민주당 서미화·고민정·이수진 의원과 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 47,
+      "score": 64,
+      "snapshotDate": "2026-11-29"
+    },
+    {
       "id": "61ca8012662e",
       "title": "교육부, 이달 27일 영유아 사교육 정책토론회…\"아이 중심 성장 환경 조성\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54YzdzWDBIWGo2enlNMlExZUI4MEIyMTB6S0VhSE5Xc0YwazZuSTQtdmpQWkxua2pTYno2QlJ6YnZkTnYycmN2dHBmd0ZLNEtiWjUtdkk2RnJyODN5?oc=5",
@@ -942,21 +998,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-11-29"
-    },
-    {
-      "id": "22c2a8d41611",
-      "title": "'유학생 30만 시대' 가이드라인 필요…대교협 대학 담당자 교육",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lUGlOcXBXcnRQd1I0STN4WklCQVB6YTRiWTFzeEZYdU9TZmtkU25QY0pHVFluTk5CNEJ0M1ROQ0xZSkdCc3hhSElJbTBka3pfc2ROTXBsTmwxRDdH?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "description": "'유학생 30만 시대' 가이드라인 필요…대교협 대학 담당자 교육 뉴스핌",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 63,
-      "snapshotDate": "2026-11-29"
+      "snapshotDate": "2026-11-28"
     },
     {
       "id": "2b725534b4b8",
@@ -1129,7 +1171,21 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 57,
-      "score": 63,
+      "score": 73,
+      "snapshotDate": "2026-11-28"
+    },
+    {
+      "id": "c88c222a4ae7",
+      "title": "국회 심사 D-4…오석진 대전교육감, 9.5조 교육재정 공백 저지 총력",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%AD%ED%9A%8C-%EC%8B%AC%EC%82%AC-d-4-%EC%98%A4%EC%84%9D%EC%A7%84-%EB%8C%80%EC%A0%84%EA%B5%90%EC%9C%A1%EA%B0%90-9-5%EC%A1%B0-%EA%B5%90%EC%9C%A1%EC%9E%AC%EC%A0%95-%EA%B3%B5%EB%B0%B1-%EC%A0%80%EC%A7%80-%EC%B4%9D%EB%A0%A5/ar-AA2ifyNL",
+      "source": "뉴스핌 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-11-25T21:01:10.000Z",
+      "description": "[대전=뉴스핌] 김수진 기자 = 오석진 대전시교육감이 지방교육재정교부금법 개정안의 국회 심사 기한을 나흘 앞두고 안정적인 교육재정 확보를 촉구하고 나섰다. 26일 대전시교육청에 따르면 오석진 교육감은 이날 국회 제2정문에서 전국 시·도교육감들과 기자회견을 열고 정부의 지방교육재정교부금 개편안에 대한 우려를 표명하며 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 70,
       "snapshotDate": "2026-11-29"
     },
     {
@@ -1368,20 +1424,6 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 66,
-      "snapshotDate": "2026-11-29"
-    },
-    {
-      "id": "ede006dacc5d",
-      "title": "교육부, 수능 시험지 보관기한 1년 → 5년 추진",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qYk5ya2tnQjJLSDFmNHpVX3FIazNfa1duQ0psNHJ6Rzg4RXB4YnhpQ09BLUU1cDZUUXpyWnBfVlh3ZXVEWUdsWTFLTkZWWWFw?oc=5",
-      "source": "문화일보",
-      "kind": "domestic",
-      "publishedAt": "2026-11-25T03:00:51.000Z",
-      "description": "교육부, 수능 시험지 보관기한 1년 → 5년 추진 문화일보",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 77,
-      "score": 72,
       "snapshotDate": "2026-11-29"
     },
     {
@@ -8330,48 +8372,6 @@
       "policyRelevance": 100,
       "score": 95,
       "snapshotDate": "2026-11-11"
-    },
-    {
-      "id": "1238ba0de242",
-      "title": "[당신의 생각은] ‘학원 선행학습 금지’ 추진… “사교육 과열 방지” vs “교육 선택권 침해”",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjFkeDZsWi14OV9xNGJSRHhISUdKLW81RjhpMGFBNTdrdnVrQnBvd0FaMVMwbXFCMWVwdEo3eWhhdVVKdE1IQjI2TVJTOGJJaEFEWDdCOFZtMnNBS2pfeTQ1TENwR3prUkx4RnVLZ3ZaN1drcVVtdUFNOHNQTUxZSUlHNk1MR2pXN094dmFvblJyVm5HNDFEaTR3M01oZ9IBngFBVV95cUxONjFkeDZsWi14OV9xNGJSRHhISUdKLW81RjhpMGFBNTdrdnVrQnBvd0FaMVMwbXFCMWVwdEo3eWhhdVVKdE1IQjI2TVJTOGJJaEFEWDdCOFZtMnNBS2pfeTQ1TENwR3prUkx4RnVLZ3ZaN1drcVVtdUFNOHNQTUxZSUlHNk1MR2pXN094dmFvblJyVm5HNDFEaTR3M01oZw?oc=5",
-      "source": "Chosunbiz",
-      "kind": "domestic",
-      "publishedAt": "2026-11-07T21:57:00.000Z",
-      "description": "[당신의 생각은] ‘학원 선행학습 금지’ 추진… “사교육 과열 방지” vs “교육 선택권 침해” Chosunbiz",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 52,
-      "snapshotDate": "2026-11-11"
-    },
-    {
-      "id": "48797ec4af1a",
-      "title": "과학 연구상을 수상한 학생들을 위한 장학금 및 입학 기회를 확대하십시오.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmFhNkpEQjZrbWthNlc5bDI5cmRUdnM0aEFLeWlYc2VBa1FqUFduemh2eXlreU8yZTRJdDBwV0Rpd1ZHLUJhUHdoOFNSTGVxNm1SekRTQlJkVUljSDR1SmNBY3dPZm1abTVpNEhhMHdmSll3NXAyQkZ2X1g0ZTFWanZEaS0xMTdGMnFoUXU3WGxsbmlzRTZyVnpjc3FwVklQNXc?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-06T12:08:19.000Z",
-      "description": "과학 연구상을 수상한 학생들을 위한 장학금 및 입학 기회를 확대하십시오. Vietnam.vn",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 52,
-      "score": 56,
-      "snapshotDate": "2026-11-10"
-    },
-    {
-      "id": "54c6de60ec57",
-      "title": "최은희 전 교육부 인재정책실장, 인천시교육청 부교육감 부임…교육정책 추진에 힘 보탠다",
-      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=718031",
-      "source": "뉴스프리존",
-      "kind": "domestic",
-      "publishedAt": "2026-11-06T09:57:00.000Z",
-      "description": "인천광역시교육청이 교육부 주요 보직과 시도교육청 교육행정 경험을 두루 갖춘 최은희 신임 부교육감을 맞이한다. 중앙정부의 교육정책 수립과 현장 행정 경험을 바탕으로 인천교육의 주요 정책을 안정적으로 추진하고 교육 현장과 정책을 연결하는 역할을 맡을 것으로 기대된다.인천광역시교육청은 최은 ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 77,
-      "score": 68,
-      "snapshotDate": "2026-11-10"
     }
   ]
 }
