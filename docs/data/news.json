@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T02:50:41.462Z",
-  "generatedAtKST": "2026-11-30T11:50:39.375+09:00",
+  "generatedAt": "2026-11-30T03:35:01.723Z",
+  "generatedAtKST": "2026-11-30T12:34:59.687+09:00",
   "date": "2026-11-30",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 20,
-    "domesticGoogle": 149,
-    "foreignBing": 23,
-    "foreignGoogle": 185,
-    "carried": 114,
-    "rawUnique": 338,
-    "policyRejected": 257,
+    "domesticBing": 18,
+    "domesticGoogle": 151,
+    "foreignBing": 25,
+    "foreignGoogle": 226,
+    "carried": 179,
+    "rawUnique": 362,
+    "policyRejected": 282,
     "policyKept": 80
   },
   "briefing": [
@@ -150,6 +150,19 @@
       "category": "교원·조직",
       "policyRelevance": 100,
       "score": 95
+    },
+    {
+      "id": "abe4917d078b",
+      "title": "수능 끝나면 난장판되는 교실에…서울교육청, 금융·진로교육 한다",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%88%98%EB%8A%A5-%EB%81%9D%EB%82%98%EB%A9%B4-%EB%82%9C%EC%9E%A5%ED%8C%90%EB%90%98%EB%8A%94-%EA%B5%90%EC%8B%A4%EC%97%90-%EC%84%9C%EC%9A%B8%EA%B5%90%EC%9C%A1%EC%B2%AD-%EA%B8%88%EC%9C%B5-%EC%A7%84%EB%A1%9C%EA%B5%90%EC%9C%A1-%ED%95%9C%EB%8B%A4/ar-AA2ivuJI",
+      "source": "머니투데이 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-11-29T19:00:00.000Z",
+      "description": "서울시교육청이 대학수학능력시험(수능) 이후 고등학교 3학년 학생의 교육 공백을 줄이기 위해 졸업 전까지 미래 설계와 진로 준비에 초점을 맞춘 교육과정을 운영한다고 30일 밝혔다. 교육청은 수능 이후부터 졸업까지 약 2~3개월을 학생들이 대학 진학과 취업, 금융생활 등 성인기로 넘어가기 전 필요한 역량을 기를 수 있는 중요한 시기로 보고 모든 고등학교가 학교 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91
     },
     {
       "id": "975c955340e2",
@@ -334,6 +347,19 @@
       "score": 80
     },
     {
+      "id": "927ab4dece52",
+      "title": "‘무엇’보다 ‘왜’를 묻다…교육부, 질문 중심 수업 우수사례 발표",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YQUpnRWtDQjYyYUVzNUhWTjBWWUNCVUhWOWhzaTZGUC1CalQ0UDdINWVRbXpJbjdXWFEwWlZXSHhZUFBlMFR1OWhpQTBSN0JBMzNIS1JvbGN5a18zeGtNWlI4MHRzNnF1?oc=5",
+      "source": "에듀프레스",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "description": "‘무엇’보다 ‘왜’를 묻다…교육부, 질문 중심 수업 우수사례 발표 에듀프레스",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 78
+    },
+    {
       "id": "b64dec40f63c",
       "title": "[대학 진학 자금] 민간 변동금리로 빌리지 마라!? 고정금리로 원금을 거치할 수 있는 '정부 지원 교육 대출' 현명한 활용 매뉴얼",
       "url": "https://note.com/ma_ko_622/n/nd265ecf0d0e9?hl=ko",
@@ -423,6 +449,32 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76
+    },
+    {
+      "id": "0d0f89e29aec",
+      "title": "도성훈 인천광역시교육감, 제110회 대한민국교육감협의회 총회 개최…주요 교육 현안 논의",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DbXRiOEh0LWU2VV9xa0NEVUt5YVBZbzM3RjhjNUNoaFVRdlV5OEJhRGdxV2pmVmY2bWVaYTF4SHJwMk1JaVRlRnBPSFA3TjVFS18yNE41X1JYenRmejAzUDJRYw?oc=5",
+      "source": "대한민국교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T02:51:16.000Z",
+      "description": "도성훈 인천광역시교육감, 제110회 대한민국교육감협의회 총회 개최…주요 교육 현안 논의 대한민국교육신문",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74
+    },
+    {
+      "id": "c752b9a749f3",
+      "title": "대한민국교육감협의회, “AX 시대, 교육투자 줄일 때 아니라 교육 대전환 준비할 때”",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mZFpERndUMmpUZkMwNTVOMEFHczN6T1dHVUYwZUVVSERGQUNsNW5PYkJVYm90YWlYcmVYNzE2ZG5Nb1FnZlAwWnl5VXRLZzQ0OWpRT2sybldiTkJRRjBueVdfdw?oc=5",
+      "source": "대한민국교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T02:49:15.000Z",
+      "description": "대한민국교육감협의회, “AX 시대, 교육투자 줄일 때 아니라 교육 대전환 준비할 때” 대한민국교육신문",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74
     },
     {
       "id": "63b896575391",
@@ -688,32 +740,6 @@
       "score": 66
     },
     {
-      "id": "1b3cf3d6483c",
-      "title": "충청권 4개 교육청, AI 교육 협력체계 구축…미래교육 공동 대응",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%B6%A9%EC%B2%AD%EA%B6%8C-4%EA%B0%9C-%EA%B5%90%EC%9C%A1%EC%B2%AD-ai-%EA%B5%90%EC%9C%A1-%ED%98%91%EB%A0%A5%EC%B2%B4%EA%B3%84-%EA%B5%AC%EC%B6%95-%EB%AF%B8%EB%9E%98%EA%B5%90%EC%9C%A1-%EA%B3%B5%EB%8F%99-%EB%8C%80%EC%9D%91/ar-AA2ike5U",
-      "source": "뉴스핌 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T16:25:07.000Z",
-      "description": "[청주=뉴스핌] 백운학 기자 = 충청권 4개 교육청이 인공지능(AI) 교육의 공동 발전을 위해 협력체계를 구축하고 미래교육 정책 연계에 나선다. 27일 충북교육청에 따르면 충북·대전·세종·충남교육청은 이날 청주 오스코에서 열리는 '2026 AI·디지털 기반 교육혁신 수업 박람회(AI-ONE FESTIVAL)'와 연계해 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 65,
-      "score": 66
-    },
-    {
-      "id": "ab1ef2e2469a",
-      "title": "수능 뒤 대학별고사 14곳 진행…스마트기기 부정행위 없어 : 사회",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xX2dEY1dhelRiLWZPREM4NWxFcFNSMVQyU3NvejNUU240WFJPNUt2N1MyVm4wS2luX2lZRkE4TjBKV1V6TEhobEQ1VQ?oc=5",
-      "source": "재경일보",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T02:53:08.000Z",
-      "description": "수능 뒤 대학별고사 14곳 진행…스마트기기 부정행위 없어 : 사회 재경일보",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 65
-    },
-    {
       "id": "0588d0efeba3",
       "title": "교육부, 36개 국립대 청년인턴 성과 공유…내년 운영계획에 반영",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLVI1Xzd6SjMwVUd5OEpNODNPem1wUDN1MVdwMnVEOW5zYmZSbEpRNWtpQVRBS3ZnOVJSR1o2TXctd3dWNmlBWHhKeDhNVnlaWkpmb2dlYW9HYWdz?oc=5",
@@ -805,19 +831,6 @@
       "score": 62
     },
     {
-      "id": "61ca8012662e",
-      "title": "교육부, 이달 27일 영유아 사교육 정책토론회…\"아이 중심 성장 환경 조성\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54YzdzWDBIWGo2enlNMlExZUI4MEIyMTB6S0VhSE5Xc0YwazZuSTQtdmpQWkxua2pTYno2QlJ6YnZkTnYycmN2dHBmd0ZLNEtiWjUtdkk2RnJyODN5?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "description": "교육부, 이달 27일 영유아 사교육 정책토론회…\"아이 중심 성장 환경 조성\" 뉴스핌",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62
-    },
-    {
       "id": "2b5b79bf13cb",
       "title": "인구 규모가 매우 작은 소수 민족 출신 학생들을 위한 교육 지원 정책.",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkRrX0R6b3VkeTFIRDZNZElmRmNjTkduRW1YQnVvUUhIT2hZRWJRQVNQR2JobTQtdEM3RVljRS15eWpKY3ZHanM2OWNEaDhCYmgwM1k5NjFhYVhrQVFqR0hPeTYySzY5a3M2bUYyM19OSElyQ0pRaWR3U19GVlFqYlNDUmhueEJ3ZXJ1elkyUEYwUGlmTEtTNGZQeWg1TUg2NUV4cW5rSHpfQ1l0Mmc?oc=5",
@@ -857,7 +870,7 @@
       "score": 61,
       "originalTitle": "South Korea’s controversial military education reform",
       "titleKo": "논란이 되고 있는 한국의 군사 교육 개혁",
-      "summaryKo": "한국의 논란이 되고 있는 군사 교육 개혁 Defence24.com"
+      "summaryKo": "한국의 논란이 많은 군사 교육 개혁 Defence24.com"
     },
     {
       "id": "250664a455c0",
@@ -873,7 +886,7 @@
       "score": 61,
       "originalTitle": "“Connected Curriculum. Connected School. Authentic Learning”: UNICEF and the Ministry of Education and Research, with support from the European Union, turn the curriculum into meaningful learning experiences for students",
       "titleKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부(Ministry of Education and Research)는 유럽연합의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다.",
-      "summaryKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부는 유럽연합의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다. 유니세프"
+      "summaryKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부(Ministry of Education and Research)는 유럽연합(EU)의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다. 유니세프"
     },
     {
       "id": "7c6bb37c4438",
@@ -954,17 +967,17 @@
       "score": 56
     },
     {
-      "id": "bb0f9245ebc3",
-      "title": "새로운 교육 정책은 2026년 12월부터 시행될 예정입니다.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1lSRFI2Q2E3TDJJQW45WW91VlhqM1pZV19jTE9KcHJXNVoxTXBxM3lwMUE5UjJjNU5qQ3U5X2RzZUkwOG55czlHZFNjSHcyMzRHMkQ3c1JDeExZcXJHQjJYTnVQV2haM0hqUXRaVnViUUh6cF9kMnB2ejNTeF9lSHlfcExkMGhHaTFWMjdhdXY1UHNOTXc?oc=5",
-      "source": "Vietnam.vn",
+      "id": "ab1ef2e2469a",
+      "title": "수능 뒤 대학별고사 14곳 진행…스마트기기 부정행위 없어 : 사회",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xX2dEY1dhelRiLWZPREM4NWxFcFNSMVQyU3NvejNUU240WFJPNUt2N1MyVm4wS2luX2lZRkE4TjBKV1V6TEhobEQ1VQ?oc=5",
+      "source": "재경일보",
       "kind": "domestic",
-      "publishedAt": "2026-11-26T03:22:47.000Z",
-      "description": "새로운 교육 정책은 2026년 12월부터 시행될 예정입니다. Vietnam.vn",
-      "category": "기타",
+      "publishedAt": "2026-11-27T02:53:08.000Z",
+      "description": "수능 뒤 대학별고사 14곳 진행…스마트기기 부정행위 없어 : 사회 재경일보",
+      "category": "입시·사교육",
       "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 56
+      "policyRelevance": 40,
+      "score": 55
     },
     {
       "id": "324392f80c05",
@@ -976,19 +989,6 @@
       "description": "충북교육청, 대한민국교육감협의회 총회서 교육 현안 해결 방안 제시 누리일보",
       "category": "교원·조직",
       "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 54
-    },
-    {
-      "id": "d664fb9c4892",
-      "title": "어린이집 다닌다고 교육권 차별 안 돼…국회서 장애영유아 선행적 유보통합 한목소리",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91-%EB%8B%A4%EB%8B%8C%EB%8B%A4%EA%B3%A0-%EA%B5%90%EC%9C%A1%EA%B6%8C-%EC%B0%A8%EB%B3%84-%EC%95%88-%EB%8F%BC-%EA%B5%AD%ED%9A%8C%EC%84%9C-%EC%9E%A5%EC%95%A0%EC%98%81%EC%9C%A0%EC%95%84-%EC%84%A0%ED%96%89%EC%A0%81-%EC%9C%A0%EB%B3%B4%ED%86%B5%ED%95%A9-%ED%95%9C%EB%AA%A9%EC%86%8C%EB%A6%AC/ar-AA2ihr5a",
-      "source": "아주경제 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T03:14:37.000Z",
-      "description": "유치원과 어린이집의 관리체계를 일원화하는 유보통합이 추진되고 있지만 장애영유아는 여전히 다니는 기관에 따라 특수교육과 치료·재정 지원에서 큰 격차를 겪고 있어 ‘선행적 장애영유아 유보통합’이 시급하다는 지적이 국회에서 제기됐다. 더불어민주당 서미화·고민정·이수진 의원과 ...",
-      "category": "유·초중등",
-      "feedProvider": "bing",
       "policyRelevance": 47,
       "score": 54
     },
@@ -1058,17 +1058,17 @@
       "score": 53
     },
     {
-      "id": "22c2a8d41611",
-      "title": "'유학생 30만 시대' 가이드라인 필요…대교협 대학 담당자 교육",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lUGlOcXBXcnRQd1I0STN4WklCQVB6YTRiWTFzeEZYdU9TZmtkU25QY0pHVFluTk5CNEJ0M1ROQ0xZSkdCc3hhSElJbTBka3pfc2ROTXBsTmwxRDdH?oc=5",
-      "source": "뉴스핌",
+      "id": "706f89e905de",
+      "title": "하노이 법과대학이 \"정책 및 법률における 성별 및 성평등\" 강좌를 개설합니다.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRS1PS0N5VzhwekVvREJzSzVLcE5CWlNldUlSOTZ3Rzh1SVF3UllrT1JYWkxhTUVJbzVsOGhHVVNxcU9hWnFobVhHYWxodnYyUThlOHBwcFRpVDQ5S1dsTFROTnd5WjczdUZ1eUZ2aXBQdTBXLXR1RHpMLUo4LWVzS0VsLUdVLWtBMXlJLTJrWVVRQUIzSjlGT3dMSUhKZ1VhN3RaRGY0ejdvWTVlNkd2blpnc0ZNT0NH?oc=5",
+      "source": "Vietnam.vn",
       "kind": "domestic",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "description": "'유학생 30만 시대' 가이드라인 필요…대교협 대학 담당자 교육 뉴스핌",
+      "publishedAt": "2026-11-26T10:06:02.000Z",
+      "description": "하노이 법과대학이 \"정책 및 법률における 성별 및 성평등\" 강좌를 개설합니다. Vietnam.vn",
       "category": "고등교육",
       "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 53
+      "policyRelevance": 40,
+      "score": 51
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1078,20 +1078,24 @@
     "throughDate": "2026-11-30",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-11-28T15:00:00.000Z",
-    "windowEnd": "2026-11-30T02:50:41.462Z",
+    "windowEnd": "2026-11-30T03:35:01.723Z",
     "itemIds": [
       "436a8f851db8",
       "d145122d1d99",
       "398e19ac7d83",
       "ed04960f70a3",
+      "abe4917d078b",
       "975c955340e2",
       "11698279d21d",
       "6434141ae9df",
       "ec24afde2b18",
+      "927ab4dece52",
       "b64dec40f63c",
       "3192798a67ee",
       "db139ed632bb",
       "68daf855eaef",
+      "0d0f89e29aec",
+      "c752b9a749f3",
       "63b896575391",
       "44645a597499",
       "89059c3fec84",
@@ -1102,22 +1106,22 @@
       "a24ff9b659a6"
     ],
     "stats": {
-      "total": 20,
+      "total": 24,
       "official": 3,
-      "domestic": 15,
+      "domestic": 19,
       "foreign": 2
     },
     "headline": "오늘 아침 교육뉴스는 입시·사교육·AI·디지털·고등교육 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 20건이 확인됐습니다. 교육부는 교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최, 데이터로 읽는 우리 교육 제19호 발간와 2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련 등을 공식 발표했습니다. 국내 언론에서는 수능 없애자고? 위조지폐 나왔다고 화폐 없애는 격 [과학자의 세상읽기]와 교육부, 'APEC 교육 리더스 프로그램' 개최…11개국 서울 집결 등이 주요하게 다뤄졌습니다. 해외에서는 사교육비 — 가구 소득은 감소하지만 학원비는 급증 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·AI·디지털·고등교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 24건이 확인됐습니다. 교육부는 교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최, 데이터로 읽는 우리 교육 제19호 발간와 2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련 등을 공식 발표했습니다. 국내 언론에서는 수능 없애자고? 위조지폐 나왔다고 화폐 없애는 격 [과학자의 세상읽기]와 수능 끝나면 난장판되는 교실에…서울교육청, 금융·진로교육 한다 등이 주요하게 다뤄졌습니다. 해외에서는 사교육비 — 가구 소득은 감소하지만 학원비는 급증 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·AI·디지털·고등교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "입시·사교육",
-        "summary": "수능 없애자고? 위조지폐 나왔다고 화폐 없애는 격 [과학자의 세상읽기] · 무상 AI·SW 교육사업에 5년간 113만명 참여…비수도권 57% · 사교육 의존도 낮추는 EBS 자기주도학습센터-전국 100곳으로 확대",
+        "summary": "수능 없애자고? 위조지폐 나왔다고 화폐 없애는 격 [과학자의 세상읽기] · 수능 끝나면 난장판되는 교실에…서울교육청, 금융·진로교육 한다 · 무상 AI·SW 교육사업에 5년간 113만명 참여…비수도권 57%",
         "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
         "sources": [
           "주간조선",
-          "뉴시스 on MSN",
-          "패트론타임스"
+          "머니투데이 on MSN",
+          "뉴시스 on MSN"
         ]
       },
       {
@@ -1141,11 +1145,11 @@
         ]
       },
       {
-        "title": "유·초중등",
-        "summary": "인구 규모가 매우 작은 소수 민족 출신 학생들을 위한 교육 지원 정책.",
-        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+        "title": "교원·조직",
+        "summary": "도성훈 인천광역시교육감, 제110회 대한민국교육감협의회 총회 개최…주요 교육 현안 논의 · 대한민국교육감협의회, “AX 시대, 교육투자 줄일 때 아니라 교육 대전환 준비할 때”",
+        "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
         "sources": [
-          "Vietnam.vn"
+          "대한민국교육신문"
         ]
       }
     ],

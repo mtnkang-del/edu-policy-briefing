@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:51:11.458Z",
+  "generatedAt": "2026-11-30T03:35:34.263Z",
   "retentionDays": 30,
   "days": [
     "2026-11-30",
@@ -34,6 +34,48 @@
     "2026-11-01"
   ],
   "items": [
+    {
+      "id": "927ab4dece52",
+      "title": "‘무엇’보다 ‘왜’를 묻다…교육부, 질문 중심 수업 우수사례 발표",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YQUpnRWtDQjYyYUVzNUhWTjBWWUNCVUhWOWhzaTZGUC1CalQ0UDdINWVRbXpJbjdXWFEwWlZXSHhZUFBlMFR1OWhpQTBSN0JBMzNIS1JvbGN5a18zeGtNWlI4MHRzNnF1?oc=5",
+      "source": "에듀프레스",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "description": "‘무엇’보다 ‘왜’를 묻다…교육부, 질문 중심 수업 우수사례 발표 에듀프레스",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 78,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "id": "0d0f89e29aec",
+      "title": "도성훈 인천광역시교육감, 제110회 대한민국교육감협의회 총회 개최…주요 교육 현안 논의",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DbXRiOEh0LWU2VV9xa0NEVUt5YVBZbzM3RjhjNUNoaFVRdlV5OEJhRGdxV2pmVmY2bWVaYTF4SHJwMk1JaVRlRnBPSFA3TjVFS18yNE41X1JYenRmejAzUDJRYw?oc=5",
+      "source": "대한민국교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T02:51:16.000Z",
+      "description": "도성훈 인천광역시교육감, 제110회 대한민국교육감협의회 총회 개최…주요 교육 현안 논의 대한민국교육신문",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "id": "c752b9a749f3",
+      "title": "대한민국교육감협의회, “AX 시대, 교육투자 줄일 때 아니라 교육 대전환 준비할 때”",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mZFpERndUMmpUZkMwNTVOMEFHczN6T1dHVUYwZUVVSERGQUNsNW5PYkJVYm90YWlYcmVYNzE2ZG5Nb1FnZlAwWnl5VXRLZzQ0OWpRT2sybldiTkJRRjBueVdfdw?oc=5",
+      "source": "대한민국교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T02:49:15.000Z",
+      "description": "대한민국교육감협의회, “AX 시대, 교육투자 줄일 때 아니라 교육 대전환 준비할 때” 대한민국교육신문",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74,
+      "snapshotDate": "2026-11-30"
+    },
     {
       "id": "44645a597499",
       "title": "아시아·태평양 경제협의체(APEC) 11개국 고위정책가들, 함께 교육의 미래를 논의한다",
@@ -102,6 +144,20 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 73,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "id": "abe4917d078b",
+      "title": "수능 끝나면 난장판되는 교실에…서울교육청, 금융·진로교육 한다",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%88%98%EB%8A%A5-%EB%81%9D%EB%82%98%EB%A9%B4-%EB%82%9C%EC%9E%A5%ED%8C%90%EB%90%98%EB%8A%94-%EA%B5%90%EC%8B%A4%EC%97%90-%EC%84%9C%EC%9A%B8%EA%B5%90%EC%9C%A1%EC%B2%AD-%EA%B8%88%EC%9C%B5-%EC%A7%84%EB%A1%9C%EA%B5%90%EC%9C%A1-%ED%95%9C%EB%8B%A4/ar-AA2ivuJI",
+      "source": "머니투데이 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-11-29T19:00:00.000Z",
+      "description": "서울시교육청이 대학수학능력시험(수능) 이후 고등학교 3학년 학생의 교육 공백을 줄이기 위해 졸업 전까지 미래 설계와 진로 준비에 초점을 맞춘 교육과정을 운영한다고 30일 밝혔다. 교육청은 수능 이후부터 졸업까지 약 2~3개월을 학생들이 대학 진학과 취업, 금융생활 등 성인기로 넘어가기 전 필요한 역량을 기를 수 있는 중요한 시기로 보고 모든 고등학교가 학교 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91,
       "snapshotDate": "2026-11-30"
     },
     {
@@ -285,7 +341,7 @@
       "score": 61,
       "originalTitle": "South Korea’s controversial military education reform",
       "titleKo": "논란이 되고 있는 한국의 군사 교육 개혁",
-      "summaryKo": "한국의 논란이 되고 있는 군사 교육 개혁 Defence24.com",
+      "summaryKo": "한국의 논란이 많은 군사 교육 개혁 Defence24.com",
       "snapshotDate": "2026-11-30"
     },
     {
@@ -442,7 +498,7 @@
       "score": 61,
       "originalTitle": "“Connected Curriculum. Connected School. Authentic Learning”: UNICEF and the Ministry of Education and Research, with support from the European Union, turn the curriculum into meaningful learning experiences for students",
       "titleKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부(Ministry of Education and Research)는 유럽연합의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다.",
-      "summaryKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부는 유럽연합의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다. 유니세프",
+      "summaryKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부(Ministry of Education and Research)는 유럽연합(EU)의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다. 유니세프",
       "snapshotDate": "2026-11-30"
     },
     {
@@ -694,7 +750,7 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 65,
+      "score": 55,
       "snapshotDate": "2026-11-30"
     },
     {
@@ -936,20 +992,6 @@
     {
       "id": "1b3cf3d6483c",
       "title": "충청권 4개 교육청, AI 교육 협력체계 구축…미래교육 공동 대응",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%B6%A9%EC%B2%AD%EA%B6%8C-4%EA%B0%9C-%EA%B5%90%EC%9C%A1%EC%B2%AD-ai-%EA%B5%90%EC%9C%A1-%ED%98%91%EB%A0%A5%EC%B2%B4%EA%B3%84-%EA%B5%AC%EC%B6%95-%EB%AF%B8%EB%9E%98%EA%B5%90%EC%9C%A1-%EA%B3%B5%EB%8F%99-%EB%8C%80%EC%9D%91/ar-AA2ike5U",
-      "source": "뉴스핌 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T16:25:07.000Z",
-      "description": "[청주=뉴스핌] 백운학 기자 = 충청권 4개 교육청이 인공지능(AI) 교육의 공동 발전을 위해 협력체계를 구축하고 미래교육 정책 연계에 나선다. 27일 충북교육청에 따르면 충북·대전·세종·충남교육청은 이날 청주 오스코에서 열리는 '2026 AI·디지털 기반 교육혁신 수업 박람회(AI-ONE FESTIVAL)'와 연계해 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "1b3cf3d6483c",
-      "title": "충청권 4개 교육청, AI 교육 협력체계 구축…미래교육 공동 대응",
       "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%B6%A9%EC%B2%AD%EA%B6%8C-4%EA%B0%9C-%EA%B5%90%EC%9C%A1%EC%B2%AD-ai-%EA%B5%90%EC%9C%A1-%ED%98%91%EB%A0%A5%EC%B2%B4%EA%B3%84-%EA%B5%AC%EC%B6%95-%EB%AF%B8%EB%9E%98%EA%B5%90%EC%9C%A1-%EA%B3%B5%EB%8F%99-%EB%8C%80%EC%9D%91/ar-AA2ike5U",
       "source": "뉴스핌 on MSN",
       "kind": "domestic",
@@ -960,6 +1002,20 @@
       "policyRelevance": 65,
       "score": 76,
       "snapshotDate": "2026-11-29"
+    },
+    {
+      "id": "1b3cf3d6483c",
+      "title": "충청권 4개 교육청, AI 교육 협력체계 구축…미래교육 공동 대응",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%B6%A9%EC%B2%AD%EA%B6%8C-4%EA%B0%9C-%EA%B5%90%EC%9C%A1%EC%B2%AD-ai-%EA%B5%90%EC%9C%A1-%ED%98%91%EB%A0%A5%EC%B2%B4%EA%B3%84-%EA%B5%AC%EC%B6%95-%EB%AF%B8%EB%9E%98%EA%B5%90%EC%9C%A1-%EA%B3%B5%EB%8F%99-%EB%8C%80%EC%9D%91/ar-AA2ike5U",
+      "source": "뉴스핌 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-11-26T16:25:07.000Z",
+      "description": "[청주=뉴스핌] 백운학 기자 = 충청권 4개 교육청이 인공지능(AI) 교육의 공동 발전을 위해 협력체계를 구축하고 미래교육 정책 연계에 나선다. 27일 충북교육청에 따르면 충북·대전·세종·충남교육청은 이날 청주 오스코에서 열리는 '2026 AI·디지털 기반 교육혁신 수업 박람회(AI-ONE FESTIVAL)'와 연계해 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 86,
+      "snapshotDate": "2026-11-27"
     },
     {
       "id": "2b075df18392",
@@ -1000,8 +1056,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 71,
-      "snapshotDate": "2026-11-27"
+      "score": 51,
+      "snapshotDate": "2026-11-30"
     },
     {
       "id": "4aef95fdff75",
@@ -1182,8 +1238,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 42,
-      "score": 56,
-      "snapshotDate": "2026-11-30"
+      "score": 66,
+      "snapshotDate": "2026-11-29"
     },
     {
       "id": "d664fb9c4892",
@@ -1196,8 +1252,8 @@
       "category": "유·초중등",
       "feedProvider": "bing",
       "policyRelevance": 47,
-      "score": 54,
-      "snapshotDate": "2026-11-30"
+      "score": 64,
+      "snapshotDate": "2026-11-29"
     },
     {
       "id": "61ca8012662e",
@@ -1210,22 +1266,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "22c2a8d41611",
-      "title": "'유학생 30만 시대' 가이드라인 필요…대교협 대학 담당자 교육",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lUGlOcXBXcnRQd1I0STN4WklCQVB6YTRiWTFzeEZYdU9TZmtkU25QY0pHVFluTk5CNEJ0M1ROQ0xZSkdCc3hhSElJbTBka3pfc2ROTXBsTmwxRDdH?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "description": "'유학생 30만 시대' 가이드라인 필요…대교협 대학 담당자 교육 뉴스핌",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 53,
-      "snapshotDate": "2026-11-30"
+      "score": 72,
+      "snapshotDate": "2026-11-28"
     },
     {
       "id": "2b725534b4b8",
@@ -8336,48 +8378,6 @@
       "feedProvider": "bing",
       "policyRelevance": 65,
       "score": 66,
-      "snapshotDate": "2026-11-13"
-    },
-    {
-      "id": "c4853af3306d",
-      "title": "한일, AI 교육정책 공유·교육협력 강화",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261109010003082",
-      "source": "아시아투데이",
-      "kind": "domestic",
-      "publishedAt": "2026-11-09T04:00:00.000Z",
-      "description": "한국과 일본이 인공지능(AI) 교육을 비롯한 주요 교육정책을 공유하고 교육 분야 협력을 강화한다.교육부는 일본 문부과학성과 함께 9일부터 11일까지 사흘간 일본 도쿄에서 ‘2026년 한일 교육행정교류 프로그램’을 운영한다고 9일 밝혔다.이번 교류에는 이난영 교육부 국..",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-11-13"
-    },
-    {
-      "id": "d48d48c3a595",
-      "title": "교육부, 일본과 AI 교육정책 교류…日초중학교·도쿄대 방문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SM2ZNSk54WXFMRm5VeWNyUjBGXzBsdFMzT2tMQVY0MEQ3d2lpSXY1UUxybGtrOFFRcU9YTTJCUWUwNWUwVnRwLTVTM0prV2FVcGxzUldCTW1RQQ?oc=5",
-      "source": "뉴스1",
-      "kind": "domestic",
-      "publishedAt": "2026-11-09T03:00:00.000Z",
-      "description": "교육부, 일본과 AI 교육정책 교류…日초중학교·도쿄대 방문 뉴스1",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 71,
-      "snapshotDate": "2026-11-13"
-    },
-    {
-      "id": "77b793dd28c7",
-      "title": "교육부 \"AI 안경, 교육으로 잡아낼 수 있어\"…수능날 \"제출해라\" 안내 방송도",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uaVNHYnM2b0d6S2huSV9Pb3ZvczNxZU5SUHVhNzhwa1pIb3hnWXNJTXhWOG5ac21Vcm9ZRHh6Zm5BSHhOQ3BYdkdKVzJRMldzcE04RnNGTjhXdw?oc=5",
-      "source": "뉴스1",
-      "kind": "domestic",
-      "publishedAt": "2026-11-09T03:00:00.000Z",
-      "description": "교육부 \"AI 안경, 교육으로 잡아낼 수 있어\"…수능날 \"제출해라\" 안내 방송도 뉴스1",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 70,
       "snapshotDate": "2026-11-13"
     }
   ]
