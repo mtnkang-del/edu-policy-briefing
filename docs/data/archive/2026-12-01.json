@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-01T10:04:24.681Z",
-  "generatedAtKST": "2026-12-01T19:04:20.976+09:00",
+  "generatedAt": "2026-12-01T10:59:59.568Z",
+  "generatedAtKST": "2026-12-01T19:59:56.952+09:00",
   "date": "2026-12-01",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 31,
-    "domesticGoogle": 131,
-    "foreignBing": 11,
-    "foreignGoogle": 180,
-    "carried": 70,
-    "rawUnique": 312,
-    "policyRejected": 230,
+    "domesticBing": 29,
+    "domesticGoogle": 164,
+    "foreignBing": 10,
+    "foreignGoogle": 144,
+    "carried": 147,
+    "rawUnique": 330,
+    "policyRejected": 240,
     "policyKept": 80
   },
   "briefing": [
     "2027학년도 대학수학능력시험 이의신청 심사 결과 발표 — 교육부",
     "민관 협력 청소년 디지털 안전망 구축 ‘2026 디지털 세이프 토론회(포럼)’ 개최 — 교육부",
-    "교육의 변화를 이끌 2030청년을 모집합니다! — 교육부",
     "교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최 — 교육부",
-    "학생의 질문이 바꾼 교실, 학생의 질문이 수업이 되다 — 교육부"
+    "학생의 질문이 바꾼 교실, 학생의 질문이 수업이 되다 — 교육부",
+    "초등돌봄 신청, ‘정부24’에서 한 번에! — 교육부"
   ],
   "stats": {
     "total": 80,
-    "official": 9,
-    "domestic": 69,
-    "foreign": 2
+    "official": 8,
+    "domestic": 71,
+    "foreign": 1
   },
   "items": [
     {
@@ -51,18 +51,6 @@
       "publishedAt": "2026-12-01T09:00:00+09:00",
       "description": "교육부 공식 보도자료",
       "category": "AI·디지털",
-      "policyRelevance": 100,
-      "score": 115
-    },
-    {
-      "id": "9a5cc57367de",
-      "title": "교육의 변화를 이끌 2030청년을 모집합니다!",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107918&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-01T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "기타",
       "policyRelevance": 100,
       "score": 115
     },
@@ -125,6 +113,19 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 105
+    },
+    {
+      "id": "f06237e10594",
+      "title": "교육재정 축소 없다?...박홍근 장관 '교육계 주장 정면 반박' 이유",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EC%9E%AC%EC%A0%95-%EC%B6%95%EC%86%8C-%EC%97%86%EB%8B%A4-%EB%B0%95%ED%99%8D%EA%B7%BC-%EC%9E%A5%EA%B4%80-%EA%B5%90%EC%9C%A1%EA%B3%84-%EC%A3%BC%EC%9E%A5-%EC%A0%95%EB%A9%B4-%EB%B0%98%EB%B0%95-%EC%9D%B4%EC%9C%A0/ar-AA2iC6Vq",
+      "source": "뉴스핌 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-01T01:21:35.000Z",
+      "description": "[대전=뉴스핌] 오영균 기자 = 박홍근 기획예산처 장관이 2027년도 정부 예산안의 법정 처리 시한을 하루 앞두고 지방교육재정교부금 개편에 반발하는 교육계의 주장에 정면 반박하고 나서 주목된다. 이는 전국 시도교육감들이 교육재정 확보를 촉구하는 가운데 교부금 개편에 따른 재정 축소 우려를 일축하며 정부안의 당위성을 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
+      "score": 100
     },
     {
       "id": "b4b130becdeb",
@@ -581,6 +582,19 @@
       "score": 76
     },
     {
+      "id": "db139ed632bb",
+      "title": "APEC 11개국 고위정책가들, 서울서 '미래 AI교육' 논의한다",
+      "url": "https://www.yna.co.kr/view/AKR20261127117600530",
+      "source": "연합뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-11-29T01:00:00.000Z",
+      "description": "서울대학교 인공지능 연구원의 교육 인공지능 협력연구센터에 들러 이공계 분야 첨단 연구 현장을 체험하는 일정도 예정돼 있다. 교육부는 이번에 논의된 주요 정책 사례와 시사점을 정책 요약서 (브리프)로 정리해 에이펙 회원국에 공유할 계획이다.",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 76
+    },
+    {
       "id": "68daf855eaef",
       "title": "APEC 교육 리더 한자리에…AI 시대 교육혁신 논의",
       "url": "https://www.msn.com/ko-kr/news/other/apec-%EA%B5%90%EC%9C%A1-%EB%A6%AC%EB%8D%94-%ED%95%9C%EC%9E%90%EB%A6%AC%EC%97%90-ai-%EC%8B%9C%EB%8C%80-%EA%B5%90%EC%9C%A1%ED%98%81%EC%8B%A0-%EB%85%BC%EC%9D%98/ar-AA2is7jX",
@@ -594,17 +608,30 @@
       "score": 76
     },
     {
-      "id": "db139ed632bb",
-      "title": "APEC 11개국 고위정책가들, 서울서 '미래 AI교육' 논의한다",
-      "url": "https://www.yna.co.kr/view/AKR20261127117600530",
-      "source": "연합뉴스",
+      "id": "d3b0ec437423",
+      "title": "[교육트렌드] 누비랩, AI 푸드스캐너 넘어 교육·돌봄 피지컬 AI로 사업 확장 外",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%ED%8A%B8%EB%A0%8C%EB%93%9C-%EB%88%84%EB%B9%84%EB%9E%A9-ai-%ED%91%B8%EB%93%9C%EC%8A%A4%EC%BA%90%EB%84%88-%EB%84%98%EC%96%B4-%EA%B5%90%EC%9C%A1-%EB%8F%8C%EB%B4%84-%ED%94%BC%EC%A7%80%EC%BB%AC-ai%EB%A1%9C-%EC%82%AC%EC%97%85-%ED%99%95%EC%9E%A5-%E5%A4%96/ar-AA2iBqBN",
+      "source": "베이비뉴스 on MSN",
       "kind": "domestic",
-      "publishedAt": "2026-11-29T01:00:00.000Z",
-      "description": "서울대학교 인공지능 연구원의 교육 인공지능 협력연구센터에 들러 이공계 분야 첨단 연구 현장을 체험하는 일정도 예정돼 있다. 교육부는 이번에 논의된 주요 정책 사례와 시사점을 정책 요약서 (브리프)로 정리해 에이펙 회원국에 공유할 계획이다.",
-      "category": "AI·디지털",
+      "publishedAt": "2026-11-30T21:46:02.000Z",
+      "description": "‘교육 트렌드’는 영유아 및 아동을 양육하는 양육자들이 꼭 알아야 할 교육 분야의 주요 이슈를 모아 전하는 기획 코너다. 입시·진로 정책 변화, 학교 현장 소식, 방과후·돌봄 프로그램, 디지털 학습 도구, 교육관련 기업의 동향 등 다양한 교육 관련 소식 중 아이를 ...",
+      "category": "입시·사교육",
       "feedProvider": "bing",
-      "policyRelevance": 65,
-      "score": 76
+      "policyRelevance": 40,
+      "score": 75
+    },
+    {
+      "id": "34297a393908",
+      "title": "제주도교육청·제주대, 특수교육과 신설 협의를 위한 실무 전담팀 구성 추진",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jb0ZqcTRnOElrUHpYRGpHUWZxcmxoc2ZJME5lWjRuSW5XNGFqNEJ1WWxjb0U3RmxiUGZwb2tmLW5lSTNEa0VEZ0pJdFJ1am1RLTVBY1pUekVqd3RT?oc=5",
+      "source": "누리일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-01T05:30:20.000Z",
+      "description": "제주도교육청·제주대, 특수교육과 신설 협의를 위한 실무 전담팀 구성 추진 누리일보",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74
     },
     {
       "id": "c97c31b635d8",
@@ -776,6 +803,32 @@
       "score": 66
     },
     {
+      "id": "e21831096de2",
+      "title": "이 교육 정책들은 2026년 12월부터 시행될 예정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGZ1dGljNGNvYUR1VmxQeF9fVHpGQ3ZGLWl3dk9xOUhlXzFEN2ZVMTBxZExaZjhGWThkV1ZuYVNmYmE4MndKQTczNDVFU3Y5NS0xdTdLaVc3UFVkdWNRN2YzcVdWeXI2bE9RcTdCSjR6TTl3ZzZqTnhsamltbWtYSUJEdVRleGs?oc=5",
+      "source": "Vietnam.vn",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T07:18:35.000Z",
+      "description": "이 교육 정책들은 2026년 12월부터 시행될 예정입니다. Vietnam.vn",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 66
+    },
+    {
+      "id": "d76bf991a362",
+      "title": "12월부터 몇 가지 주목할 만한 정책이 시행될 예정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85TE53YUZRdmoyRDJPck93X1BxNGQ1V01TUnlSX3prNTVFLXg4WTdHVnFKdFFXem5ITXQwczlnN3pPelZjVE9qeUZsR3g5elZIZ1pOaVJ5QTZ1cWZKZmdUMnVSaW1MOHhiOHp6RlF0bWdaSmhKZ3VEOEc1WUZJOGs?oc=5",
+      "source": "Vietnam.vn",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T02:42:31.000Z",
+      "description": "12월부터 몇 가지 주목할 만한 정책이 시행될 예정입니다. Vietnam.vn",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 66
+    },
+    {
       "id": "4f0936f474ad",
       "title": "‘수능 창시자’의 충격 제언 “자격고사 안 되면 폐지해야”",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KMXFwc2VGd0Z0WWtHd0FXX0gta3ZtVXRaVThid1JFM3U3ci0xOE1abnVVOXE5VWlvaU5KYy1hbDJkTk5KQTYtLTc5OC1RX2dIY1c3d3ZR?oc=5",
@@ -826,6 +879,19 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 66
+    },
+    {
+      "id": "0c198b8ea372",
+      "title": "소득 기준·수능 최저 없는 대학의 '다문화 전형', 부모들을 납득시킬 수 있는가",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VaGM0NkZkdkJqNVlyNEh1eDBKN0xhc3YyQmx1c21OWC11ZncxVHBYYzdTQ2l4Qks5aldGd3p2RjJFRy1XLVBoZmhhc0Jzemt1SEl6RnJEVnk4NVFBY0pSb3U1NjVPOXZGRkoxMFp3?oc=5",
+      "source": "맘스커리어",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T05:36:27.000Z",
+      "description": "소득 기준·수능 최저 없는 대학의 '다문화 전형', 부모들을 납득시킬 수 있는가 맘스커리어",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 65
     },
     {
       "id": "3edfd737de88",
@@ -919,6 +985,19 @@
       "score": 62
     },
     {
+      "id": "727c7c37be16",
+      "title": "아시아·태평양 경제협의체 11개국 고위정책가들, 함께 교육의 미래를 논의한다",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXTmNQVEE0T2lIOHJzRGoyb19HbmVBV2piZ0lITUdzNkU4ZWRfN2JBRjBQRHUxZXk2QkZfNU05YWdhOTVsWTZ2d0plc2loUHBIUTJlOFlzRnA2X08yVkJ1Z2ZJTUs3cHBEMENIUE1Vaw?oc=5",
+      "source": "서프라이즈뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-11-29T03:02:20.000Z",
+      "description": "아시아·태평양 경제협의체 11개국 고위정책가들, 함께 교육의 미래를 논의한다 서프라이즈뉴스",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 62
+    },
+    {
       "id": "e02555bafcc3",
       "title": "쩐 탄 만 국회 의장: 우리는 올바른 정책이 효과를 발휘하는 데 시간이 오래 걸리도록 내버려둬서는 안 됩니다.",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWpsMklzaUdOTHFYSWlIX1ZLdWthcnBEUmJybkZrQXdBeDRkbDRLLUdaTTdpNlg5NllteDhVdlFhNmNzWWFxOURwbGt5UVlXbERpNkRtMnEtSXRDMzBfbWdHOU1NcnR3YWl6bVhpMjF2MHNHRlBVZUZoVmZMWk9uYjRlQi05STdnaVB0OWxWdGdIbFJ3YmxyaXhnTTg4VmQtVFlqZmtLZEdqQQ?oc=5",
@@ -926,6 +1005,19 @@
       "kind": "domestic",
       "publishedAt": "2026-11-27T15:24:12.000Z",
       "description": "쩐 탄 만 국회 의장: 우리는 올바른 정책이 효과를 발휘하는 데 시간이 오래 걸리도록 내버려둬서는 안 됩니다. Vietnam.vn",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 62
+    },
+    {
+      "id": "379b900a12d9",
+      "title": "국회의장: 하루 두 번 수업하는 제도를 보충 수업이나 시험 준비 과정으로 전락시키지 마십시오.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3UzNk9RaWl5TFpYN0t6ZzdWMXNmRlgwTmpFS3AtRkg3WkdRckRQTjhlSXBZekVkdjBWX3NreDNxX2NYQ2NvRndqNHZfWUFrYnR0LVctRk9fWXlaYUpEYzJIRks2T0cwaWdPdzN4THNnQmR1VlBJN2pOMTZBQzQtZVdfcmFfdGFfV2tlemE3S0pRcWVxSGRoYVVqNA?oc=5",
+      "source": "Vietnam.vn",
+      "kind": "domestic",
+      "publishedAt": "2026-11-27T14:11:43.000Z",
+      "description": "국회의장: 하루 두 번 수업하는 제도를 보충 수업이나 시험 준비 과정으로 전락시키지 마십시오. Vietnam.vn",
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
@@ -958,32 +1050,6 @@
       "score": 62
     },
     {
-      "id": "2b5b79bf13cb",
-      "title": "인구 규모가 매우 작은 소수 민족 출신 학생들을 위한 교육 지원 정책.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkRrX0R6b3VkeTFIRDZNZElmRmNjTkduRW1YQnVvUUhIT2hZRWJRQVNQR2JobTQtdEM3RVljRS15eWpKY3ZHanM2OWNEaDhCYmgwM1k5NjFhYVhrQVFqR0hPeTYySzY5a3M2bUYyM19OSElyQ0pRaWR3U19GVlFqYlNDUmhueEJ3ZXJ1elkyUEYwUGlmTEtTNGZQeWg1TUg2NUV4cW5rSHpfQ1l0Mmc?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-28T16:32:36.000Z",
-      "description": "인구 규모가 매우 작은 소수 민족 출신 학생들을 위한 교육 지원 정책. Vietnam.vn",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
-      "id": "389f82344731",
-      "title": "호앙민선 장관이 교사 급여 정책에 대해 언급했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmNnb01mNXJfVHJNZ3VSRi1wcEtOd0EzMlM1SVpMWE96WlYyNU9GcXNxTDFOblo5aXVJc1JJNUFyNFlidVBncFZCSHVXdVhpM1RlQmpkSGFROXluRTF0bHZmQmdxWHlRWDFsSDJpeU9VRGtlZkZkYVJyYjVKdGJNRTExdkpxNVF6SkRzNlYwaHB3dnhWVjBFVw?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-28T10:15:13.000Z",
-      "description": "호앙민선 장관이 교사 급여 정책에 대해 언급했습니다. Vietnam.vn",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
       "id": "421c1344e4f5",
       "title": "private education spending — Family Incomes Shrink But Tuition Costs Surge",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzN3cElwbUg4QVdLN2ctVGN1clRIZEI3ZVBhWG9FT2NCQ1NpWjZnejdmY1J5SHVBUnN1X1Z4V1RYTkZDcUd3UVEyNzh6Y2NWcVRxdW1aczJ6MGlKdDk2OTllT3dObkdrYUxsdmktc1JLdk0wenBRWUdZcUdZSC12MmZXa3VmTk1ZQTVLUmZUSk9oY0pHX0dzbUlUYw?oc=5",
@@ -996,76 +1062,8 @@
       "policyRelevance": 44,
       "score": 61,
       "originalTitle": "private education spending — Family Incomes Shrink But Tuition Costs Surge",
-      "titleKo": "사교육비 — 가구 소득은 감소하지만 학원비는 급증",
+      "titleKo": "사교육비 — 가계 소득은 감소하지만 학원비는 급증",
       "summaryKo": "사교육비 — 가계 소득은 줄고 학원비는 급증 The Korea Daily"
-    },
-    {
-      "id": "a24ff9b659a6",
-      "title": "South Korea’s controversial military education reform",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWlROcGx2ZzVEV0x3d0ktR3FCcVB6S2RGZU4xRkp4TjBvS0kwZnFiWDZWa0ZOZFR0Tkw2RmdqVVVMNUpsVjh2NHJaWTRUVVhEZU8ydEZOSVVoSTUtV0s2dzNiWV9LQXRxMmUzZUN5blcwbVBGMHd6Y0FhME9UNmdVSWNpbzgtTWpIZmt0STk3UUpXalE?oc=5",
-      "source": "Defence24.com",
-      "kind": "foreign",
-      "publishedAt": "2026-11-28T18:00:00.000Z",
-      "description": "South Korea’s controversial military education reform Defence24.com",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 44,
-      "score": 61,
-      "originalTitle": "South Korea’s controversial military education reform",
-      "titleKo": "논란이 되고 있는 한국의 군사 교육 개혁",
-      "summaryKo": "한국의 논란이 되고 있는 군사 교육 개혁 Defence24.com"
-    },
-    {
-      "id": "bcfc4ad0191f",
-      "title": "정부, 'AI 시험 부정행위' 스마트안경 탐지 기술 개발…상용화 추진",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sZ2tudVdvRVlCWmx4Nk42LUJKeWpLZmRSMlZKclhBak8xVUpNV2I0cXM1V2g2NmNUYUJMQUNqcFJRRkhJSHU5TndyUkRzdVZYZDRISUR5N3VHdUx4N0liVzNxSV8?oc=5",
-      "source": "https://www.ppss.kr/",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:06:23.000Z",
-      "description": "정부, 'AI 시험 부정행위' 스마트안경 탐지 기술 개발…상용화 추진 https://www.ppss.kr/",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 58
-    },
-    {
-      "id": "5fcf186c2440",
-      "title": "교육부, 대학별고사 스마트기기 부정행위 '0건'...AI 부정행위 대응 강화",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85VUZzUm5XSUdYX2k3ZDladkRyVkZJWkY4WWJsVWtsYmJtLUJFa0ZSWVZhU0VEQlBQejhkcWVDcGNUOENsdi1HekJZX0VPSTVjVy1zRzd0SEJsczNCLVdOWHpxU0g?oc=5",
-      "source": "https://www.ppss.kr/",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:06:23.000Z",
-      "description": "교육부, 대학별고사 스마트기기 부정행위 '0건'...AI 부정행위 대응 강화 https://www.ppss.kr/",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 57
-    },
-    {
-      "id": "3f4928eb8048",
-      "title": "강원특별자치도교육청, 교원 집단상담 프로그램‘마음도 쉼이 필요합니다’운영",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aYko1ZXd3NS1IcU94MHF6aW9kdjhTdjVYZ1ZCY3IzekFPSzFyZTZRVHJObTNGVTFJdG94V3J6c0E0b1lWcUFpNGNEM0NRanRkVUtwZXlmLW5MUTVjeXlfc3hB?oc=5",
-      "source": "누리일보",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T11:30:03.000Z",
-      "description": "강원특별자치도교육청, 교원 집단상담 프로그램‘마음도 쉼이 필요합니다’운영 누리일보",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 57
-    },
-    {
-      "id": "3b803452918f",
-      "title": "충남교육청, 어린이집과 초등학교가 함께 잇는 배움과 성장 지원",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tQTZfb2NQbmRXLTB4VlpGVVB6UGUyLVp5c01FOE1PZ2V3REhudFE5aDdYcTVqQllGX2loZUx5XzBPcEVZNm8xOGc0VkcwcGU5T1hoeG00aEI2WnJu?oc=5",
-      "source": "누리일보",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:30:02.000Z",
-      "description": "충남교육청, 어린이집과 초등학교가 함께 잇는 배움과 성장 지원 누리일보",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 53
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1075,13 +1073,13 @@
     "throughDate": "2026-12-01",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-11-29T15:00:00.000Z",
-    "windowEnd": "2026-12-01T10:04:24.681Z",
+    "windowEnd": "2026-12-01T10:59:59.568Z",
     "itemIds": [
       "5ba2cb660b89",
       "8031fd272e76",
-      "9a5cc57367de",
       "c66c407f856f",
       "7a374c70ee1f",
+      "f06237e10594",
       "b4b130becdeb",
       "b74b4bdfd672",
       "3035e7f8307f",
@@ -1112,6 +1110,8 @@
       "40b57db2a5fa",
       "6dac814116b1",
       "01022d9275dc",
+      "d3b0ec437423",
+      "34297a393908",
       "c97c31b635d8",
       "6f19e6cbbc9c",
       "d0b954d509b5",
@@ -1122,7 +1122,10 @@
       "c132c4c8700d",
       "75ec6a42feda",
       "b5c014bf7f27",
+      "e21831096de2",
+      "d76bf991a362",
       "4f0936f474ad",
+      "0c198b8ea372",
       "3edfd737de88",
       "0d0f89e29aec",
       "c752b9a749f3",
@@ -1131,22 +1134,22 @@
       "89059c3fec84"
     ],
     "stats": {
-      "total": 52,
-      "official": 5,
-      "domestic": 47,
+      "total": 57,
+      "official": 4,
+      "domestic": 53,
       "foreign": 0
     },
     "headline": "오늘 아침 교육뉴스는 교원·조직·입시·사교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 52건이 확인됐습니다. 교육부는 2027학년도 대학수학능력시험 이의신청 심사 결과 발표, 민관 협력 청소년 디지털 안전망 구축 ‘2026 디지털 세이프 토론회(포럼)’ 개최와 교육의 변화를 이끌 2030청년을 모집합니다! 등을 공식 발표했습니다. 국내 언론에서는 법 개정 전부터 재정 압박…대전교육청 미래교육 투자 먹구름와 권순기 경남교육감, 지방교육재정교부금 개편안 7대 문제점 제기…전면 재검토 촉구 등이 주요하게 다뤄졌습니다. 전체적으로는 교원·조직·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 57건이 확인됐습니다. 교육부는 2027학년도 대학수학능력시험 이의신청 심사 결과 발표, 민관 협력 청소년 디지털 안전망 구축 ‘2026 디지털 세이프 토론회(포럼)’ 개최와 학생의 질문이 바꾼 교실, 학생의 질문이 수업이 되다 등을 공식 발표했습니다. 국내 언론에서는 교육재정 축소 없다?...박홍근 장관 '교육계 주장 정면 반박' 이유와 법 개정 전부터 재정 압박…대전교육청 미래교육 투자 먹구름 등이 주요하게 다뤄졌습니다. 전체적으로는 교원·조직·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "교원·조직",
-        "summary": "권순기 경남교육감, 지방교육재정교부금 개편안 7대 문제점 제기…전면 재검토 촉구 · 권순기 경남교육감 \"지방교육재정교부금 개편안 전면 재검토해야\" · 권순기 지방교육재정 특별위원장, ‘지방교육재정교부금 개편안’ 전면 재검토 촉구",
+        "summary": "교육재정 축소 없다?...박홍근 장관 '교육계 주장 정면 반박' 이유 · 권순기 경남교육감, 지방교육재정교부금 개편안 7대 문제점 제기…전면 재검토 촉구 · 권순기 경남교육감 \"지방교육재정교부금 개편안 전면 재검토해야\"",
         "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
         "sources": [
+          "뉴스핌 on MSN",
           "문화뉴스",
-          "아시아경제",
-          "이뉴스투데이"
+          "아시아경제"
         ]
       },
       {
