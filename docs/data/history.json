@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:56:10.991Z",
+  "generatedAt": "2026-12-02T17:39:06.267Z",
   "retentionDays": 30,
   "days": [
     "2026-12-03",
@@ -45,6 +45,20 @@
       "feedProvider": "google",
       "policyRelevance": 47,
       "score": 74,
+      "snapshotDate": "2026-12-03"
+    },
+    {
+      "id": "19527eb4799c",
+      "title": "\"4.3 잃어버린 마을, AI로 디지털 복원하자\"…청년들 정책 제안",
+      "url": "https://www.jejusori.net/news/articleView.html?idxno=508902",
+      "source": "제주의소리",
+      "kind": "domestic",
+      "publishedAt": "2026-12-02T09:31:00.000Z",
+      "description": "제주4.3의 역사적 기억을 이어가기 위해 인공지능(AI) 기술을 활용한 '잃어버린 마을' 복원 등 다양한 정책 아이디어가 제안됐다. 제주대학교 앵커사업단(단장 오욱)은 제주대 총학생회와 함께 지난달 27일부터 28일까지 제주4.3 유적지와 제주대 일원에서 '기억을 잇다, 제주' 청년평화기행을 진행했다고 2일 밝혔다. 제주대 재학생과 외국인 유학생 등 30명 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 75,
       "snapshotDate": "2026-12-03"
     },
     {
@@ -104,6 +118,20 @@
       "snapshotDate": "2026-12-03"
     },
     {
+      "id": "98ec0e74ebcc",
+      "title": "서울 학부모 85% 사교육비 부담…줄인다 응답은 4.6%",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDb291THc5djFXaUk5ZXlDSkVxT2NOSC1QeVRiY3luLXJLX1pQbjdOZVJsVGJnS1VYVmdMWEM3SUx0aUlFdngxNDQ3Snk1aFhaazZYN0xFdEVCSHZ2alBEV1V1QnpCQmJST1NTLQ?oc=5",
+      "source": "www.sideview.co.kr",
+      "kind": "domestic",
+      "publishedAt": "2026-12-02T07:16:52.000Z",
+      "description": "서울 학부모 85% 사교육비 부담…줄인다 응답은 4.6% www.sideview.co.kr",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 71,
+      "snapshotDate": "2026-12-03"
+    },
+    {
       "id": "7e2b83829e5e",
       "title": "“장애인 평생교육, 선택 아닌 권리”…권영선 의정부시의원, 제도적 기반 마련 촉구",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SS2FZS2F4UHUwZWRDSEdxdWh3WlBjdEdUN0hIdnZGRGVRU015YzlGTlh2Q1N4SkZybTZLUUtfZjdUTmc5LURSUVFCOHZzc19adzR5UXVDX3ZRSjJEdjNhVGQ2dG9ya3NQLVVUMkZNSQ?oc=5",
@@ -129,6 +157,20 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 71,
+      "snapshotDate": "2026-12-03"
+    },
+    {
+      "id": "1c960c86ce29",
+      "title": "삼척시 교육혁신 시동…학교 통합·미래캠퍼스 조성",
+      "url": "https://www.kado.net/news/articleView.html?idxno=2088819",
+      "source": "강원도민일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-02T02:21:00.000Z",
+      "description": "삼척시가 지난달 교육부 ‘2027년 교육혁신선도지역’ 선정에 이어 교육발전특구 시범지역 사업과 연계한 맞춤형 교육시스템 구축을 위해 ‘삼척형 K-12 교육체계 완성을 위한 공청회’를 개최해 교육계와 시민들의 관심을 모았다. 시는 2일 강원대 삼척캠퍼스 제5공학관 대강당에서 박상수 삼척시장, 김원학 시의장, 최기원 삼척교육장을 비롯한 사회단체장 등이 참석한 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 47,
+      "score": 74,
       "snapshotDate": "2026-12-03"
     },
     {
@@ -171,6 +213,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 86,
+      "snapshotDate": "2026-12-03"
+    },
+    {
+      "id": "425e0ab6571f",
+      "title": "1만 3333명이 답했다…공교육과 사교육, 시간·공간 점유 경쟁 넘어 해법 모색",
+      "url": "https://www.msn.com/ko-kr/news/other/1%EB%A7%8C-3333%EB%AA%85%EC%9D%B4-%EB%8B%B5%ED%96%88%EB%8B%A4-%EA%B3%B5%EA%B5%90%EC%9C%A1%EA%B3%BC-%EC%82%AC%EA%B5%90%EC%9C%A1-%EC%8B%9C%EA%B0%84-%EA%B3%B5%EA%B0%84-%EC%A0%90%EC%9C%A0-%EA%B2%BD%EC%9F%81-%EB%84%98%EC%96%B4-%ED%95%B4%EB%B2%95-%EB%AA%A8%EC%83%89/ar-AA2iGPtD",
+      "source": "아주경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-02T01:15:04.000Z",
+      "description": "서울시교육청이 학생·학부모·교원 1만 3333명의 목소리를 담은 대규모 인식조사를 바탕으로 사교육 문제의 구조적 해법 모색에 나섰다. 정근식 서울시교육감은 공교육과 사교육이 학생의 시간과 공간을 점유하는 관계를 짚으며, 선행교육 등을 둘러싼 교육 주체 간 인식 차이와 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91,
       "snapshotDate": "2026-12-03"
     },
     {
@@ -254,31 +310,17 @@
       "snapshotDate": "2026-12-03"
     },
     {
-      "id": "19527eb4799c",
-      "title": "\"4.3 잃어버린 마을, AI로 디지털 복원하자\"…청년들 정책 제안",
-      "url": "https://www.jejusori.net/news/articleView.html?idxno=508902",
-      "source": "제주의소리",
+      "id": "a3db4f61d1b5",
+      "title": "의정부시의회 권영선 의원, “장애인 평생교육, 시혜 아닌 권리로 보장해야” 5분 자유발언",
+      "url": "http://www.jonghapnews.com/news/articleView.html?idxno=497495",
+      "source": "경인종합일보",
       "kind": "domestic",
-      "publishedAt": "2026-12-01T19:31:00.000Z",
-      "description": "제주4.3의 역사적 기억을 이어가기 위해 인공지능(AI) 기술을 활용한 '잃어버린 마을' 복원 등 다양한 정책 아이디어가 제안됐다. 제주대학교 앵커사업단(단장 오욱)은 제주대 총학생회와 함께 지난달 27일부터 28일까지 제주4.3 유적지와 제주대 일원에서 '기억을 잇다, 제주' 청년평화기행을 진행했다고 2일 밝혔다. 제주대 재학생과 외국인 유학생 등 30명 ...",
-      "category": "AI·디지털",
+      "publishedAt": "2026-12-01T19:50:00.000Z",
+      "description": "[의정부= 임재신 기자] 의정부시의회 권영선 의원(더불어민주당·장암동·신곡1·2동·자금동)이 장애인의 평생학습권 보장을 위한 의정부시의 선제적인 정책 대응을 촉구했다. 권영선 의원은 12월 1일 열린 의정부시의회 제349회 제2차 정례회 제1차 본회의에서 ‘장애인의 배움이 권리가 되는 도시 의정부를 위하여’를 주제로 5분 자유발언을 하 ...",
+      "category": "지역·평생교육",
       "feedProvider": "bing",
-      "policyRelevance": 40,
-      "score": 75,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "db921b5a91b4",
-      "title": "제주대 특수교육과 신설 본격 논의…제주도교육청·제주대, 실무 전담팀 구성 추진",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbEVSS2ZRQ2ZJWE9BRWMwMHM0UTB4c3hKUUlQaXpHcWxMVGtBUjE0S2xlM3lSeFZxT0xiTGN0YU5Fb19VT1JZdGhuV3JweWRxNXZiU05ubERYRjNkUGZvX3VIbVV4Vk1HenBQZA?oc=5",
-      "source": "뉴스N제주",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T16:06:00.000Z",
-      "description": "제주대 특수교육과 신설 본격 논의…제주도교육청·제주대, 실무 전담팀 구성 추진 뉴스N제주",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 64,
+      "policyRelevance": 65,
+      "score": 82,
       "snapshotDate": "2026-12-03"
     },
     {
@@ -667,8 +709,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 40,
-      "score": 65,
-      "snapshotDate": "2026-12-03"
+      "score": 75,
+      "snapshotDate": "2026-12-01"
     },
     {
       "id": "951bc2539db9",
@@ -962,7 +1004,7 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 65,
-      "snapshotDate": "2026-12-03"
+      "snapshotDate": "2026-12-01"
     },
     {
       "id": "20aacadfeb40",
@@ -1477,8 +1519,8 @@
       "category": "고등교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 67,
-      "snapshotDate": "2026-12-03"
+      "score": 77,
+      "snapshotDate": "2026-12-01"
     },
     {
       "id": "2b5b79bf13cb",
@@ -8329,48 +8371,6 @@
       "policyRelevance": 57,
       "score": 59,
       "snapshotDate": "2026-11-16"
-    },
-    {
-      "id": "a2dcb2850576",
-      "title": "전국 대학 앵커사업단 실무자 한자리에… 정책 이해부터 사업비 정산까지 점검[현장]",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qVHZEaVZ1NWpFUkR5RGJVWWFRSTBvSG4xbl9zRXBKWS1YM0g2SHY5UXBtb0E2NjNzNDN2NExTREF2OFpUNjJJMzV1cm1wX01yaTBKOHV0aGpmNE5BYk5aVXJCUGdHUQ?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-12T05:49:37.000Z",
-      "description": "전국 대학 앵커사업단 실무자 한자리에… 정책 이해부터 사업비 정산까지 점검[현장] 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-11-15"
-    },
-    {
-      "id": "e1f6da80ebe1",
-      "title": "인천시교육청, 초등 교원 200명 읽걷쓰AI 프로젝트수업 연수",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wR0pzWmlGQVlTd0JWNHN3cjVGWVBpdEpDY01ZZUY5V3VTMFc4dW11UVVzZ2VxTWpIQm1ydGFKMW9vUjIxdUxUMzJRQVZpUV9DTmlVSjI2OVhTaXVhOTlQQWdEb3FzQlN5OXlR?oc=5",
-      "source": "한국사회복지저널",
-      "kind": "domestic",
-      "publishedAt": "2026-11-12T05:41:17.000Z",
-      "description": "인천시교육청, 초등 교원 200명 읽걷쓰AI 프로젝트수업 연수 한국사회복지저널",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 61,
-      "snapshotDate": "2026-11-16"
-    },
-    {
-      "id": "d824d4c57e1c",
-      "title": "[광장-윤정현] 국립대 중심의 정책, 지역혁신 창출 돌파구인가?",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95U3dLSzBKbkRJc1RBN1hsUU9QU0ZkVGtJZWt0NHM4WHFzdkQ1YjBWT3FuVGRjcWhXTmlrZkk4aWduc3R1aWE5UEhsTjJQUWNQNndNMTRVbGo0VFZfRU5tdXp3?oc=5",
-      "source": "매일신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-12T05:40:06.000Z",
-      "description": "[광장-윤정현] 국립대 중심의 정책, 지역혁신 창출 돌파구인가? 매일신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-11-15"
     }
   ]
 }
