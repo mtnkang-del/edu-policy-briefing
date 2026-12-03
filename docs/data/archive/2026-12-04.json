@@ -1,35 +1,47 @@
 {
-  "generatedAt": "2026-12-03T21:04:47.621Z",
-  "generatedAtKST": "2026-12-04T06:04:44.865+09:00",
+  "generatedAt": "2026-12-03T21:37:58.831Z",
+  "generatedAtKST": "2026-12-04T06:37:55.452+09:00",
   "date": "2026-12-04",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 29,
-    "domesticGoogle": 169,
-    "foreignBing": 8,
-    "foreignGoogle": 228,
-    "carried": 134,
-    "rawUnique": 408,
-    "policyRejected": 295,
+    "domesticBing": 27,
+    "domesticGoogle": 129,
+    "foreignBing": 9,
+    "foreignGoogle": 212,
+    "carried": 214,
+    "rawUnique": 372,
+    "policyRejected": 253,
     "policyKept": 80
   },
   "briefing": [
+    "국립특수교육원-네이버 커넥트재단, ‘모두를 위한 인공지능’ 특수교육 발표회(세미나) 개최 — 교육부",
     "2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현 — 교육부",
     "아시아태평양 교육협력으로미래인재 양성의 새로운 길 모색 — 교육부",
     "2027학년도 대학수학능력시험 이의신청 심사 결과 발표 — 교육부",
-    "인공지능 시대, 인재를 다시 그리다 2026글로벌인공지능인재양성및교육토론회개최 — 교육부",
-    "지역이 만든 앵커 우수모델 공유, 초광역 협력으로 확산한다 — 교육부"
+    "인공지능 시대, 인재를 다시 그리다 2026글로벌인공지능인재양성및교육토론회개최 — 교육부"
   ],
   "stats": {
     "total": 80,
-    "official": 11,
-    "domestic": 67,
+    "official": 12,
+    "domestic": 66,
     "foreign": 2
   },
   "items": [
+    {
+      "id": "2fb9d8ecb07a",
+      "title": "국립특수교육원-네이버 커넥트재단, ‘모두를 위한 인공지능’ 특수교육 발표회(세미나) 개최",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107982&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-04T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "AI·디지털",
+      "policyRelevance": 100,
+      "score": 119
+    },
     {
       "id": "a42838bce57b",
       "title": "2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현",
@@ -152,9 +164,9 @@
       "score": 96
     },
     {
-      "id": "c66c407f856f",
+      "id": "1fdab261f827",
       "title": "학생의 질문이 바꾼 교실, 학생의 질문이 수업이 되다",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107914&lev=0&m=020402",
+      "url": "https://www.moe.go.kr/boardCnts/listRenew.do?boardID=294&m=020402&page=1&searchType=S&searchStr=%ED%95%99%EC%83%9D%EC%9D%98%20%EC%A7%88%EB%AC%B8%EC%9D%B4%20%EB%B0%94%EA%BE%BC%20%EA%B5%90%EC%8B%A4%2C%20%ED%95%99%EC%83%9D%EC%9D%98%20%EC%A7%88%EB%AC%B8%EC%9D%B4%20%EC%88%98%EC%97%85%EC%9D%B4%20%EB%90%98%EB%8B%A4",
       "source": "교육부",
       "kind": "official",
       "publishedAt": "2026-11-30T09:00:00+09:00",
@@ -187,6 +199,19 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 94
+    },
+    {
+      "id": "6be8502de553",
+      "title": "국립창원대 교육부 '2026년 홍보 우수사례 기관' 선정.. 전국 대학 중 유일",
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=640808",
+      "source": "베리타스알파",
+      "kind": "domestic",
+      "publishedAt": "2026-12-03T02:01:00.000Z",
+      "description": "[베리타스알파=김하연 기자] 국립창원대가 교육부가 3일 발표한 '2026년 홍보 우수사례 기관'에 이름을 올렸다. 전국 대학 가운데서는 국립창원대가 유일하다.국립창원대는 '총장과 학생 크리에이터가 함께 만드는 참여형 정책소통'으로 우수사례에 최종 선정됐다. 교육부는 ▲대학 주요 정책과 ...",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
+      "score": 92
     },
     {
       "id": "8720cf6ed5d9",
@@ -226,6 +251,19 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 90
+    },
+    {
+      "id": "c2c672b6789d",
+      "title": "'충북교육 미래 디자인'…교육정책연구박람회 개막",
+      "url": "https://www.fnnews.com/news/202612030933493601",
+      "source": "파이낸셜뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-03T01:33:00.000Z",
+      "description": "[청주=뉴시스] 김재광 기자 = 충북도교육청 직속기관인 충북교육연구정보원이 주최한 '2026 충북교육정책연구박람회'가 3일 막을 올렸다. '정책연구에서 교실의 변화까지, 충북 교육의 미래를 디자인하다'를 주제로 오는 8일까지 나흘간 열리는 박람회는 연구학교, 교육연구회의 성과를 공유하고 학교 현장 적용 방안 등을 모색하기 위해 마련됐다. 이날 오전 도교육청 ...",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 87
     },
     {
       "id": "b97938301f0b",
@@ -293,6 +331,19 @@
       "score": 86
     },
     {
+      "id": "40805cabcc07",
+      "title": "교육재정 빨간불… 개편안 국회 본회의 직행",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EC%9E%AC%EC%A0%95-%EB%B9%A8%EA%B0%84%EB%B6%88-%EA%B0%9C%ED%8E%B8%EC%95%88-%EA%B5%AD%ED%9A%8C-%EB%B3%B8%ED%9A%8C%EC%9D%98-%EC%A7%81%ED%96%89/ar-AA2iCsFk",
+      "source": "경남신문 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-01T04:22:53.000Z",
+      "description": "내국세 자동 연동제를 폐지하는 정부의 지방교육재정교부금법 개편안이 1일 국회 본회의에 자동 부의되면서 경남 등 전국 교육재정 확보에 비상이 걸렸다. 각 시도교육청은 내국세 연동제를 유지하되 초과 세입을 돌려주는 등 상생안을 내놨지만 정부는 기존안을 고수하고 있다. 교육재정 운명은 2일 국회 본회의로 공이 넘어가게 됐다. 정부는 올해 6월부터 기존 내국세 2 ...",
+      "category": "재정·법령",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
+      "score": 86
+    },
+    {
       "id": "f7fcc599b65a",
       "title": "대전시교육청, 교육부 홍보 우수 사례 선정…장관 표창 수상",
       "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EC%A0%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD-%EA%B5%90%EC%9C%A1%EB%B6%80-%ED%99%8D%EB%B3%B4-%EC%9A%B0%EC%88%98-%EC%82%AC%EB%A1%80-%EC%84%A0%EC%A0%95-%EC%9E%A5%EA%B4%80-%ED%91%9C%EC%B0%BD-%EC%88%98%EC%83%81/ar-AA2iKYlG",
@@ -308,7 +359,7 @@
     {
       "id": "425e0ab6571f",
       "title": "1만 3333명이 답했다…공교육과 사교육, 시간·공간 점유 경쟁 넘어 해법 모색",
-      "url": "https://www.msn.com/ko-kr/news/other/1%EB%A7%8C-3333%EB%AA%85%EC%9D%B4-%EB%8B%B5%ED%96%88%EB%8B%A4-%EA%B3%B5%EA%B5%90%EC%9C%A1%EA%B3%BC-%EC%82%AC%EA%B5%90%EC%9C%A1-%EC%8B%9C%EA%B0%84-%EA%B3%B5%EA%B0%84-%EC%A0%90%EC%9C%A0-%EA%B2%BD%EC%9F%81-%EB%84%98%EC%96%B4-%ED%95%B4%EB%B2%95-%EB%AA%A8%EC%83%89/ar-AA2iGPtD",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/1%EB%A7%8C-3333%EB%AA%85%EC%9D%B4-%EB%8B%B5%ED%96%88%EB%8B%A4-%EA%B3%B5%EA%B5%90%EC%9C%A1%EA%B3%BC-%EC%82%AC%EA%B5%90%EC%9C%A1-%EC%8B%9C%EA%B0%84-%EA%B3%B5%EA%B0%84-%EC%A0%90%EC%9C%A0-%EA%B2%BD%EC%9F%81-%EB%84%98%EC%96%B4-%ED%95%B4%EB%B2%95-%EB%AA%A8%EC%83%89/ar-AA2iGPtD",
       "source": "아주경제 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-02T01:15:04.000Z",
@@ -488,6 +539,19 @@
       "score": 77
     },
     {
+      "id": "155fa73cc626",
+      "title": "서울시교육청, 학생·학부모·교사 사교육 완화 논의",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuWDJvNVQwckhhS0pwcHFqcnFwWjNCMTVhSlptOC1pLXVDNXBNbXQ5eWYtT2lmVE85SFdRZ3dBcmZTTnlrSnlPWjRLSjRtRDloeXhicVBmZkI5YjcxeWY2M1JQM0IzODFuWkdaR0NR?oc=5",
+      "source": "전국매일신문",
+      "kind": "domestic",
+      "publishedAt": "2026-11-30T23:21:36.000Z",
+      "description": "서울시교육청, 학생·학부모·교사 사교육 완화 논의 전국매일신문",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 77
+    },
+    {
       "id": "e06fdfa58185",
       "title": "두 과목에 답안지 한 장…수능 ‘마의 4교시’, 실수도 고의도 ‘시험 무효’ 논란",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WUlItWFpVZ1N2Qk45aTY1bWVwZFRMRUprMllCMW1EX2p4UkREXzVWSXNWSWpPamctZDJzeXFsOTBick5YRlBfbEFUSnpaQm01aGJXVTF5YlNJN25kcGZwdjdmTzJjMDVIQmc?oc=5",
@@ -510,6 +574,19 @@
       "description": "대입 한창인데 교육부장관 공석 12일째, 盧는 6일만에 후임 찾아 일 시켰다 [금주의 이슈] 매일신문",
       "category": "입시·사교육",
       "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 76
+    },
+    {
+      "id": "86bfee238bb6",
+      "title": "대전시교육청, AI 홍보 콘텐츠로 교육부장관 표창",
+      "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EC%A0%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD-ai-%ED%99%8D%EB%B3%B4-%EC%BD%98%ED%85%90%EC%B8%A0%EB%A1%9C-%EA%B5%90%EC%9C%A1%EB%B6%80%EC%9E%A5%EA%B4%80-%ED%91%9C%EC%B0%BD/ar-AA2iKIRh",
+      "source": "뉴스핌 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-02T20:22:53.000Z",
+      "description": "[대전=뉴스핌] 김수진 기자 = 생성형 인공지능(AI)을 활용한 대전시교육청의 교육정책 홍보 콘텐츠가 교육부 우수사례로 선정됐다. 대전시교육청은 교육부가 실시한 '2026년 홍보 우수사례 선발'에서 교육부장관 표창을 수상했다고 3일 밝혔다. 교육부는 전국 시·도교육청과 국립대학, 소속기관 및 산하단체 등을 대상으로 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
       "policyRelevance": 65,
       "score": 76
     },
@@ -645,6 +722,19 @@
       "originalTitle": "Korea Sets 2027 Education Budget at 119 Trillion Won",
       "titleKo": "한국, 2027년 교육 예산 119조 원 편성",
       "summaryKo": "한국, 2027년 교육 예산 119조 원 편성 서울경제신문"
+    },
+    {
+      "id": "b7430dc00533",
+      "title": "경기도교육청, “모든 학생이 영어 듣고 말하며…개별 피드백 기회 늘려야” [꿈꾸는 경기교육]",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ySTJ6VjVuOV8yWWhudjgwTFlIMHMyeE9HVUV3ajNpQmcwSjdVZk5iel8tSFZIU253Sk1OOElaQjJtRE5vaHItMTNPYVd2SDJzaUF6NHZLOVVBWWM?oc=5",
+      "source": "경기일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-03T09:02:00.000Z",
+      "description": "경기도교육청, “모든 학생이 영어 듣고 말하며…개별 피드백 기회 늘려야” [꿈꾸는 경기교육] 경기일보",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 73
     },
     {
       "id": "0b014a805018",
@@ -936,6 +1026,19 @@
       "score": 68
     },
     {
+      "id": "a292dd7fd395",
+      "title": "경남교육청, 학생의 사고를 지키는 인공지능(AI) 교육 리더십 강화",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NUExwSDRuUHpoZDFieGtZenQwc1FpT2ZnZmsycWdwZGFObzRsRnZaSGVaU3k3eGVkR2IwUHRzV3hpM0NBeDFKV1Q0TzZTdEpaa0FsUXFqU1dSZFM4Y0VaMkxQanY4Ry1H?oc=5",
+      "source": "시사코리아저널",
+      "kind": "domestic",
+      "publishedAt": "2026-12-02T21:05:15.000Z",
+      "description": "경남교육청, 학생의 사고를 지키는 인공지능(AI) 교육 리더십 강화 시사코리아저널",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 67
+    },
+    {
       "id": "a0e04756c922",
       "title": "경남교육청, AI 시대 학생 맞춤형 교육 나선다",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jR0RKWHhDYl84cUJmVnpiVzJpN1Z2Vy1BTm9CT0xMZ0V3eGxjakM5dWV3RUM3eFJDMlJpc25oUlZTWTJ1bjFLZGRKMUlCdm9ObE9NZkVUMFhvNjJwT3FQV1gxb0NjUlpHQUtxWUlTVdIBb0FVX3lxTE9jR0RKWHhDYl84cUJmVnpiVzJpN1Z2Vy1BTm9CT0xMZ0V3eGxjakM5dWV3RUM3eFJDMlJpc25oUlZTWTJ1bjFLZGRKMUlCdm9ObE9NZkVUMFhvNjJwT3FQV1gxb0NjUlpHQUtxWUlTVQ?oc=5",
@@ -943,19 +1046,6 @@
       "kind": "domestic",
       "publishedAt": "2026-12-02T10:43:16.000Z",
       "description": "경남교육청, AI 시대 학생 맞춤형 교육 나선다 경남연합일보",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 67
-    },
-    {
-      "id": "576e5f0548cb",
-      "title": "경남교육청, 학생의 사고를 지키는 인공지능(AI) 교육 리더십 강화",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MamNHNEd6TjQ2NHdnWTVqOWJOUXNTdFZncXpBaGNJVDh0a0xDNU95dUs0dHVwN1pfMlNRT3ZfUXZ0ZE1tS1g1R0QxRjJWdGhkcEFadVZEejdIdHFubW5XckNRX05PTTlKU0hMWk85Nms?oc=5",
-      "source": "포인트경남",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T08:58:37.000Z",
-      "description": "경남교육청, 학생의 사고를 지키는 인공지능(AI) 교육 리더십 강화 포인트경남",
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 45,
@@ -973,97 +1063,6 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 67
-    },
-    {
-      "id": "f0f881efebe3",
-      "title": "제주대-도교육청, 교원 양성부터 특수교육과 신설까지 협력",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85YUlOMUVZblhlQ0lZanJFeVFoVy1Ld3owc0s3cXNoRUZWcEFncHoxSzVaSldnVDVqRW9PZnlaSXJLV01fZTRSSDNGSmdmN0JlQW96N3VDTGtYM19mWGM2VFRKMmQzUDBLRTRabA?oc=5",
-      "source": "제주매일",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T03:50:46.000Z",
-      "description": "제주대-도교육청, 교원 양성부터 특수교육과 신설까지 협력 제주매일",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 67
-    },
-    {
-      "id": "d0e59576bd09",
-      "title": "건사본, 12월 11일 ‘대학생 자살 위기’ 국회 정책토론회",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yRVJSTUJnNlRIWkJPZ21SRG1NS290SjFHYm5IM2NnZGU0LXdxVUV6bzliZ0RsNW9jQV8wUEVwWXltQVlESEdRc1RVekFVV1N5Ymdna0tFNEEwMlVXenFEbTlON2EtVW55?oc=5",
-      "source": "덴탈이슈",
-      "kind": "domestic",
-      "publishedAt": "2026-11-30T09:10:01.000Z",
-      "description": "건사본, 12월 11일 ‘대학생 자살 위기’ 국회 정책토론회 덴탈이슈",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 67
-    },
-    {
-      "id": "99f066585b06",
-      "title": "[전문대교협 소식] ‘2026년 전문대학 정책건의 백서’ 발간",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wU3ROQUw3U01URXRKQkZtRzBjcnh6aDBoSVJJYVpCTk1qWEU1ZUQ0X2NIeGhOZEVQdnVYTEM2LXRlT2JXem85NEJXU28xbURwdXN4ZVZxY2dad044SkpONEdhaGx0QQ?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "description": "[전문대교협 소식] ‘2026년 전문대학 정책건의 백서’ 발간 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 67
-    },
-    {
-      "id": "39ba110cc758",
-      "title": "사교육 막았더니 학교도 안 간다?…학부모들의 별난 선택 [차이나 워치]",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%EA%B5%90%EC%9C%A1-%EB%A7%89%EC%95%98%EB%8D%94%EB%8B%88-%ED%95%99%EA%B5%90%EB%8F%84-%EC%95%88-%EA%B0%84%EB%8B%A4-%ED%95%99%EB%B6%80%EB%AA%A8%EB%93%A4%EC%9D%98-%EB%B3%84%EB%82%9C-%EC%84%A0%ED%83%9D-%EC%B0%A8%EC%9D%B4%EB%82%98-%EC%9B%8C%EC%B9%98/ar-AA2iuX78",
-      "source": "한국경제 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-30T01:33:00.000Z",
-      "description": "중국에서 초등학생 자녀를 오전에만 학교에 보내고 오후에는 직접 교육 일정을 관리하는 학부모들이 늘고 있다. 학교의 수업 진도가 느리고 학습 내용이 충분하지 않다는 판단에서다.중국 정부가 학생들의 학업 부담을 줄이기 위해 숙제와 사교육을 규제하고 있지만 상급학교 진학을 둘러싼 경쟁은 여전한 것도 영향을 미치고 있다. 공교육에서 줄어든 학습량을 학교 밖에서 채 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 67
-    },
-    {
-      "id": "ec5803cbd146",
-      "title": "많은 교육 정책들이 2026년 12월부터 시행될 예정입니다.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTJabWdPRkNiOGxBS3d3U0NzRzd6bzYwZnYwT3k5XzRmXzFzeS1sdVkzMHVxNHhCbDlveVQyZWhhQ1NfRm1iM25ucXdNSFlhU2RZcDh4b181Z1NYSFhvaXVQVWZ1dTFIb05ETDNDb01SQXZmczB6TFkxbVlRY293bng4UDRKa28?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T19:36:20.000Z",
-      "description": "많은 교육 정책들이 2026년 12월부터 시행될 예정입니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 66
-    },
-    {
-      "id": "40b57db2a5fa",
-      "title": "주목할 만한 교육 정책들이 12월부터 시행될 예정입니다.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHBESnJpczk2eHlRZWo0blRpQWpSUG8ta3JUSm1iUUtGYWUtN0kxMkFXZnV2ZXcybFZOa2RvNmxENGdTMnRmdVZDUE9KU25jc2p4TFRmcUdIRDJwZmotSTlpQVpzX2dGTEJ3Q2FQdkdsMnR3bS16SmwtcmVOek93OW4zOGVySTZCUGRIdQ?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T05:05:46.000Z",
-      "description": "주목할 만한 교육 정책들이 12월부터 시행될 예정입니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 66
-    },
-    {
-      "id": "6dac814116b1",
-      "title": "교육부, APEC 11개국 교육정책가 서울 집결…박남기·임철일·홍옥수·김남주 등 교육 전문가 참여 'AI 시대 미래교육 혁신 방향 논의'",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ybnlRdDF5aElRZTY2TElDX0lyWkVZVWVKVTZibXhWM1VYcGhEQlJIZl9iX3RiQURmMm9PZzBwdTM0QVVOdVJSWDZZTnV0c2NtY1FfT1FTcHZMN2MxVUZHaE01dG0xLTdQMzJ6aFA2eVE?oc=5",
-      "source": "한국강사신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-30T07:48:00.000Z",
-      "description": "교육부, APEC 11개국 교육정책가 서울 집결…박남기·임철일·홍옥수·김남주 등 교육 전문가 참여 'AI 시대 미래교육 혁신 방향 논의' 한국강사신문",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 66
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1073,21 +1072,25 @@
     "throughDate": "2026-12-04",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-02T15:00:00.000Z",
-    "windowEnd": "2026-12-03T21:04:47.621Z",
+    "windowEnd": "2026-12-03T21:37:58.831Z",
     "itemIds": [
       "a42838bce57b",
       "f172fecb0f3f",
       "f60a08c84d94",
+      "6be8502de553",
       "8720cf6ed5d9",
+      "c2c672b6789d",
       "b97938301f0b",
       "4a33f579609a",
       "f7fcc599b65a",
       "5be50f5efde1",
       "e06fdfa58185",
       "be3754d4834c",
+      "86bfee238bb6",
       "6d9378cba672",
       "856a1cdc7cbc",
       "86065010e15c",
+      "b7430dc00533",
       "0b014a805018",
       "3c074f2d13b4",
       "af33dc42421c",
@@ -1098,24 +1101,25 @@
       "2f6e68fdba29",
       "12ab984d8fca",
       "99e92ed92b99",
-      "ec5803cbd146"
+      "a292dd7fd395"
     ],
     "stats": {
-      "total": 24,
+      "total": 28,
       "official": 2,
-      "domestic": 20,
+      "domestic": 24,
       "foreign": 2
     },
     "headline": "오늘 아침 교육뉴스는 고등교육·입시·사교육·재정·법령 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 24건이 확인됐습니다. 교육부는 2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현와 아시아태평양 교육협력으로미래인재 양성의 새로운 길 모색 등을 공식 발표했습니다. 국내 언론에서는 정부 교육교부금 개편안 재검토 촉구한 권순기 경남교육감와 [속보] 2027년 교육부 예산 확정… 대학혁신지원사업 동결, 앵커 사업 감액 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 2027년 교육 예산 119조 원 편성 관련 보도가 확인됐습니다. 전체적으로는 고등교육·입시·사교육·재정·법령 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 28건이 확인됐습니다. 교육부는 2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현와 아시아태평양 교육협력으로미래인재 양성의 새로운 길 모색 등을 공식 발표했습니다. 국내 언론에서는 정부 교육교부금 개편안 재검토 촉구한 권순기 경남교육감와 국립창원대 교육부 '2026년 홍보 우수사례 기관' 선정.. 전국 대학 중 유일 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 2027년 교육 예산 119조 원 편성 관련 보도가 확인됐습니다. 전체적으로는 고등교육·입시·사교육·재정·법령 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "고등교육",
-        "summary": "[속보] 2027년 교육부 예산 확정… 대학혁신지원사업 동결, 앵커 사업 감액 · 대전시교육청, 교육부 홍보 우수 사례 선정…장관 표창 수상 · 내년 일반대 혁신지원 ‘동결’ 앵커는 ‘감액’… 고등교육 예산 19조 3240억 원(종합)",
+        "summary": "국립창원대 교육부 '2026년 홍보 우수사례 기관' 선정.. 전국 대학 중 유일 · [속보] 2027년 교육부 예산 확정… 대학혁신지원사업 동결, 앵커 사업 감액 · '충북교육 미래 디자인'…교육정책연구박람회 개막",
         "why": "대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
         "sources": [
+          "베리타스알파",
           "한국대학신문",
-          "주간한국 on MSN"
+          "파이낸셜뉴스"
         ]
       },
       {
@@ -1139,11 +1143,13 @@
         ]
       },
       {
-        "title": "유·초중등",
-        "summary": "2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현",
-        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+        "title": "AI·디지털",
+        "summary": "경남교육청, AI 시대 학생 사고력 지키는 교육 리더십 강화 · 대전시교육청, AI 홍보 콘텐츠로 교육부장관 표창 · 경남교육청, 학생의 사고를 지키는 인공지능(AI) 교육 리더십 강화",
+        "why": "AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
         "sources": [
-          "교육부"
+          "코리아이글뉴스",
+          "뉴스핌 on MSN",
+          "시사코리아저널"
         ]
       }
     ],
