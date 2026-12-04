@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T10:44:12.275Z",
-  "generatedAtKST": "2026-12-04T19:44:09.040+09:00",
+  "generatedAt": "2026-12-04T11:07:24.244Z",
+  "generatedAtKST": "2026-12-04T20:07:21.554+09:00",
   "date": "2026-12-04",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 29,
-    "domesticGoogle": 152,
-    "foreignBing": 5,
-    "foreignGoogle": 228,
-    "carried": 151,
-    "rawUnique": 382,
-    "policyRejected": 275,
+    "domesticBing": 28,
+    "domesticGoogle": 81,
+    "foreignBing": 8,
+    "foreignGoogle": 160,
+    "carried": 160,
+    "rawUnique": 300,
+    "policyRejected": 197,
     "policyKept": 80
   },
   "briefing": [
@@ -774,19 +774,6 @@
       "score": 70
     },
     {
-      "id": "77e586601432",
-      "title": "[현안] 의정부시의회 권영선 의원, '장애인평생교육법' 시행 앞두고 집행부 선제적 대응 촉구",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUV0hXVTlUQW10WThSbDFVYVNaMUxDdEE3UVFIcm1lZmZnSG9HUUYwSHhBYlJSVmYyMWU4dWJYZ0EzbFJmV2dqWnUxVl96eXB3MW9BMDJpdWJ5V05jVTV3aG5XcnE2SUJQN0VFaFdKWXE?oc=5",
-      "source": "더 데일리가드",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T10:45:00.000Z",
-      "description": "[현안] 의정부시의회 권영선 의원, '장애인평생교육법' 시행 앞두고 집행부 선제적 대응 촉구 더 데일리가드",
-      "category": "지역·평생교육",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 68
-    },
-    {
       "id": "a1b3d80c5b3d",
       "title": "\"교육 미래 함께 만들어요\"…교육부 2030청년자문단 모집",
       "url": "https://www.yna.co.kr/view/AKR20261130135400530",
@@ -955,8 +942,8 @@
       "policyRelevance": 44,
       "score": 65,
       "originalTitle": "Korea Sets 2027 Education Budget at 119 Trillion Won",
-      "titleKo": "한국, 2027년 교육 예산 119조 원으로 편성",
-      "summaryKo": "한국, 2027년 교육 예산 119조 원으로 편성 서울경제신문"
+      "titleKo": "한국, 2027년 교육 예산 119조 원 편성",
+      "summaryKo": "한국, 2027년 교육 예산 119조 원 편성 서울경제신문"
     },
     {
       "id": "752f4b45972a",
@@ -1061,6 +1048,19 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 63
+    },
+    {
+      "id": "a112a4005e47",
+      "title": "양산서 진학 어울림 연 경남교육청…학생·학부모 200명 참석",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZM1BwbGNLU2VzUmdHYlVWMjRGc0xrNGZKRnVMSGJlUVZZbkZ2SUtLcDVXeDRBWjFsTkRyZ010aGlXMEVxYUhXdGVmRGFPTHZ5OXhubFlyaFVEdnZTSEl0Q29DUEF4SEo0SFBLMtIBbEFVX3lxTE9ZM1BwbGNLU2VzUmdHYlVWMjRGc0xrNGZKRnVMSGJlUVZZbkZ2SUtLcDVXeDRBWjFsTkRyZ010aGlXMEVxYUhXdGVmRGFPTHZ5OXhubFlyaFVEdnZTSEl0Q29DUEF4SEo0SFBLMg?oc=5",
+      "source": "직썰",
+      "kind": "domestic",
+      "publishedAt": "2026-12-02T01:40:36.000Z",
+      "description": "양산서 진학 어울림 연 경남교육청…학생·학부모 200명 참석 직썰",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 63
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1070,7 +1070,7 @@
     "throughDate": "2026-12-04",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-02T15:00:00.000Z",
-    "windowEnd": "2026-12-04T10:44:12.275Z",
+    "windowEnd": "2026-12-04T11:07:24.244Z",
     "itemIds": [
       "2fb9d8ecb07a",
       "c08de4b41ea8",
@@ -1117,7 +1117,7 @@
       "foreign": 1
     },
     "headline": "오늘 아침 교육뉴스는 고등교육·AI·디지털·유·초중등 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 37건이 확인됐습니다. 교육부는 국립특수교육원-네이버 커넥트재단, ‘모두를 위한 인공지능’ 특수교육 발표회(세미나) 개최, 학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다와 2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현 등을 공식 발표했습니다. 국내 언론에서는 교육부, 내년 예산 119조 2,288억원 확정 ... 거점국립대 패키지대학 1곳 추가 지원와 김정우 서울시의원, 'AI 시대 서울교육' 정책토론회… \"학년·단원별 가이드라인·기본기 보장해야\" 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 2027년 교육 예산 119조 원으로 편성 관련 보도가 확인됐습니다. 전체적으로는 고등교육·AI·디지털·유·초중등 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 37건이 확인됐습니다. 교육부는 국립특수교육원-네이버 커넥트재단, ‘모두를 위한 인공지능’ 특수교육 발표회(세미나) 개최, 학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다와 2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현 등을 공식 발표했습니다. 국내 언론에서는 교육부, 내년 예산 119조 2,288억원 확정 ... 거점국립대 패키지대학 1곳 추가 지원와 김정우 서울시의원, 'AI 시대 서울교육' 정책토론회… \"학년·단원별 가이드라인·기본기 보장해야\" 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 2027년 교육 예산 119조 원 편성 관련 보도가 확인됐습니다. 전체적으로는 고등교육·AI·디지털·유·초중등 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "고등교육",
