@@ -1,35 +1,47 @@
 {
-  "generatedAt": "2026-12-07T02:45:05.976Z",
-  "generatedAtKST": "2026-12-07T11:45:02.132+09:00",
+  "generatedAt": "2026-12-07T03:39:27.752Z",
+  "generatedAtKST": "2026-12-07T12:39:22.989+09:00",
   "date": "2026-12-07",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 16,
+    "domesticBing": 17,
     "domesticGoogle": 197,
-    "foreignBing": 4,
-    "foreignGoogle": 250,
-    "carried": 114,
-    "rawUnique": 415,
-    "policyRejected": 332,
+    "foreignBing": 6,
+    "foreignGoogle": 251,
+    "carried": 181,
+    "rawUnique": 417,
+    "policyRejected": 335,
     "policyKept": 80
   },
   "briefing": [
+    "2026 초.중등 진로교육 현황조사 결과 발표 — 교육부",
     "교육부 장관 직무대행-경찰청장 학교 현장 안전점검 실시 및 간담회 개최 — 교육부",
     "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다 — 교육부",
-    "“학생 마음건강, 예방부터 위기 지원까지” 「2026년 학생 마음건강 사업 성과공유회」 개최 — 교육부",
     "국립특수교육원-네이버 커넥트재단, ‘모두를 위한 인공지능’ 특수교육 발표회(세미나) 개최 — 교육부",
     "2027년도 교육부 예산 119조 2,288억 원 영유아부터 고등.평생교육까지 전 생애주기에 걸쳐 균형 잡힌 교육투자 실현 — 교육부"
   ],
   "stats": {
     "total": 80,
-    "official": 10,
-    "domestic": 69,
+    "official": 9,
+    "domestic": 70,
     "foreign": 1
   },
   "items": [
+    {
+      "id": "6aa1b44be5b5",
+      "title": "2026 초.중등 진로교육 현황조사 결과 발표",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108006&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-07T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 119
+    },
     {
       "id": "d4981539b78e",
       "title": "교육부 장관 직무대행-경찰청장 학교 현장 안전점검 실시 및 간담회 개최",
@@ -55,18 +67,6 @@
       "score": 109
     },
     {
-      "id": "08dc3d94db6e",
-      "title": "“학생 마음건강, 예방부터 위기 지원까지” 「2026년 학생 마음건강 사업 성과공유회」 개최",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108001&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-06T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "유·초중등",
-      "policyRelevance": 100,
-      "score": 105
-    },
-    {
       "id": "2fb9d8ecb07a",
       "title": "국립특수교육원-네이버 커넥트재단, ‘모두를 위한 인공지능’ 특수교육 발표회(세미나) 개최",
       "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107982&lev=0&m=020402",
@@ -89,6 +89,19 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 99
+    },
+    {
+      "id": "5d87e10ddb4a",
+      "title": "교육부, 학생 마음건강 지원 성과 점검…위 프로젝트 개편 확대",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%ED%95%99%EC%83%9D-%EB%A7%88%EC%9D%8C%EA%B1%B4%EA%B0%95-%EC%A7%80%EC%9B%90-%EC%84%B1%EA%B3%BC-%EC%A0%90%EA%B2%80-%EC%9C%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%ED%8E%B8-%ED%99%95%EB%8C%80/ar-AA2iZzYn",
+      "source": "조선에듀 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-06T18:18:08.000Z",
+      "description": "교육부가 학생들의 정서적 위기를 조기에 발견하고 필요한 지원을 제공하기 위해 추진한 마음건강 정책의 성과를 점검한다. 학교 현장의 예방교육부터 심리·정서적 어려움을 겪는 학생에 대한 상담과 치료 지원까지, 단계별 지원체계를 살펴보고 개선 방안을 논의 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 96
     },
     {
       "id": "c2a317ac4d7b",
@@ -148,18 +161,6 @@
       "publishedAt": "2026-12-02T09:00:00+09:00",
       "description": "교육부 공식 보도자료",
       "category": "지역·평생교육",
-      "policyRelevance": 100,
-      "score": 95
-    },
-    {
-      "id": "56e1732e4b90",
-      "title": "교육부·농림축산식품부, 농어촌유학 활성화 토론회(포럼) 공동 개최",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107948&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-02T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "기타",
       "policyRelevance": 100,
       "score": 95
     },
@@ -240,6 +241,19 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 81
+    },
+    {
+      "id": "0ae8956179ac",
+      "title": "전북교육청, AI 시대 학생들 미디어 올바른 활용법 머리맞대",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxTldjbjFYZVQ4aDF4cFhlNzhzdUV4OW81WFNieUxGUU5xanNubDBRMENNWGJTc2x5OWdkMXhuZGQ4c2FlRktQWkxtR0ZfYWZxbmxBa2hqT2MzcXNU?oc=5",
+      "source": "아시아뉴스통신",
+      "kind": "domestic",
+      "publishedAt": "2026-12-07T02:41:23.000Z",
+      "description": "전북교육청, AI 시대 학생들 미디어 올바른 활용법 머리맞대 아시아뉴스통신",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 77
     },
     {
       "id": "fd4d67c5ab12",
@@ -359,6 +373,19 @@
       "score": 74
     },
     {
+      "id": "9c3876fdb646",
+      "title": "전국 43개 교육혁신선도지역 맞춤형 사업 구체화 돕는다…대한민국교육감협의회, 10일 지역교육균형발전 콘퍼런스 개최",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SN0MxTjhwc1NFNlVMVGdrX0JJYmRYLTZUUmtpMFBHeW5Ma3ItYXJ1TTdGOHN0NVdqc1AtRU9GSUFnLXZpWWZ5ODJBNUZYcEN6a3VnaGFpYVEzd9IBWEFVX3lxTFBUY3AzQVI5QUJMQ2RYZzNfeDhqbW1ZaGdRV21TeHBtMmhSbWpJNWpLa2NxVGFRandEMmVRcHlycXNMX3ZNOTRyaUNmOFNDeGtwUkh2U0R0V2k?oc=5",
+      "source": "아주경제",
+      "kind": "domestic",
+      "publishedAt": "2026-12-06T05:17:52.000Z",
+      "description": "전국 43개 교육혁신선도지역 맞춤형 사업 구체화 돕는다…대한민국교육감협의회, 10일 지역교육균형발전 콘퍼런스 개최 아주경제",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74
+    },
+    {
       "id": "4d69bf80465d",
       "title": "교육부 \"학생 마음건강 성과 점검\"… 전북교육청은 어제 '말자쇼'로 학부모·학생 소통 나서",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1dWdzWnFYdlA1SENtakhPWlJxeDYtYzRDXzY1aktlYjNUdlR2bDJjWEEwemxTaFBGMENpaHpsSTZsRDc4eThHUUhncmVac0tMaVo1TU5ROVY1Yll5bzRHcg?oc=5",
@@ -396,6 +423,19 @@
       "feedProvider": "bing",
       "policyRelevance": 57,
       "score": 73
+    },
+    {
+      "id": "fcd5136fb06e",
+      "title": "공공 연구비로 만든 지식, 출판 전에 먼저 공개한다—NIH 사전공개 의무화 추진의 의미와 과제",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5MQ3BFU1pCMFFmbjVBWXJfMjJrV3U4dF90azJud2FLTUl0WEExdHRRaDNmVkJlWUlqN2pGM1hrX09fdTQ?oc=5",
+      "source": "한국공공정책신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-06T18:20:09.000Z",
+      "description": "공공 연구비로 만든 지식, 출판 전에 먼저 공개한다—NIH 사전공개 의무화 추진의 의미와 과제 한국공공정책신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 72
     },
     {
       "id": "6e6ac1cd77f5",
@@ -504,7 +544,7 @@
     {
       "id": "b1cdc73050fe",
       "title": "강의 준비해도 폐강되면 0원… 늘어난 고등교육 예산, 강사 처우 개선에 써야",
-      "url": "https://www.msn.com/ko-kr/news/national/%EA%B0%95%EC%9D%98-%EC%A4%80%EB%B9%84%ED%95%B4%EB%8F%84-%ED%8F%90%EA%B0%95%EB%90%98%EB%A9%B4-0%EC%9B%90-%EB%8A%98%EC%96%B4%EB%82%9C-%EA%B3%A0%EB%93%B1%EA%B5%90%EC%9C%A1-%EC%98%88%EC%82%B0-%EA%B0%95%EC%82%AC-%EC%B2%98%EC%9A%B0-%EA%B0%9C%EC%84%A0%EC%97%90-%EC%8D%A8%EC%95%BC/ar-AA2iQgsj",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B0%95%EC%9D%98-%EC%A4%80%EB%B9%84%ED%95%B4%EB%8F%84-%ED%8F%90%EA%B0%95%EB%90%98%EB%A9%B4-0%EC%9B%90-%EB%8A%98%EC%96%B4%EB%82%9C-%EA%B3%A0%EB%93%B1%EA%B5%90%EC%9C%A1-%EC%98%88%EC%82%B0-%EA%B0%95%EC%82%AC-%EC%B2%98%EC%9A%B0-%EA%B0%9C%EC%84%A0%EC%97%90-%EC%8D%A8%EC%95%BC/ar-AA2iQgsj",
       "source": "경향신문 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-03T23:45:00.000Z",
@@ -736,32 +776,6 @@
       "score": 62
     },
     {
-      "id": "42fb33a51e46",
-      "title": "바른역사시민연대, 전남광주교육청에 민주시민역사교육 정책제안",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zaEFXbHZyYm1yYjJ5VVJvN18zWFdnVUFGWlBackZZY2JZTmxLVklIdWNtOWVWUGgtUFBUZkpFODJDeTc4dWpqV3AwdGhQdHJZWEZnZ3FKNHhJNExEeWxBcUljUEJuTFJSZHZwTg?oc=5",
-      "source": "광주in",
-      "kind": "domestic",
-      "publishedAt": "2026-12-03T03:03:46.000Z",
-      "description": "바른역사시민연대, 전남광주교육청에 민주시민역사교육 정책제안 광주in",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62
-    },
-    {
-      "id": "a3a9d773eee2",
-      "title": "올해 청소년 직접 제안 정책 29건…26건은 정부 수용",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lWDNrWDNXZkFDeVIzbVdrWDRvV1RZV2N3emwzc0hWWG1jbkNwOWtFeFlPWTNRN2ZXaE1hQXJIWTVhckcwOFFvRi1TUE5iYUU4X0JKNUxHRjByRGdZZlJlNNIBeEFVX3lxTFBDWHl1SlhJYlZJcjJsazZNVFNQcmZ0QmZMbjNpcDRtaDREa2VqbFJLdlVkazh1MkdSbGRHUlBXcFdpS0pWVmJqUFluLVprc0F4b0ZuOVEzV1dZODliYTJrWVgxMmZWQlZTTzBvMVpBNGNMM19pczA4aA?oc=5",
-      "source": "뉴시스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "description": "올해 청소년 직접 제안 정책 29건…26건은 정부 수용 뉴시스",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62
-    },
-    {
       "id": "6d7fd853e633",
       "title": "14억 파운드 손실 경고가 한국 대학에 묻는 것",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE83aDBwb3V0U0trN3JISmpBNkI1MkotV3NWVW45eTJ0dHVOR3J3WFFxUE1qSnFTbmhxa1BLV1BhVk44MmM?oc=5",
@@ -801,17 +815,17 @@
       "score": 60
     },
     {
-      "id": "e451bbfd7b22",
-      "title": "교육부, 이달 4일 APEC 미래교육포럼…대학 공동연구·학교 교류 확대 논의",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBESHk2T014RUdPQmlFaXRXV2ZrVEFncHEzdFA0X3BVOEFRQlFTdE1IcjhRSjFXbG95dEtMblAyYW13cWMtUUdDRHhZRFloWjlWdGVmaXllTkE2Z2xi?oc=5",
-      "source": "뉴스핌",
+      "id": "219543ecae79",
+      "title": "교육부·과기정통부, 대학까지 AI 인재양성 협력 강화 나선다",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tdXZYUU16TnRpWjAtbmR3YkhWZUpqNHItSkhXNmVISjQ2SUlmamRaWHUxazBhTE4weFJfWG9EWGJ0SUlkUHg0cjJ1TmxNV0U3U1FGcTFmSFNNXy03Y2o4X0lhZHV6ZDRNMEVEamFn0gFyQVVfeXFMTlhOMHNMeXNKV1VKZEVGMW5Pdm90VTEwM19uMlRKaVFpWXpxN0ZKel9kSS1OMDktMEY1YW55T3Bvdi02VlVVeTZvOE9ESFVDZHNnc19YZDl2RjNOV3MxeUoyVG5RcWlKRDlNSTZGM2ROb1V3?oc=5",
+      "source": "에듀플러스",
       "kind": "domestic",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "description": "교육부, 이달 4일 APEC 미래교육포럼…대학 공동연구·학교 교류 확대 논의 뉴스핌",
-      "category": "고등교육",
+      "publishedAt": "2026-12-04T03:00:00.000Z",
+      "description": "교육부·과기정통부, 대학까지 AI 인재양성 협력 강화 나선다 에듀플러스",
+      "category": "AI·디지털",
       "feedProvider": "google",
-      "policyRelevance": 57,
-      "score": 59
+      "policyRelevance": 45,
+      "score": 57
     },
     {
       "id": "8a41f792dbf2",
@@ -904,8 +918,8 @@
       "policyRelevance": 44,
       "score": 55,
       "originalTitle": "Korea Sets 2027 Education Budget at 119 Trillion Won",
-      "titleKo": "한국, 2027년 교육 예산 119조 원으로 편성",
-      "summaryKo": "한국, 2027년 교육 예산 119조 원으로 책정 서울경제신문"
+      "titleKo": "한국, 2027년 교육 예산 119조 원 편성",
+      "summaryKo": "한국, 2027년 교육 예산 119조 원으로 편성 서울경제신문"
     },
     {
       "id": "5a912bd16110",
@@ -954,19 +968,6 @@
       "kind": "domestic",
       "publishedAt": "2026-12-03T07:28:45.000Z",
       "description": "[단독] 교육부 장관 후임에 관료 출신 교수 검토… 현재 대학 교무처장 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 53
-    },
-    {
-      "id": "3c074f2d13b4",
-      "title": "교육부, 4일 APEC 미래교육포럼…대학 공동연구·초중고 국제교류 논의",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GNHZDSlJiZ200SnlkdWdiVk1Ld184QW1CN1FPbktEanYxMzJPNUk1VGh2bWZncldsZWdIb3duTG5JMHRPaHZuS3ZXZ3J6RXRWdmNXR0ZJcWo2dw?oc=5",
-      "source": "뉴스1",
-      "kind": "domestic",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "description": "교육부, 4일 APEC 미래교육포럼…대학 공동연구·초중고 국제교류 논의 뉴스1",
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
@@ -1071,23 +1072,27 @@
     "throughDate": "2026-12-07",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-05T15:00:00.000Z",
-    "windowEnd": "2026-12-07T02:45:05.976Z",
+    "windowEnd": "2026-12-07T03:39:27.752Z",
     "itemIds": [
+      "6aa1b44be5b5",
       "d4981539b78e",
       "69bfd565168c",
-      "08dc3d94db6e",
+      "5d87e10ddb4a",
       "c2a317ac4d7b",
       "8d516d67c183",
       "023cfdeb6c8d",
       "916003f34ec3",
       "116c4a996a83",
       "511128171a5c",
+      "0ae8956179ac",
       "fd4d67c5ab12",
       "d78567e08954",
       "edb2a9e94c01",
       "3fe749d99e52",
+      "9c3876fdb646",
       "4d69bf80465d",
       "84da576c99fd",
+      "fcd5136fb06e",
       "6e6ac1cd77f5",
       "fcd3965a2220",
       "6456aa467bbc",
@@ -1096,13 +1101,13 @@
       "6d7fd853e633"
     ],
     "stats": {
-      "total": 21,
+      "total": 25,
       "official": 3,
-      "domestic": 18,
+      "domestic": 22,
       "foreign": 0
     },
-    "headline": "오늘 아침 교육뉴스는 AI·디지털·유·초중등·교원·조직 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 21건이 확인됐습니다. 교육부는 교육부 장관 직무대행-경찰청장 학교 현장 안전점검 실시 및 간담회 개최, 대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다와 “학생 마음건강, 예방부터 위기 지원까지” 「2026년 학생 마음건강 사업 성과공유회」 개최 등을 공식 발표했습니다. 국내 언론에서는 옥동준 서울시의원 “AI 교육센터 59억원 편성하면서 부정행위 대응 예산은 빠져… 시험 공정성 대책 시급”와 서울시교육청, AI 교육센터 건립에 59억원…부정행위 대응 예산은 미흡 등이 주요하게 다뤄졌습니다. 전체적으로는 AI·디지털·유·초중등·교원·조직 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "headline": "오늘 아침 교육뉴스는 AI·디지털·교원·조직·유·초중등 이슈를 중심으로 형성됐습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 25건이 확인됐습니다. 교육부는 2026 초.중등 진로교육 현황조사 결과 발표, 교육부 장관 직무대행-경찰청장 학교 현장 안전점검 실시 및 간담회 개최와 대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다 등을 공식 발표했습니다. 국내 언론에서는 교육부, 학생 마음건강 지원 성과 점검…위 프로젝트 개편 확대와 옥동준 서울시의원 “AI 교육센터 59억원 편성하면서 부정행위 대응 예산은 빠져… 시험 공정성 대책 시급” 등이 주요하게 다뤄졌습니다. 전체적으로는 AI·디지털·교원·조직·유·초중등 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "AI·디지털",
@@ -1112,15 +1117,6 @@
           "교육부",
           "메가경제 on MSN",
           "열린뉴스통신"
-        ]
-      },
-      {
-        "title": "유·초중등",
-        "summary": "교육부 장관 직무대행-경찰청장 학교 현장 안전점검 실시 및 간담회 개최 · “학생 마음건강, 예방부터 위기 지원까지” 「2026년 학생 마음건강 사업 성과공유회」 개최 · 교육부 \"학생 마음건강 성과 점검\"… 전북교육청은 어제 '말자쇼'로 학부모·학생 소통 나서",
-        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
-        "sources": [
-          "교육부",
-          "전북미래교육신문"
         ]
       },
       {
@@ -1134,8 +1130,18 @@
         ]
       },
       {
+        "title": "유·초중등",
+        "summary": "교육부 장관 직무대행-경찰청장 학교 현장 안전점검 실시 및 간담회 개최 · 교육부, 학생 마음건강 지원 성과 점검…위 프로젝트 개편 확대 · 교육부 \"학생 마음건강 성과 점검\"… 전북교육청은 어제 '말자쇼'로 학부모·학생 소통 나서",
+        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+        "sources": [
+          "교육부",
+          "조선에듀 on MSN",
+          "전북미래교육신문"
+        ]
+      },
+      {
         "title": "고등교육",
-        "summary": "지방국립대학 신입생 등록금 전액 지원, 지역 사립대학에 확대해야 · 14억 파운드 손실 경고가 한국 대학에 묻는 것",
+        "summary": "지방국립대학 신입생 등록금 전액 지원, 지역 사립대학에 확대해야 · 공공 연구비로 만든 지식, 출판 전에 먼저 공개한다—NIH 사전공개 의무화 추진의 의미와 과제 · 14억 파운드 손실 경고가 한국 대학에 묻는 것",
         "why": "대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
         "sources": [
           "전북도민일보",
@@ -1145,8 +1151,8 @@
     ],
     "watchpoints": [
       "AI·디지털: AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
-      "유·초중등: 학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
-      "교원·조직: 교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다."
+      "교원·조직: 교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
+      "유·초중등: 학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다."
     ]
   }
 }
