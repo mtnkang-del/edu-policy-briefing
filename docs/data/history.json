@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:17:03.592Z",
+  "generatedAt": "2026-12-08T07:54:50.282Z",
   "retentionDays": 30,
   "days": [
     "2026-12-08",
@@ -33,6 +33,20 @@
     "2026-11-09"
   ],
   "items": [
+    {
+      "id": "fee90354437f",
+      "title": "교육감협의회 “교실 끝까지 지키겠다”…교육활동 예산 우선 편성",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLV1JfempBMldaUTRZakpRdld6UzR6NGdEc2FtSUU0NEkzZ3JmS0lCWkFRLXVxTDdZNDNwRFE4MjBZN0dqeHZXYm45Zml0bFRtc3M4YlIyR3Y1bkdNRU9JVlhfUlRiQQ?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-08T07:16:52.000Z",
+      "description": "교육감협의회 “교실 끝까지 지키겠다”…교육활동 예산 우선 편성 한국대학신문",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 87,
+      "score": 96,
+      "snapshotDate": "2026-12-08"
+    },
     {
       "id": "b8da34008f30",
       "title": "충남교육청, 독자 AI 구축 속도…학생 맞춤교육·디지털 안전망 강화",
@@ -103,7 +117,7 @@
       "score": 78,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development and the use of digital education systems",
       "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
-      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 Zawya",
+      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구 Zawya",
       "snapshotDate": "2026-12-08"
     },
     {
@@ -215,6 +229,20 @@
       "snapshotDate": "2026-12-08"
     },
     {
+      "id": "936cfba45d57",
+      "title": "충남교육청, ‘2026 충남 학교 환경교육 성과 나눔 자리’ 개최",
+      "url": "https://segyelocalnews.com/article/1065597378851499",
+      "source": "세계로컬타임즈",
+      "kind": "domestic",
+      "publishedAt": "2026-12-07T18:14:00.000Z",
+      "description": "‘2026 충남 학교 환경교육 성과 나눔 자리[세계로컬타임즈] 충남교육청은 8일 충남교육청진로융합교육원 가온누리움에서 도내 초중고 교장(감), 환경교육 업무 담당자, 환경교육 교사실천연구회 회원 등 총 160여 명이 참석한 가운데 ‘2026 충남 학교환경교육 성과 나눔 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 45,
+      "score": 73,
+      "snapshotDate": "2026-12-08"
+    },
+    {
       "id": "da966d9ffc1f",
       "title": "한국영유아보육교육진흥원·한국어린이집총연합회, 2회 한국 영유아 보육·교육 정책 포럼 개최",
       "url": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EA%B5%AD%EC%98%81%EC%9C%A0%EC%95%84%EB%B3%B4%EC%9C%A1%EA%B5%90%EC%9C%A1%EC%A7%84%ED%9D%A5%EC%9B%90-%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C-2%ED%9A%8C-%ED%95%9C%EA%B5%AD-%EC%98%81%EC%9C%A0%EC%95%84-%EB%B3%B4%EC%9C%A1-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85-%ED%8F%AC%EB%9F%BC-%EA%B0%9C%EC%B5%9C/ar-AA2j44vM",
@@ -240,6 +268,20 @@
       "feedProvider": "google",
       "policyRelevance": 47,
       "score": 74,
+      "snapshotDate": "2026-12-08"
+    },
+    {
+      "id": "1fb50bb786ee",
+      "title": "교육부, AI 기반 진로상담 '진로쌤' 개시…학생 맞춤형 학업설계 지원",
+      "url": "https://www.etnews.com/20261208000098",
+      "source": "전자신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-07T14:01:00.000Z",
+      "description": "교육부가 인공지능(AI)을 활용해 고등학생의 진로·진학 상담과 학업 설계를 지원한다. 교육부는 AI 기반 진로·학업설계 상담 보조 시스템 '진로쌤' 운영을 시작했다고 8일 밝혔다. 진로쌤은 고교학점제 시행에 따라 학생의 과목 선택과 학업 설계를 체계적으로 지원하기 위해 마련됐다. 지난 4월 발표한 '사교육비 경감을 위한 정책 방안'의 후속 과제로 교육부와 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 104,
       "snapshotDate": "2026-12-08"
     },
     {
@@ -272,7 +314,7 @@
       "policyRelevance": 69,
       "score": 78,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development, use of digital education systems",
-      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
+      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 사례 조사",
       "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 UrduPoint",
       "snapshotDate": "2026-12-08"
     },
@@ -316,21 +358,6 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 86,
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "a616fde0aa80",
-      "title": "South Korea to put security officers in every school after fatal attack",
-      "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-put-security-officers-in-every-school-after-fatal-attack",
-      "source": "The Straits Times",
-      "kind": "foreign",
-      "publishedAt": "2026-12-07T09:50:00.000Z",
-      "description": "South Korea plans security officers in every school after a fatal stabbing, with tighter visitor controls and police-linked emergency alarms. Read more at straitstimes.com.",
-      "category": "유·초중등",
-      "score": 30,
-      "originalTitle": "South Korea to put security officers in every school after fatal attack",
-      "titleKo": "한국, 치명적인 공격 사건 이후 모든 학교에 보안 요원 배치 예정",
-      "summaryKo": "한국은 흉기 난동 사건이 발생한 후 모든 학교에 보안 요원을 배치하고, 방문자 통제를 강화하며 경찰과 연계된 비상 경보 시스템을 도입할 계획이다. 자세한 내용은 straitstimes.com에서 확인하세요.",
       "snapshotDate": "2026-12-08"
     },
     {
@@ -914,7 +941,7 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 63,
+      "score": 53,
       "snapshotDate": "2026-12-08"
     },
     {
@@ -1124,8 +1151,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 55,
-      "snapshotDate": "2026-12-08"
+      "score": 65,
+      "snapshotDate": "2026-12-07"
     },
     {
       "id": "16224401bd2d",
@@ -1138,8 +1165,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 57,
-      "score": 67,
-      "snapshotDate": "2026-12-08"
+      "score": 77,
+      "snapshotDate": "2026-12-07"
     },
     {
       "id": "5eedfb207c7a",
@@ -1827,8 +1854,8 @@
       "policyRelevance": 44,
       "score": 51,
       "originalTitle": "South Korea's 2027 education budget set at W119.23tr, up W12.87tr",
-      "titleKo": "한국의 2027년 교육 예산, 119조 2,300억 원으로 책정(12조 8,700억 원 증가)",
-      "summaryKo": "한국의 2027년 교육 예산, 119조 2,300억 원으로 책정(12조 8,700억 원 증가) 헤럴드경제",
+      "titleKo": "한국의 2027년 교육 예산, 119조 2,300억 원으로 책정, 12조 8,700억 원 증가",
+      "summaryKo": "한국의 2027년 교육 예산, 119조 2,300억 원으로 책정(전년 대비 12조 8,700억 원 증가) 헤럴드경제",
       "snapshotDate": "2026-12-08"
     },
     {
@@ -2386,7 +2413,7 @@
       "score": 30,
       "originalTitle": "Ministry of Education to Share Outstanding Region-Led Talent Development Models",
       "titleKo": "교육부, 우수한 지역 주도형 인재 육성 모델 공유 예정",
-      "summaryKo": "교육부는 지역 고등학교, 대학교, 기업 및 ...이 참여하는 '지역 주도 인재 개발'의 모범 사례를 공유할 예정입니다.",
+      "summaryKo": "교육부는 지역 고등학교, 대학교, 기업 등이 참여하는 '지역 주도 인재 육성'의 모범 사례를 공유하고, ...",
       "snapshotDate": "2026-12-08"
     },
     {
@@ -2418,18 +2445,18 @@
       "snapshotDate": "2026-12-04"
     },
     {
-      "id": "f0558f666283",
+      "id": "632cc40f3773",
       "title": "South Korea rocked by AI exam cheating",
-      "url": "https://www.msn.com/en-gb/news/other/south-korea-rocked-by-ai-exam-cheating/ar-AA2iFqs7",
-      "source": "The Week UK on MSN",
+      "url": "https://www.yahoo.com/news/world/articles/south-korea-rocked-ai-exam-233934733.html",
+      "source": "Yahoo",
       "kind": "foreign",
-      "publishedAt": "2026-12-01T15:39:34.000Z",
-      "description": "Raft of last-minute measures introduced for country’s key test after student admitted to using AI ...",
+      "publishedAt": "2026-12-01T15:39:00.000Z",
+      "description": "South Korea has been \"gripped by fears\" of AI-enabled exam cheating, said The Guardian. Education officials have taken extraordinary measures to maintain the integrity of a crucial university entrance ...",
       "category": "입시·사교육",
       "score": 30,
       "originalTitle": "South Korea rocked by AI exam cheating",
-      "titleKo": "AI 시험 부정행위로 들썩이는 대한민국",
-      "summaryKo": "학생이 AI를 사용했다고 인정한 후 국가의 주요 시험을 위해 도입된 막바지 조치...",
+      "titleKo": "AI 시험 부정행위로 발칵 뒤집힌 한국",
+      "summaryKo": "가디언은 한국이 AI를 활용한 시험 부정행위에 대한 \"우려에 휩싸여 있다\"고 전했다. 교육 당국은 중요한 대학 입학 시험의 공정성을 유지하기 위해 특별한 조치를 취했습니다...",
       "snapshotDate": "2026-12-08"
     },
     {
@@ -4220,8 +4247,8 @@
       "category": "AI·디지털",
       "score": 30,
       "originalTitle": "South Korea aims to expand AI-focused schools to 1,500",
-      "titleKo": "한국, AI 특성화 학교 1,500곳으로 확대 목표",
-      "summaryKo": "한국은 내년에 AI 중심 학교를 1,500개로 확대하고 스마트 농업, 로봇 공학, 프로그래밍, 데이터 분석을 수업에 추가할 계획입니다.",
+      "titleKo": "한국, AI 특성화 학교 1,500개로 확대 목표",
+      "summaryKo": "한국은 내년에 AI 중심 학교를 1,500개로 확대하고, 스마트 농업, 로봇 공학, 프로그래밍, 데이터 분석을 교실 수업에 추가할 계획입니다.",
       "snapshotDate": "2026-12-08"
     },
     {
@@ -5894,7 +5921,7 @@
       "category": "입시·사교육",
       "score": 30,
       "originalTitle": "South Korea Toughens School Exam Rules After Smart-Device Cheating Scandal",
-      "titleKo": "스마트 기기를 이용한 부정행위 사건 이후 한국, 학교 시험 규정 강화",
+      "titleKo": "스마트 기기 부정행위 스캔들 이후 한국, 학교 시험 규정 강화",
       "summaryKo": "서울, 11월 24일 (로이터) - 최은옥 대한민국 교육부 장관 권한대행은 24일 부정행위가 발생한 모든 시험에서 학생들에게 0점을 부여하는 것을 포함한 시험 부정행위 방지를 위한 더욱 엄격한 규정을 발표했다.",
       "snapshotDate": "2026-12-08"
     },
@@ -8374,34 +8401,6 @@
       "policyRelevance": 65,
       "score": 66,
       "snapshotDate": "2026-11-21"
-    },
-    {
-      "id": "1f5ce0acf0b0",
-      "title": "국회 교육위, 내년 교육예산 3.8조 증액",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zeE1maHEtV1dmbFcteHNtNWJQTzV1UDUxZ3ZYQ3IzUXRYaXRBUG9ETlJRdmdBMEtseUo3RjJiR0hVUkNvM3ZpQ2t6RUVBaE1OaUxCNm05OWtnNFF4RWRj?oc=5",
-      "source": "한국교육신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-17T22:07:20.000Z",
-      "description": "국회 교육위, 내년 교육예산 3.8조 증액 한국교육신문",
-      "category": "재정·법령",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-11-21"
-    },
-    {
-      "id": "abcb89e32f85",
-      "title": "오석진 '사람 키우는 교육, 미래 꿈꾸는 학교' 본격 실현",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%98%A4%EC%84%9D%EC%A7%84-%EC%82%AC%EB%9E%8C-%ED%82%A4%EC%9A%B0%EB%8A%94-%EA%B5%90%EC%9C%A1-%EB%AF%B8%EB%9E%98-%EA%BF%88%EA%BE%B8%EB%8A%94-%ED%95%99%EA%B5%90-%EB%B3%B8%EA%B2%A9-%EC%8B%A4%ED%98%84/ar-AA2hF9Un",
-      "source": "뉴시스 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-17T18:19:59.000Z",
-      "description": "오석진 대전시교육감이 올해 주요성과와 내년 주요 정책을 발표했다. 오 교육감은 18일 대전시의회에서 열린 시정연설에서 \"지난 7월 취임 이후 '사람을 키우는 교육, 미래를 꿈꾸는 학교'라는 교육비전 아래 인간 중심·자기 주도·미래 지향의 가치를 반영한 정책체계 마련에 주력했다\"며 \"내년부터 이를 학교 현장에 본격 실현하겠다\"고 말했다. 시교육청은 내년에 ' ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 86,
-      "snapshotDate": "2026-11-20"
     }
   ]
 }
