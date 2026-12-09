@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T05:58:45.583Z",
-  "generatedAtKST": "2026-12-09T14:58:43.084+09:00",
+  "generatedAt": "2026-12-09T06:52:21.381Z",
+  "generatedAtKST": "2026-12-09T15:52:18.116+09:00",
   "date": "2026-12-09",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 22,
-    "domesticGoogle": 169,
-    "foreignBing": 9,
-    "foreignGoogle": 259,
-    "carried": 102,
-    "rawUnique": 399,
-    "policyRejected": 308,
+    "domesticBing": 21,
+    "domesticGoogle": 167,
+    "foreignBing": 10,
+    "foreignGoogle": 260,
+    "carried": 182,
+    "rawUnique": 405,
+    "policyRejected": 311,
     "policyKept": 80
   },
   "briefing": [
@@ -267,17 +267,17 @@
       "score": 88
     },
     {
-      "id": "cb59ee2b59a2",
-      "title": "교육감협의회 “수업·급식·돌봄 우선 보호…국가정책 비용은 국비로”",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RkNHalVVc2k5QkhXRjlyM29yd1RlX1Z1ZGFIb2dveENlNi1Za25sRzNYZVQzMUd3WWVNZGZpSXE3YlVNeUpXX2I5a3pMdzZUNlV4RUJUbzNhUkk1UnB3Wkw3Sm8wdkp6TzRsMTRB0gFuQVVfeXFMTzZGQ0dqVVVzaTlCSFdGOXIzb3J3VGVfVnVkYUhvZ294Q2U2LVlrbmxHM1hlVDMxR3dZZU1kZmlJcTdiVU15SldfYjlrekx3NlQ2VXhFQlRvM2FSSTVScHdaTDdKbzB2SnpPNGwxNEE?oc=5",
-      "source": "중부매일",
+      "id": "56c399b69bac",
+      "title": "교육부•EBS, 정시 합격 가능성 무료 분석⋯대학별 지원 전략 돕는다",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uU3FtNDhXN196eHQzT3h2bllybTladzVqQUhvLVl6UDI1YngwQWhCYmNPODItUDhETjhGSEFCb1lsZHdSRFJ6MzlQaGw0ZUVqdml1Nk1HZjVxZDNOYk1Daw?oc=5",
+      "source": "메트로신문",
       "kind": "domestic",
-      "publishedAt": "2026-12-08T06:27:37.000Z",
-      "description": "교육감협의회 “수업·급식·돌봄 우선 보호…국가정책 비용은 국비로” 중부매일",
-      "category": "교원·조직",
+      "publishedAt": "2026-12-09T05:42:13.000Z",
+      "description": "교육부•EBS, 정시 합격 가능성 무료 분석⋯대학별 지원 전략 돕는다 메트로신문",
+      "category": "입시·사교육",
       "feedProvider": "google",
-      "policyRelevance": 77,
-      "score": 88
+      "policyRelevance": 75,
+      "score": 87
     },
     {
       "id": "5d87e10ddb4a",
@@ -397,6 +397,19 @@
       "score": 79
     },
     {
+      "id": "cb59ee2b59a2",
+      "title": "교육감협의회 “수업·급식·돌봄 우선 보호…국가정책 비용은 국비로”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RkNHalVVc2k5QkhXRjlyM29yd1RlX1Z1ZGFIb2dveENlNi1Za25sRzNYZVQzMUd3WWVNZGZpSXE3YlVNeUpXX2I5a3pMdzZUNlV4RUJUbzNhUkk1UnB3Wkw3Sm8wdkp6TzRsMTRB0gFuQVVfeXFMTzZGQ0dqVVVzaTlCSFdGOXIzb3J3VGVfVnVkYUhvZ294Q2U2LVlrbmxHM1hlVDMxR3dZZU1kZmlJcTdiVU15SldfYjlrekx3NlQ2VXhFQlRvM2FSSTVScHdaTDdKbzB2SnpPNGwxNEE?oc=5",
+      "source": "중부매일",
+      "kind": "domestic",
+      "publishedAt": "2026-12-08T06:27:37.000Z",
+      "description": "교육감협의회 “수업·급식·돌봄 우선 보호…국가정책 비용은 국비로” 중부매일",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 77,
+      "score": 78
+    },
+    {
       "id": "85e8be7b0dd8",
       "title": "세종시교육청, 진단·수업·맞춤형 지원 연계해 기초학력 보장",
       "url": "https://www.dtnews24.com/news/articleView.html?idxno=818180",
@@ -418,32 +431,6 @@
       "publishedAt": "2026-12-08T07:59:09.000Z",
       "description": "AI가 고등학생 진로·과목 선택·대학 진학 설계 돕는다…교육부, ‘진로쌤’ 운영 개시 인공지능신문",
       "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 77
-    },
-    {
-      "id": "b8da34008f30",
-      "title": "충남교육청, 독자 AI 구축 속도…학생 맞춤교육·디지털 안전망 강화",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uV1FsS0l3SDJjRUV0NVFpaUp5LTdicWdiNmdWcjNGOVVQSXJfT3BPcHo0dDRaQmp3d2UxRjEyb2c4NUswUS1ObVJsYVBwZnFWd29JaGwxTGQ1Q3huZ09jRkRncFVISnM?oc=5",
-      "source": "교육플러스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-08T06:20:29.000Z",
-      "description": "충남교육청, 독자 AI 구축 속도…학생 맞춤교육·디지털 안전망 강화 교육플러스",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 77
-    },
-    {
-      "id": "ec9d2f143499",
-      "title": "인천시교육청, 5·18 역사 현장 교원 연수 첫 운영",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GeUVPOGh5V2JITHBIRHJteFhrYUc4ay1QbDMwQUpDZVJMelFfU1c4WWlaUEdKUWlOMnNfVkJsSzlXSnFYQ3BLWlAxWEQ?oc=5",
-      "source": "시사 앤 뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-08T06:10:17.000Z",
-      "description": "인천시교육청, 5·18 역사 현장 교원 연수 첫 운영 시사 앤 뉴스",
-      "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 77
@@ -540,6 +527,19 @@
       "score": 74
     },
     {
+      "id": "09873c73e68a",
+      "title": "교육감협의회“흔들림 없이, 아이들의 교실을 끝까지 지키겠습니다”",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DeEdsOXBVOUJnUThBajhMa1lUX0didHVaX0dUcFcxbFFlc25TLTRMa2U3NkVlazgyOEJFellETzd1R3FpOVlmeDdVcEpBT2VCd01mUGFRdGZYdlF2bmprUmZ2UQ?oc=5",
+      "source": "시사뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-08T13:34:47.000Z",
+      "description": "교육감협의회“흔들림 없이, 아이들의 교실을 끝까지 지키겠습니다” 시사뉴스",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74
+    },
+    {
       "id": "908fc836e4f1",
       "title": "교육부, 청년 4만5천 명 실무인재 양성 '2027년 첨단산업·청년도약 부트캠프' 확대",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRX21RQm85eS1yNTcxRl9jOXJRR1JRcmVMdjJYb21BVUg4bjhuSW1Vbk9yZmwxOVYwX1lnS3MxREg2T0R2eEJKZVFQdHUyTXQxNGJ2cEo3WlJIWHRLUlhwTkkwSjBPanJoM2ZUdFZ0anQ?oc=5",
@@ -579,6 +579,19 @@
       "score": 73
     },
     {
+      "id": "3e84d0afc8ac",
+      "title": "서울시교육청, ‘모두를 위한 기본교육’ 온라인 캠페인…12월 한 달간 진행",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkVDZ0Q3RaM3FDcnBZZGhXWGJpUDFRMTZ3dmp1VFVpR1IwZTRpWVdaMjg4cVRqdGx3MERRWVpwcTBiZXloRmVMbUgxNTBNaUVZNUhzVHg1TG5BZE1UREp1T1NvZ3htdw?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-09T00:15:35.000Z",
+      "description": "서울시교육청, ‘모두를 위한 기본교육’ 온라인 캠페인…12월 한 달간 진행 한국대학신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 73
+    },
+    {
       "id": "cc4e4207afd2",
       "title": "충남교육청, 학부모 명예훼손 혐의 고발… 교육감 명의 직접 대응",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sV3lfd2RBVVRWNHF3a0QzSXdVZTh4RlRjbFZ5NzdJQzVHQWRvakRsWGt4YmV4MDYzWjZWMG1CZWdwYlRsR1U1RlhsU0Jlb2lTM2lJ?oc=5",
@@ -587,19 +600,6 @@
       "publishedAt": "2026-12-08T23:21:39.000Z",
       "description": "충남교육청, 학부모 명예훼손 혐의 고발… 교육감 명의 직접 대응 아산데일리",
       "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 73
-    },
-    {
-      "id": "626abd939ee2",
-      "title": "전문대교협, ‘2026년 전문대학인상’ 수상자 6명 시상…교육·산학협력 공로",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00Tk9XaUZUSWZzcEsyazZPRG9LQUd3cHczOHJjWkNwVVlNdTVPVkdwbXFrRmJfMEp1VUdmUERGTFNSR2tMVm5kZFVCN01yd283eFJqRjNveHhKWTlfLUU1QmdQRl9hZw?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-08T06:09:35.000Z",
-      "description": "전문대교협, ‘2026년 전문대학인상’ 수상자 6명 시상…교육·산학협력 공로 한국대학신문",
-      "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 73
@@ -616,6 +616,19 @@
       "feedProvider": "google",
       "policyRelevance": 57,
       "score": 73
+    },
+    {
+      "id": "da966d9ffc1f",
+      "title": "한국영유아보육교육진흥원·한국어린이집총연합회, 2회 한국 영유아 보육·교육 정책 포럼 개최",
+      "url": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EA%B5%AD%EC%98%81%EC%9C%A0%EC%95%84%EB%B3%B4%EC%9C%A1%EA%B5%90%EC%9C%A1%EC%A7%84%ED%9D%A5%EC%9B%90-%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C-2%ED%9A%8C-%ED%95%9C%EA%B5%AD-%EC%98%81%EC%9C%A0%EC%95%84-%EB%B3%B4%EC%9C%A1-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85-%ED%8F%AC%EB%9F%BC-%EA%B0%9C%EC%B5%9C/ar-AA2j44vM",
+      "source": "베이비뉴스 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-07T18:01:48.000Z",
+      "description": "한국영유아보육·교육진흥원(원장 조용남, 이하 진흥원)과 한국어린이집총연합회(회장 임진숙, 이하 한어총)는 2회 한국 영유아 보육·교육 정책 포럼을 7일 국회의원회관 대회의실에서 개최했다고 7일 밝혔다. 이번 정책 포럼은 국회 교육위원회 간사인 고민정 더불어민주당 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 72
     },
     {
       "id": "4be27bd7f4d8",
@@ -669,7 +682,7 @@
       "policyRelevance": 69,
       "score": 68,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development and the use of digital education systems",
-      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
+      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구",
       "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 Zawya"
     },
     {
@@ -685,8 +698,34 @@
       "policyRelevance": 69,
       "score": 68,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development, use of digital education systems",
-      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
+      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 사례 조사",
       "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 UrduPoint"
+    },
+    {
+      "id": "b8da34008f30",
+      "title": "충남교육청, 독자 AI 구축 속도…학생 맞춤교육·디지털 안전망 강화",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uV1FsS0l3SDJjRUV0NVFpaUp5LTdicWdiNmdWcjNGOVVQSXJfT3BPcHo0dDRaQmp3d2UxRjEyb2c4NUswUS1ObVJsYVBwZnFWd29JaGwxTGQ1Q3huZ09jRkRncFVISnM?oc=5",
+      "source": "교육플러스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-08T06:20:29.000Z",
+      "description": "충남교육청, 독자 AI 구축 속도…학생 맞춤교육·디지털 안전망 강화 교육플러스",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 67
+    },
+    {
+      "id": "ec9d2f143499",
+      "title": "인천시교육청, 5·18 역사 현장 교원 연수 첫 운영",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GeUVPOGh5V2JITHBIRHJteFhrYUc4ay1QbDMwQUpDZVJMelFfU1c4WWlaUEdKUWlOMnNfVkJsSzlXSnFYQ3BLWlAxWEQ?oc=5",
+      "source": "시사 앤 뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-08T06:10:17.000Z",
+      "description": "인천시교육청, 5·18 역사 현장 교원 연수 첫 운영 시사 앤 뉴스",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 67
     },
     {
       "id": "d1569ce473c3",
@@ -793,19 +832,6 @@
       "score": 64
     },
     {
-      "id": "36204c3e9268",
-      "title": "교육감협의회 “흔들림 없이, 아이들의 교실을 끝까지 지키겠습니다”",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15OXFjbXdsSFc0SFdwVHpOX29YWkNMVDVtOVZ5cmIyeXk2UXVPZVE3V0lmZWZiNjk4TVlmZXA0aWUzakFuS3VCN0hLY1lNTndieTRFX0RFZ19wdkZ5bnBZMGVuaktpTC1ERE1nV2tKQQ?oc=5",
-      "source": "뉴스파이어",
-      "kind": "domestic",
-      "publishedAt": "2026-12-07T15:00:13.000Z",
-      "description": "교육감협의회 “흔들림 없이, 아이들의 교실을 끝까지 지키겠습니다” 뉴스파이어",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 64
-    },
-    {
       "id": "edb2a9e94c01",
       "title": "대한민국교육감협의회, 교육으로 지역소멸 위기 극복 해법 모색",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ld2pEOEtkOUQ4MWd6aDZGY3BoVHdpNnd1OUVxZENWUjJpM3RFVXpZTFpxRzVMd0U5QW5NRDRNbUJuZlUzOGxFeTJuekI3RFpNQVJlMWt4SWVzYTdNbUtmWTBfQQ?oc=5",
@@ -830,6 +856,19 @@
       "feedProvider": "google",
       "policyRelevance": 47,
       "score": 64
+    },
+    {
+      "id": "626abd939ee2",
+      "title": "전문대교협, ‘2026년 전문대학인상’ 수상자 6명 시상…교육·산학협력 공로",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00Tk9XaUZUSWZzcEsyazZPRG9LQUd3cHczOHJjWkNwVVlNdTVPVkdwbXFrRmJfMEp1VUdmUERGTFNSR2tMVm5kZFVCN01yd283eFJqRjNveHhKWTlfLUU1QmdQRl9hZw?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-08T06:09:35.000Z",
+      "description": "전문대교협, ‘2026년 전문대학인상’ 수상자 6명 시상…교육·산학협력 공로 한국대학신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 63
     },
     {
       "id": "40a48518af37",
@@ -1025,45 +1064,6 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 61
-    },
-    {
-      "id": "fcd3965a2220",
-      "title": "교육연구정보원, 학습연구년 교사 정책개발연구 성과 공유 : 네이버 블로그",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOC0zb0RRajVuWU81SHF4S2toUV9lUzR2ZS1LemYxc0duUjN4OWVuSld5SUIxQzJ5WGIxS3AyLVFSaFF6bzhwYjNGMzllT09fU2FtczY1RDdnWi1QemExZXlwbmFpQWFYOTIwU0V5S3dCRS12WWhWb0NQVEk1OGdwSDRaNUFsNDdkSlhNNElodw?oc=5",
-      "source": "Naver Blog",
-      "kind": "domestic",
-      "publishedAt": "2026-12-07T00:00:27.000Z",
-      "description": "교육연구정보원, 학습연구년 교사 정책개발연구 성과 공유 : 네이버 블로그 Naver Blog",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
-      "id": "6456aa467bbc",
-      "title": "올해 대입 부정행위 논란…대학생들에게 물었더니 답변이 충격적",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YQjJMQWxfWUw4ZFdnV3dOc3lTSGljMW9pZEtVQkdFZmJqTmFLSDBTRUk5SGwxd083TVQ0Z09rLWt0T1RSRDNYYjJEbDY0QkR1WXlLbUN3?oc=5",
-      "source": "위키트리",
-      "kind": "domestic",
-      "publishedAt": "2026-12-06T00:13:00.000Z",
-      "description": "올해 대입 부정행위 논란…대학생들에게 물었더니 답변이 충격적 위키트리",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 52,
-      "score": 60
-    },
-    {
-      "id": "5aae5be122bf",
-      "title": "[2028 대입] 중앙대, 통합과학 2등급이 1등급으로? 대학마다 확 달라진 수능 계산법",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1WVBKQzZ5SmlOQ0xqTVY1OU5MSEFrR0hLTGlJd0VTQkEwMVhXTWhTNV90N3BvZ3ZmUkJWdXNoczRrUVJxM3BEOG41ZU5uWnBVcFZndGJVamJWRTdQbjVkeGRHUV9JUQ?oc=5",
-      "source": "교육을 비추다",
-      "kind": "domestic",
-      "publishedAt": "2026-12-05T10:23:01.000Z",
-      "description": "[2028 대입] 중앙대, 통합과학 2등급이 1등급으로? 대학마다 확 달라진 수능 계산법 교육을 비추다",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 59
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1073,7 +1073,7 @@
     "throughDate": "2026-12-09",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-07T15:00:00.000Z",
-    "windowEnd": "2026-12-09T05:58:45.583Z",
+    "windowEnd": "2026-12-09T06:52:21.381Z",
     "itemIds": [
       "a874575d4011",
       "d286ab59d39a",
@@ -1089,54 +1089,57 @@
       "ead7b01d9b91",
       "83d2a5e34780",
       "fd3d58e31f23",
-      "cb59ee2b59a2",
+      "56c399b69bac",
       "b219e8ff65bc",
       "9ec8ebff023a",
       "f578d11355c7",
       "cd717924a30c",
       "7bf882981f30",
       "1f04c5119354",
+      "cb59ee2b59a2",
       "85e8be7b0dd8",
       "9455e802b8b0",
-      "b8da34008f30",
-      "ec9d2f143499",
       "11204a578d65",
       "479e94654597",
       "67a996fdf5fa",
       "8806e51deb13",
+      "09873c73e68a",
       "908fc836e4f1",
       "b0fea39f8da9",
       "bb807fe410a1",
+      "3e84d0afc8ac",
       "cc4e4207afd2",
-      "626abd939ee2",
+      "da966d9ffc1f",
       "4be27bd7f4d8",
       "932d74888151",
       "51a6d21e5270",
       "e1730d3de046",
+      "b8da34008f30",
+      "ec9d2f143499",
       "d1569ce473c3",
       "532ceb793cd0",
       "96723b1fbd61",
-      "36204c3e9268",
+      "626abd939ee2",
       "40a48518af37",
       "b73582b45c40",
       "f295aee94adb"
     ],
     "stats": {
-      "total": 45,
+      "total": 48,
       "official": 7,
-      "domestic": 37,
+      "domestic": 40,
       "foreign": 1
     },
     "headline": "오늘 아침 교육뉴스는 교원·조직·입시·사교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 45건이 확인됐습니다. 교육부는 정시 합격 예측서비스(EBSi) 실시, 나에게 맞는 대입 전략을 무료로 지원한다, 2027년 첨단산업 특성화대학 재정지원 사업 공고 안내와 해외 한국어반 3,133개교 개설,전 세계 교실에서 배우는 한국어 등을 공식 발표했습니다. 국내 언론에서는 교육감협의회 “교실 끝까지 지키겠다”…교육활동 예산 우선 편성와 2027학년도 수능 정시 합격 예측·모의 지원 서비스 무료 가동 등이 주요하게 다뤄졌습니다. 해외에서는 교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 관련 보도가 확인됐습니다. 전체적으로는 교원·조직·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 48건이 확인됐습니다. 교육부는 정시 합격 예측서비스(EBSi) 실시, 나에게 맞는 대입 전략을 무료로 지원한다, 2027년 첨단산업 특성화대학 재정지원 사업 공고 안내와 해외 한국어반 3,133개교 개설,전 세계 교실에서 배우는 한국어 등을 공식 발표했습니다. 국내 언론에서는 교육감협의회 “교실 끝까지 지키겠다”…교육활동 예산 우선 편성와 2027학년도 수능 정시 합격 예측·모의 지원 서비스 무료 가동 등이 주요하게 다뤄졌습니다. 해외에서는 교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구 관련 보도가 확인됐습니다. 전체적으로는 교원·조직·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "교원·조직",
-        "summary": "교육감협의회 “교실 끝까지 지키겠다”…교육활동 예산 우선 편성 · 교육감협의회 “수업·급식·돌봄 우선 보호…국가정책 비용은 국비로” · 대교협, 2027년 교직원 연수 141개 과정 운영…AI 에이전트 확대",
+        "summary": "교육감협의회 “교실 끝까지 지키겠다”…교육활동 예산 우선 편성 · 대교협, 2027년 교직원 연수 141개 과정 운영…AI 에이전트 확대 · 충남교육청,'2026 충남 학교 환경교육 성과 나눔 자리' 개최",
         "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
         "sources": [
           "한국대학신문",
-          "중부매일"
+          "충청일보"
         ]
       },
       {

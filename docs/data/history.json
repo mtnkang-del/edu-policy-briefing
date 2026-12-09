@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:59:14.281Z",
+  "generatedAt": "2026-12-09T06:52:51.553Z",
   "retentionDays": 30,
   "days": [
     "2026-12-09",
@@ -33,6 +33,20 @@
     "2026-11-10"
   ],
   "items": [
+    {
+      "id": "56c399b69bac",
+      "title": "교육부•EBS, 정시 합격 가능성 무료 분석⋯대학별 지원 전략 돕는다",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uU3FtNDhXN196eHQzT3h2bllybTladzVqQUhvLVl6UDI1YngwQWhCYmNPODItUDhETjhGSEFCb1lsZHdSRFJ6MzlQaGw0ZUVqdml1Nk1HZjVxZDNOYk1Daw?oc=5",
+      "source": "메트로신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-09T05:42:13.000Z",
+      "description": "교육부•EBS, 정시 합격 가능성 무료 분석⋯대학별 지원 전략 돕는다 메트로신문",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 87,
+      "snapshotDate": "2026-12-09"
+    },
     {
       "id": "b219e8ff65bc",
       "title": "수능 성적 발표 D-2…EBSi로 대입 전략 짜볼까",
@@ -157,6 +171,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 82,
+      "snapshotDate": "2026-12-09"
+    },
+    {
+      "id": "3e84d0afc8ac",
+      "title": "서울시교육청, ‘모두를 위한 기본교육’ 온라인 캠페인…12월 한 달간 진행",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkVDZ0Q3RaM3FDcnBZZGhXWGJpUDFRMTZ3dmp1VFVpR1IwZTRpWVdaMjg4cVRqdGx3MERRWVpwcTBiZXloRmVMbUgxNTBNaUVZNUhzVHg1TG5BZE1UREp1T1NvZ3htdw?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-09T00:15:35.000Z",
+      "description": "서울시교육청, ‘모두를 위한 기본교육’ 온라인 캠페인…12월 한 달간 진행 한국대학신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 73,
       "snapshotDate": "2026-12-09"
     },
     {
@@ -297,6 +325,20 @@
       "snapshotDate": "2026-12-09"
     },
     {
+      "id": "09873c73e68a",
+      "title": "교육감협의회“흔들림 없이, 아이들의 교실을 끝까지 지키겠습니다”",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DeEdsOXBVOUJnUThBajhMa1lUX0didHVaX0dUcFcxbFFlc25TLTRMa2U3NkVlazgyOEJFellETzd1R3FpOVlmeDdVcEpBT2VCd01mUGFRdGZYdlF2bmprUmZ2UQ?oc=5",
+      "source": "시사뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-08T13:34:47.000Z",
+      "description": "교육감협의회“흔들림 없이, 아이들의 교실을 끝까지 지키겠습니다” 시사뉴스",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74,
+      "snapshotDate": "2026-12-09"
+    },
+    {
       "id": "fb8e8545c14e",
       "title": "\"AI 시대, '줄세우기 수능' 수명 다했다…2032년 절대평가 전환·대학서열 구조 혁파 동시 추진해야\"",
       "url": "https://www.ajunews.com/view/20261208194244911",
@@ -419,7 +461,7 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 88,
+      "score": 78,
       "snapshotDate": "2026-12-09"
     },
     {
@@ -433,7 +475,7 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
+      "score": 67,
       "snapshotDate": "2026-12-09"
     },
     {
@@ -447,7 +489,7 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
+      "score": 67,
       "snapshotDate": "2026-12-09"
     },
     {
@@ -461,7 +503,7 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 73,
+      "score": 63,
       "snapshotDate": "2026-12-09"
     },
     {
@@ -519,7 +561,7 @@
       "policyRelevance": 69,
       "score": 68,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development and the use of digital education systems",
-      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
+      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구",
       "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 Zawya",
       "snapshotDate": "2026-12-09"
     },
@@ -670,8 +712,8 @@
       "category": "유·초중등",
       "feedProvider": "bing",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-08"
+      "score": 72,
+      "snapshotDate": "2026-12-09"
     },
     {
       "id": "36204c3e9268",
@@ -684,8 +726,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 47,
-      "score": 64,
-      "snapshotDate": "2026-12-09"
+      "score": 74,
+      "snapshotDate": "2026-12-08"
     },
     {
       "id": "1fb50bb786ee",
@@ -731,7 +773,7 @@
       "policyRelevance": 69,
       "score": 68,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development, use of digital education systems",
-      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
+      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 사례 조사",
       "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 UrduPoint",
       "snapshotDate": "2026-12-09"
     },
@@ -943,7 +985,7 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 61,
-      "snapshotDate": "2026-12-09"
+      "snapshotDate": "2026-12-08"
     },
     {
       "id": "1541cbf8bf88",
@@ -1163,8 +1205,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 52,
-      "score": 60,
-      "snapshotDate": "2026-12-09"
+      "score": 70,
+      "snapshotDate": "2026-12-08"
     },
     {
       "id": "783511a1f7d9",
@@ -1356,8 +1398,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 59,
-      "snapshotDate": "2026-12-09"
+      "score": 69,
+      "snapshotDate": "2026-12-08"
     },
     {
       "id": "6f863d1dbe29",
@@ -8357,48 +8399,6 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-11-22"
-    },
-    {
-      "id": "5ee13a6a0994",
-      "title": "[단독] 교육부, 지난해 수능 시험지 전체 보관 지시…AI 부정행위 사례 잡는다",
-      "url": "https://www.msn.com/ko-kr/news/other/%EB%8B%A8%EB%8F%85-%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%A7%80%EB%82%9C%ED%95%B4-%EC%88%98%EB%8A%A5-%EC%8B%9C%ED%97%98%EC%A7%80-%EC%A0%84%EC%B2%B4-%EB%B3%B4%EA%B4%80-%EC%A7%80%EC%8B%9C-ai-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-%EC%82%AC%EB%A1%80-%EC%9E%A1%EB%8A%94%EB%8B%A4/ar-AA2hKcx7",
-      "source": "국민일보 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-19T05:12:00.000Z",
-      "description": "교육부가 2026학년도 대입수학능력시험 시험지를 보관하라고 각 시·도교육청에 지시한 것으로 확인됐다. 이에 따라 인공지능(AI) 부정행위 의심 사례에 대한 정부 조사가 지난해 수능까지 확대될 것으로 관측된다. 19일 국민일보 취재를 종합하면 교육부는 전날(18일) “별도의 조치가 있을 때까지 지난해 수능 시험지를 보관해달라”는 내용의 공문을 각 시·도교육청 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 77,
-      "score": 80,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "3b98bf4fda7d",
-      "title": "교육부 “수능 2차 위급재난문자, 오후 2시 21분 발송”",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbktYN1EzdnlTR1FzYzNqOEgxTGFZVGx6WEhOdFZNQy1tQ3puNVhQVDQ3R0FwVFBtM3BBNkZmbGJPTGdqd3dFZ3hQSWI4ZGVuOVRNRC1MZ2x3QdIBX0FVX3lxTE5MZHFNQno5bkdYNVVwOTk2NnFJdjVpWVFPeUhNbHRqdERJXzQyZmlneFNuVHVaa29NaDBDakd2VjRLNUdlTzB4TWlCRm1iOG9qWm1SbFBhVnZtMGFzVTBF?oc=5",
-      "source": "경향신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-19T04:14:00.000Z",
-      "description": "교육부 “수능 2차 위급재난문자, 오후 2시 21분 발송” 경향신문",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2026-11-22"
-    },
-    {
-      "id": "911738af781c",
-      "title": "교육부 \"수능 부정행위 98명…성적 발표 전 징계·이의제기 마무리\" [일문일답]",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%88%98%EB%8A%A5-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-98%EB%AA%85-%EC%84%B1%EC%A0%81-%EB%B0%9C%ED%91%9C-%EC%A0%84-%EC%A7%95%EA%B3%84-%EC%9D%B4%EC%9D%98%EC%A0%9C%EA%B8%B0-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%9D%BC%EB%AC%B8%EC%9D%BC%EB%8B%B5/ar-AA2hLKtT",
-      "source": "뉴스1 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-19T02:35:43.000Z",
-      "description": "[2027수능] 실제 스마트기기 활용 사례 5건…경찰 인계 건수 확인 중재난문자 시험 방해 시 시간 보전…성적 발표 전 징계 확정 (세종·서울=뉴스1) 조수빈 김재현 한민아 기자 = 2027학년도 대학수학능력시험(수능)에서 스마트기기 관련 부정행위로 적발된 수험생이 98명으로 집계됐다. 실제 스마트기기를 활용한 부정행위 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 90,
       "snapshotDate": "2026-11-22"
     }
   ]
