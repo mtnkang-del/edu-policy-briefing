@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-11T11:00:22.986Z",
-  "generatedAtKST": "2026-12-11T20:00:19.185+09:00",
+  "generatedAt": "2026-12-11T11:37:49.292Z",
+  "generatedAtKST": "2026-12-11T20:37:45.765+09:00",
   "date": "2026-12-11",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 26,
-    "domesticGoogle": 194,
+    "domesticBing": 22,
+    "domesticGoogle": 191,
     "foreignBing": 8,
-    "foreignGoogle": 252,
-    "carried": 75,
-    "rawUnique": 447,
-    "policyRejected": 329,
+    "foreignGoogle": 249,
+    "carried": 155,
+    "rawUnique": 439,
+    "policyRejected": 322,
     "policyKept": 80
   },
   "briefing": [
@@ -26,8 +26,8 @@
   "stats": {
     "total": 80,
     "official": 11,
-    "domestic": 69,
-    "foreign": 0
+    "domestic": 68,
+    "foreign": 1
   },
   "items": [
     {
@@ -249,19 +249,6 @@
       "publishedAt": "2026-12-10T12:19:08.000Z",
       "description": "교육부 소관 법안 '고등교육법'국회 본회의 통과 https://www.kotn.kr/",
       "category": "재정·법령",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 86
-    },
-    {
-      "id": "436b670e2d95",
-      "title": "대교협, 대입정보 격차 해소 및 사교육 없는 대입 준비 지원",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92UjVheS1ESEVZd25ZNEtMNkxpaFhkV0M0TWpDN3lKSzZ1eXNIbGtfYkRwSGxoUHNrb1QzTDQ3LW5XaGZRR0N4TFg3LTNtdXJaYkpPcHgwakxoX3lMejZRZVd3V2NIRENx0gFoQVVfeXFMT3ZSNWF5LURIRVl3blk0S0w2TGloWGRXQzRNakM3eUpLNnV5c0hsa19iRHBIbGhQc2tvVDNMNDctbldoZlFHQ3hMWDctM211clpiSk9weDBqTGhfeUx6NlFlV3dXY0hEQ3E?oc=5",
-      "source": "Usline(유스라인)",
-      "kind": "domestic",
-      "publishedAt": "2026-12-10T11:37:13.000Z",
-      "description": "대교협, 대입정보 격차 해소 및 사교육 없는 대입 준비 지원 Usline(유스라인)",
-      "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 86
@@ -553,6 +540,19 @@
       "score": 77
     },
     {
+      "id": "436b670e2d95",
+      "title": "대교협, 대입정보 격차 해소 및 사교육 없는 대입 준비 지원",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92UjVheS1ESEVZd25ZNEtMNkxpaFhkV0M0TWpDN3lKSzZ1eXNIbGtfYkRwSGxoUHNrb1QzTDQ3LW5XaGZRR0N4TFg3LTNtdXJaYkpPcHgwakxoX3lMejZRZVd3V2NIRENx0gFoQVVfeXFMT3ZSNWF5LURIRVl3blk0S0w2TGloWGRXQzRNakM3eUpLNnV5c0hsa19iRHBIbGhQc2tvVDNMNDctbldoZlFHQ3hMWDctM211clpiSk9weDBqTGhfeUx6NlFlV3dXY0hEQ3E?oc=5",
+      "source": "Usline(유스라인)",
+      "kind": "domestic",
+      "publishedAt": "2026-12-10T11:37:13.000Z",
+      "description": "대교협, 대입정보 격차 해소 및 사교육 없는 대입 준비 지원 Usline(유스라인)",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 76
+    },
+    {
       "id": "f72eb4d41890",
       "title": "“고교학점제 실패… 교육감 직선제 개편해야”",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RbVhaWTFxVFRMTVExbnhPb09xSGVEVHNkbG05NngteG5wYmZReXlzYTJQdDVZTTFsMEVCX3NwZjhBMmQ1VkZ4SEd5dHAtUC1WMU5Ba25sMHJrSHFtbGlj?oc=5",
@@ -616,6 +616,22 @@
       "feedProvider": "bing",
       "policyRelevance": 40,
       "score": 75
+    },
+    {
+      "id": "fa4e0b4840bc",
+      "title": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-counties to strengthen their understanding of the curriculum and improve parental participation in education. The initiative is being implemented by the Kenya Institute of Curriculum Development (KICD), in collaboration with the National Parents Association (NPA) and the Ministry of Education. The participants are expected to share the knowledge gained with parents in their respective schools, extending awareness of CBE and encouraging families to take a more active role in learners' education. The training seeks to help parents understand th",
+      "url": "https://news.google.com/rss/articles/CBMigAdBVV95cUxNYjBXeUJFSzc0QUVrNjN3bGFxU0k5aFVCV1h2WlY5Slp3WGhvc2RRU1JWT1VVQU83b3hRWWYyRV9WcURJRWxaWWl5UDR6V1daMERGa3dPR2ZNelhvX3JhOTNSRlVoZVlhcFdyc0FmS1BBT2dCeTk0cWo4ZXVYdkttdDFjRmtyWW1MWjN3eW1KS2xTNzQ1UlFvRnA2UUs5cTZWOEJhSzBMdWh4Y2tCX0xqbjdtVGc1VnMxRU1hME9LM2tWTTExZmJ6Y0pMV1JNdldWYXVEQlRWNW1UQmRNZDJlY05QODY4SW1iYk92T2Vld1RmazdhZEVUd2paa1lOSE5KNl90REllYUpGeDN1eEhvSnJ3NEI5M0g3VHlwU1hBRUJhUElrZVBKQXIwUEVhQ21ISmNmNWFSTjJQUjBOVVc5aUJaRWxDczBLb3hXSEJ0bkF2dExha3RMT2h1alBfOXViaWlqZUxTRndMRDlvTjdoQnVYVWdGRU4yazVxUk1zaWswdkNrSC1zTWVYeWVPTWdIRG1kbXJVdlhFeVdMQ0lBOG1LOURVbW9kcVZMNkpheUt6Q2VueDdhQVkyZC1uSmxxUEtncE5YbkhiSHBoZnVhYkFZWDAyUlhESHhOdTRzcFktaE8xNFFBWlQ3YkNPTTVNSlRMbWQ2WjI1WXRXX0FEMEZNV3ZUZTJDb3psSGhzWktYQTFtUDlvVUtTeFYyWUw1M2hQOU85NFlzWUJ5MXZqLWFWSDhSbjRXUElGZ3lzT0gzakxzMFVOODVtaXltWmlhUlhqSE04ejk0Q3BjYkQyNGR6bWpvSVRXVm00NTNGS21adXBIY3dPTVpzS1YwT2JhSVRZRGp1aE9oVWtPUXNDWTlYOEJvY0FnTnRFVUFLdXM5REpjVU5XSlZxblJCS2JKVDVRb2ljSVMtX0F4dWJQNEFzaDE0WXZuc3J6V3RRaVFnVFg3SlFPMlFNN1RhaEU3M05rLTJ2Slh3V2xzSjNQOHNkel8zWG9PeHZKaDN4MmRTc2daQVFrQ3ZLLWZuWi12Njh2WExBYm45SHk4V1dYZHRfdUt5WXBVY3U2SkkwZ1YwMVNtRzFvd20tZ2ZGX182QVM1b2VEWkZJQmhSVXVtVmJFZW1jc0JQeUxvQ2dpZkl5cHptaEJHMy1TTm14SFc0SXNsMHE1aWlLV1VMaUpmRA?oc=5",
+      "source": "Facebook",
+      "kind": "foreign",
+      "publishedAt": "2026-12-11T11:27:58.000Z",
+      "description": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-countie",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 53,
+      "score": 75,
+      "originalTitle": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-counties to strengthen their understanding of the curriculum and improve parental participation in education. The initiative is being implemented by the Kenya Institute of Curriculum Development (KICD), in collaboration with the National Parents Association (NPA) and the Ministry of Education. The participants are expected to share the knowledge gained with parents in their respective schools, extending awareness of CBE and encouraging families to take a more active role in learners' education. The training seeks to help parents understand th",
+      "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다.",
+      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다."
     },
     {
       "id": "b219e8ff65bc",
@@ -789,7 +805,7 @@
     {
       "id": "204f5adef8f8",
       "title": "교총 설문 응답자 91.8% 국교위 해체 필요…교육정책 책임 일원화 촉구",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9feklmU0VWMHR3Z0lTeXV2T2xwdGJ3ckcyTDRrUFJTYmhkVFQtMzRwQWo3M2dtNWprRFRlUHlRd1BRNkFHM0lheWlXMTVTN2JkV18xSjV5eTBvbUFzbjA1ZWxBZGJNVHJNWmxr?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YNTBabHZybW54dHlJMS1SUmYxdWF4bXVMSmx3TDFWNkY3bFBZZTVHbEdWc3c5OXktMVFQQU40dUxPa2pFNEs0TXdxekkwa3kxeFZFS2NpQzB4WkVZNzdOU0xZYmsxbEotS21UeA?oc=5",
       "source": "서울뉴스통신",
       "kind": "domestic",
       "publishedAt": "2026-12-10T01:32:00.000Z",
@@ -846,19 +862,6 @@
       "kind": "domestic",
       "publishedAt": "2026-12-11T08:03:01.000Z",
       "description": "거점국립대 교수들 “서울대 10개 만들기, 갈등 조장…고등교육 정책 전환해야” 서울신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 71
-    },
-    {
-      "id": "702526039294",
-      "title": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5Za1JFRVpNQkM5dDlENkhMWXRLdWJpSlBvbDJzUkVVeHVYLXFPczhvR25CSmJaRWZvUFhyREZyM1pNbms?oc=5",
-      "source": "한국공공정책신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T04:18:51.000Z",
-      "description": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제 한국공공정책신문",
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
@@ -1010,7 +1013,7 @@
     {
       "id": "2186ca56e7b2",
       "title": "수능 만점 재학생·졸업생 각각 2명…'부정행위' 채점제외 475명(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mNzhFWUtqM2tzSWJsRkQ3dXhjNUwzU2ZTaEg4ZG9HTEk0TUVYd0tNMl9ET2FRTVgxOHhwRl9sNllFQjRSSVVHcmRyeWhJdkVPQmhjTmRIR19wSVFVWEVNMNIBYEFVX3lxTE1mNzhFWUtqM2tzSWJsRkQ3dXhjNUwzU2ZTaEg4ZG9HTEk0TUVYd0tNMl9ET2FRTVgxOHhwRl9sNllFQjRSSVVHcmRyeWhJdkVPQmhjTmRIR19wSVFVWEVNMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwWjRxdWRCRWFpWUo3aml2ZHkyaGpzbFk2dGxQWGhvVm84WXUwdFZZVDFJTURJTFdvcGxyZW0wMk1KeDRwRjlSckp4Z3Y4cmFJeVJJRmE2RDE3TW_SAWBBVV95cUxNZjc4RVlLajNrc0libEZEN3V4YzVMM1NmU2hIOGRvR0xJNE1FWHdLTTJfRE9hUU1YMTh4cEZfbDZZRUI0UklVR3JkcnloSXZFT0JoY05kSEdfcElRVVhFTTA?oc=5",
       "source": "연합뉴스",
       "kind": "domestic",
       "publishedAt": "2026-12-10T06:11:04.000Z",
@@ -1067,7 +1070,7 @@
     "throughDate": "2026-12-11",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-09T15:00:00.000Z",
-    "windowEnd": "2026-12-11T11:00:22.986Z",
+    "windowEnd": "2026-12-11T11:37:49.292Z",
     "itemIds": [
       "53f59f52d81f",
       "50b8c8e3b43c",
@@ -1078,7 +1081,6 @@
       "2a39a293e881",
       "caad5fcb96d1",
       "9e99a7731f27",
-      "436b670e2d95",
       "97ae03b6bffd",
       "06819dce9c86",
       "132a9f289e0b",
@@ -1089,10 +1091,12 @@
       "e6d126c76eea",
       "2d7523302703",
       "c94c72ed6413",
+      "436b670e2d95",
       "f72eb4d41890",
       "27d1f002b5e9",
       "e094075f5dba",
       "a40261d8f525",
+      "fa4e0b4840bc",
       "2dd14391eebb",
       "5ff49299314f",
       "319786da32a0",
@@ -1108,7 +1112,6 @@
       "7442a5ae326e",
       "69d78c9605be",
       "445f29baef42",
-      "702526039294",
       "2ebc3910c4b1",
       "b57e7ccfad4b",
       "2e523a1037be",
@@ -1122,11 +1125,11 @@
     "stats": {
       "total": 49,
       "official": 4,
-      "domestic": 45,
-      "foreign": 0
+      "domestic": 44,
+      "foreign": 1
     },
     "headline": "오늘 아침 교육뉴스는 입시·사교육·고등교육·교원·조직 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 49건이 확인됐습니다. 교육부는 (한국교육과정평가원) 2027학년도 대학수학능력시험 채점 결과, 인공지능·융합교육의 결실을 나눈다와 2026년 방과후 돌봄·교육 시상식 개최 등을 공식 발표했습니다. 국내 언론에서는 AI로 커닝하면 10년간 수능 못 본다... 부정행위 제재 강화법 국회 통과와 교육부 소관 「고등교육법」 개정안 국회 통과…AI 부정행위 수능 최대 10년 응시 제한 등이 주요하게 다뤄졌습니다. 전체적으로는 입시·사교육·고등교육·교원·조직 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 49건이 확인됐습니다. 교육부는 (한국교육과정평가원) 2027학년도 대학수학능력시험 채점 결과, 인공지능·융합교육의 결실을 나눈다와 2026년 방과후 돌봄·교육 시상식 개최 등을 공식 발표했습니다. 국내 언론에서는 AI로 커닝하면 10년간 수능 못 본다... 부정행위 제재 강화법 국회 통과와 교육부 소관 「고등교육법」 개정안 국회 통과…AI 부정행위 수능 최대 10년 응시 제한 등이 주요하게 다뤄졌습니다. 해외에서는 학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다. 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·고등교육·교원·조직 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "입시·사교육",
