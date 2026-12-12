@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-11T11:38:18.977Z",
+  "generatedAt": "2026-12-12T11:27:36.942Z",
   "retentionDays": 30,
   "days": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-09",
     "2026-12-08",
@@ -28,10 +29,71 @@
     "2026-11-16",
     "2026-11-15",
     "2026-11-14",
-    "2026-11-13",
-    "2026-11-12"
+    "2026-11-13"
   ],
   "items": [
+    {
+      "id": "2cb4cb973395",
+      "title": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0x4cGhxTnN4ckFScDlyanl1VFVfZGRlNDVwcGpDUTBaaHdGSURNZW5XclhVNjB2R1VLVnhSOHpEZGE4bXo0MS0tSXlTVEM2WlE5MnlfWWp2MzE2RU9xYndOMHlJT3NHLWhwUkxqY3R6TjFCY2FHLVNGb0QwSHdmU1Ywa2YzNk5FY2hPcFhLbEhKV1czV2Z5UFBIaDMxN29ldTkxaVN2QU5PdEh6RzZBVkFoWU9ma1ZXa2k5WlJhLWxGX2tidm5GNm5JWTNKSGgtUDFwblNTbXRKeUlnMDVvZ9IB5gFBVV95cUxPbFdVSnJHWTByZ3c2SGwzN0t1OXF5M2xKSklpMVZCMVF1LTJUeWI5b2RFSHpKU3BFOV8xQ05Qa1ZjMDlublBMSVlDdFVBTE5uUlZJYXhOWXo1THRXTG96S0FiLWhFTUNodVBwMlEtS1VlNFhBNkx0cGxYU3ZCVDNabGZNVE9CaFpfTnZuclBTYW52MjZaY1J0Rjg0T1BQZDFSaUFxRXlDVXBvUzEtZEtkMVNIUjZfc3ZmV1E1LTNlUlctRlFieG8ySnBjMnoxYVNBTm1IR0lyRXU2eTFiajdsdjBseF9UQQ?oc=5",
+      "source": "The Korea Times",
+      "kind": "foreign",
+      "publishedAt": "2026-12-12T07:09:03.000Z",
+      "description": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year The Korea Times",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 44,
+      "score": 71,
+      "originalTitle": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
+      "titleKo": "시위대, 일본 정부에 13년 연속 한국인 학교에 대한 무상교육 정책 연장 촉구",
+      "summaryKo": "시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 확대 촉구 The Korea Times",
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "d012aa200f99",
+      "title": "[당신의 생각은] 4세 고시·영유 성공담도 자제하라?… 정부 지침에 학부모 술렁",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW5RYXdmdVM2elI4Q1lTZDB1SUVDdHJfd3dYV08tSWp3SzJHaUZWdS03QWhvSm84NzROQnkxR0ZYbWkxRE9GOTZQV2UzY1BiZjhldU93ZmxJX056MURxVERKMTY0S2ZFQlF4NHNNdGpuVmZkcFpFWVRUUEFQc0tvbFg5dFAyajhBdHQzUzE1RUFFY04ydy1ZNllkY0t3QdIBngFBVV95cUxQLW5RYXdmdVM2elI4Q1lTZDB1SUVDdHJfd3dYV08tSWp3SzJHaUZWdS03QWhvSm84NzROQnkxR0ZYbWkxRE9GOTZQV2UzY1BiZjhldU93ZmxJX056MURxVERKMTY0S2ZFQlF4NHNNdGpuVmZkcFpFWVRUUEFQc0tvbFg5dFAyajhBdHQzUzE1RUFFY04ydy1ZNllkY0t3QQ?oc=5",
+      "source": "Chosunbiz",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T21:08:14.000Z",
+      "description": "[당신의 생각은] 4세 고시·영유 성공담도 자제하라?… 정부 지침에 학부모 술렁 Chosunbiz",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 73,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "9a5a2c5b056b",
+      "title": "Korea's guidelines on early private education content spark debate",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcnBqYV9HUHdTWFQxQU5DRjRjMkZ3dEtmMFR6ZmsxVE9zdXh1WnpWTTl4Zi0tLVNYM2JPSDZoZ0JaNEtEUHJiMkM1UGRUNmRIUUVRbUNSbW9mSWRyekhfNTlPak1tUmJaUUQtTm5nb0FFdWpFTmt6b3ZucF95TXVzcHRXREw1cXRhVUtYSUtKR25fM1Vf0gGUAUFVX3lxTE9ycGphX0dQd1NYVDFBTkNGNGMyRnd0S2YwVHpmazFUT3N1eHVaelZNOXhmLS0tU1gzYk9INmhnQlo0S0RQcmIyQzVQZFQ2ZEhRRVFtQ1Jtb2ZJZHJ6SF81OU9qTW1SYlpRRC1ObmdvQUV1akVOa3pvdm5wX3lNdXNwdFdETDVxdGFVS1hJS0pHbl8zVV8?oc=5",
+      "source": "Chosunbiz",
+      "kind": "foreign",
+      "publishedAt": "2026-12-11T21:00:00.000Z",
+      "description": "Korea's guidelines on early private education content spark debate Chosunbiz",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 44,
+      "score": 67,
+      "originalTitle": "Korea's guidelines on early private education content spark debate",
+      "titleKo": "한국의 조기 사교육 콘텐츠 가이드라인이 논란을 불러일으키다",
+      "summaryKo": "조기 사교육 콘텐츠에 대한 한국의 가이드라인이 논란을 불러일으키다 Chosunbiz",
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "3df75389e3b8",
+      "title": "교육감협의회, 시·도교육청 국제교류 `5대 핵심과제` 제시…14일 최종보고회",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2SGpHdHg0UENMVFhIdVE4bG5yQ1NQczg0aWNpZEh2OUpyeWVJM185OVpOTDJtdk1pMmxGRU1rUW5fNjN6?oc=5",
+      "source": "일등방송",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T12:06:00.000Z",
+      "description": "교육감협의회, 시·도교육청 국제교류 `5대 핵심과제` 제시…14일 최종보고회 일등방송",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74,
+      "snapshotDate": "2026-12-12"
+    },
     {
       "id": "fa4e0b4840bc",
       "title": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-counties to strengthen their understanding of the curriculum and improve parental participation in education. The initiative is being implemented by the Kenya Institute of Curriculum Development (KICD), in collaboration with the National Parents Association (NPA) and the Ministry of Education. The participants are expected to share the knowledge gained with parents in their respective schools, extending awareness of CBE and encouraging families to take a more active role in learners' education. The training seeks to help parents understand th",
@@ -45,9 +107,9 @@
       "policyRelevance": 53,
       "score": 75,
       "originalTitle": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-counties to strengthen their understanding of the curriculum and improve parental participation in education. The initiative is being implemented by the Kenya Institute of Curriculum Development (KICD), in collaboration with the National Parents Association (NPA) and the Ministry of Education. The participants are expected to share the knowledge gained with parents in their respective schools, extending awareness of CBE and encouraging families to take a more active role in learners' education. The training seeks to help parents understand th",
-      "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다.",
-      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다.",
-      "snapshotDate": "2026-12-11"
+      "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템 하에서 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다.",
+      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자를 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템 하에서 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다.",
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "69d78c9605be",
@@ -60,8 +122,22 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 71,
-      "snapshotDate": "2026-12-11"
+      "score": 61,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "d384ffae7d42",
+      "title": "수능 대학별고사 중대 부정행위자 응시 제한 10년 적용",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zb2t1WUw0RlhQSDdKNjN2aXpuOHRYUHFuSFZmN1FEMVM1RHZGVGkwSTFTdVFZZGRiVEx4el81WGFXcFZ2aWZlc21rLXliTU16MU9LNXdjb0RIcEszYm9XZDJGaGwxN1hqMHZFUkJZblrSAXRBVV95cUxOYnFia29od3p3WnpSTEpLUFJEZWJST184SjlFWlRLcVExMWRUdEI5SjA0SVJzZmp5QVhxSGtFREJFTWxuZjBMaUE3M2ZRVXpOOHFmLU4xTlhxTUpMazQ3eFA5eUdCTnBmMnFabEtSeDBOWk4tTg?oc=5",
+      "source": "뉴스클레임",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T08:24:39.000Z",
+      "description": "수능 대학별고사 중대 부정행위자 응시 제한 10년 적용 뉴스클레임",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 65,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2dd14391eebb",
@@ -74,8 +150,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 73,
-      "snapshotDate": "2026-12-11"
+      "score": 63,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "445f29baef42",
@@ -88,8 +164,22 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 71,
-      "snapshotDate": "2026-12-11"
+      "score": 61,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "8362d50b170d",
+      "title": "[미래 직업 칼럼] 수능학습지교사",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1HakRZV2NvYzdFejdkNkFsYkdULU1XVHl3S19WZ3duTUlXVnFwN21YdXpsODdrdS1OQTJqWGJ3?oc=5",
+      "source": "강건문화뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T07:44:50.000Z",
+      "description": "[미래 직업 칼럼] 수능학습지교사 강건문화뉴스",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 65,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "74863339c2b8",
@@ -102,8 +192,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 90,
-      "snapshotDate": "2026-12-11"
+      "score": 80,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "97ae03b6bffd",
@@ -116,8 +206,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-11"
+      "score": 72,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "c94c72ed6413",
@@ -130,8 +220,22 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2026-12-11"
+      "score": 67,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "702526039294",
+      "title": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5Za1JFRVpNQkM5dDlENkhMWXRLdWJpSlBvbDJzUkVVeHVYLXFPczhvR25CSmJaRWZvUFhyREZyM1pNbms?oc=5",
+      "source": "한국공공정책신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T04:18:51.000Z",
+      "description": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제 한국공공정책신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 61,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "caad5fcb96d1",
@@ -144,8 +248,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 87,
-      "snapshotDate": "2026-12-11"
+      "score": 77,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2ebc3910c4b1",
@@ -162,6 +266,34 @@
       "snapshotDate": "2026-12-11"
     },
     {
+      "id": "49d5b647c3ba",
+      "title": "대한민국교육감협의회, 시·도교육청의 국제교류 역량을 잇고 글로벌 교육협력의 새로운 방향 제시",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZDN4OFUzUHE2Z1luVVp4d2l4d0hBaTZsMWFNclFOdVVNZWtWei1BU0Z0WlREZ3lieWFSTV9UU051YmNzd2JXajFrT3QwcHZqbllZWWROYXAwZXNGSThUajRzNG9PT1VVRkNzYjd3?oc=5",
+      "source": "하나뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T03:06:28.000Z",
+      "description": "대한민국교육감협의회, 시·도교육청의 국제교류 역량을 잇고 글로벌 교육협력의 새로운 방향 제시 하나뉴스",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 64,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "74b87c275d93",
+      "title": "경기도 안민석 교육감, ‘AI 프리 스쿨’ 필요성 제기…1월 5일 경기교육 정책 방향 발표",
+      "url": "https://www.metroseoul.co.kr/article/20261211500038",
+      "source": "메트로신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T02:39:00.000Z",
+      "description": "경기도교육청이 학생의 인공지능(AI) 활용 시기와 범위를 놓고 국내외 교육 전문가와 학생들의 의견을 들었다. 안민석 교육감은 ‘AI 프리 스쿨’의 필요성을 제기하며 학생·학부모·교사·전문가가 참여하는 토론회를 추진하겠다고 밝혔다. 경기도교육청은 지난 10일 조원청사 별 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 90,
+      "snapshotDate": "2026-12-12"
+    },
+    {
       "id": "06819dce9c86",
       "title": "교총 설문 91.8% 국교위 해체 요구…교육정책 책임 일원화 촉구",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RFplN0Jja3M4ekJNTkgwdU91UVA4bGFPbVJRbEpWNWVBRGxKZ3R6dEIxeUlEclVtYWdNVzkyM3Z0SUk5TVlyZWlzTHlCTDQ2a05NMTZZOC1DclZuRVkzYXM5VllOT0JaMEt1YWZR0gFwQVVfeXFMT2JLcE1ZaHJpVl85WHEtNlZXeVZFQnhtZXNHNWlOdXlrX1EwT2dMQk9KRmNhREJCNVBORDhZaWFlY0p4d0RBX3dRU2R4ZV8wRS1PRVBQWU00cFl2VGxXSkx4UVRNZHZvNFp5cVM3c2RieA?oc=5",
@@ -172,8 +304,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-11"
+      "score": 72,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "132a9f289e0b",
@@ -186,8 +318,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-11"
+      "score": 72,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2d7523302703",
@@ -200,8 +332,8 @@
       "category": "유·초중등",
       "feedProvider": "bing",
       "policyRelevance": 57,
-      "score": 79,
-      "snapshotDate": "2026-12-11"
+      "score": 69,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "a40261d8f525",
@@ -214,8 +346,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 40,
-      "score": 75,
-      "snapshotDate": "2026-12-11"
+      "score": 65,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "135c300a31d2",
@@ -228,8 +360,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 65,
-      "score": 94,
-      "snapshotDate": "2026-12-11"
+      "score": 84,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "aa1576c09efb",
@@ -242,8 +374,22 @@
       "category": "지역·평생교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-11"
+      "score": 72,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "1ef462c290a3",
+      "title": "한국어린이집총연합회, 교육위원회 간사 고민정 국회의원과 교육부 강민규 영유아정책국장에게 감사패 수여",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GbE1WSi10UzV4NUpodWxGZWM4VTkybFB3b3ZpM1IwZGZISjFjT1pxazJVQTdqdWpaVXk1enhreTV6b2VlbDc0QTVxWEktXzJiRUFhLWFJN3E1V0x5UzN6UWFJV1FscnZXR0tiTg?oc=5",
+      "source": "베이비뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-10T13:34:00.000Z",
+      "description": "한국어린이집총연합회, 교육위원회 간사 고민정 국회의원과 교육부 강민규 영유아정책국장에게 감사패 수여 베이비뉴스",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 72,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "9e99a7731f27",
@@ -256,13 +402,13 @@
       "category": "재정·법령",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-11"
+      "score": 76,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "436b670e2d95",
       "title": "대교협, 대입정보 격차 해소 및 사교육 없는 대입 준비 지원",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92UjVheS1ESEVZd25ZNEtMNkxpaFhkV0M0TWpDN3lKSzZ1eXNIbGtfYkRwSGxoUHNrb1QzTDQ3LW5XaGZRR0N4TFg3LTNtdXJaYkpPcHgwakxoX3lMejZRZVd3V2NIRENx0gFoQVVfeXFMT3ZSNWF5LURIRVl3blk0S0w2TGloWGRXQzRNakM3eUpLNnV5c0hsa19iRHBIbGhQc2tvVDNMNDctbldoZlFHQ3hMWDctM211clpiSk9weDBqTGhfeUx6NlFlV3dXY0hEQ3E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Xzg5b1gwdmg2VnB4VE1JVHBvcFM3Qnh0UHhhMGxvZ1lqQ3hUV1FpU3lqS21EbjNrNmp1aXRFV0gtN0g2TDV2S1lXQV9KUnJzaUxaNEhLZExlYm5HYjdRLXZOU2szUdIBaEFVX3lxTE92UjVheS1ESEVZd25ZNEtMNkxpaFhkV0M0TWpDN3lKSzZ1eXNIbGtfYkRwSGxoUHNrb1QzTDQ3LW5XaGZRR0N4TFg3LTNtdXJaYkpPcHgwakxoX3lMejZRZVd3V2NIRENx?oc=5",
       "source": "Usline(유스라인)",
       "kind": "domestic",
       "publishedAt": "2026-12-10T11:37:13.000Z",
@@ -271,7 +417,21 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "ab1f5f6d8f3e",
+      "title": "“지금 시작하지 않으면 늦어요” 표현 자제…교육부, 영유아 사교육 콘텐츠 제작 지침 마련",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WNExabDF0cW9BeVBtNUhHZ0tldUhyempRWlVFNXVGY19iQXMydDlScnBiRUVqbkItdEI4M0JMV1JVTjkwZU9NZDdLREppSUp3VFBYdEF3OUdDVkphSEHSAVZBVV95cUxOUkNlR2tNODV4UmNYVDdCcVQydjU2T1NhMGxsX053QlF2MXVtRFZYVDZ3UjcyVGtiTW1NTXhHZnNISXBqbHhkV2VmTV8yLVdaVTk5SUg1Zw?oc=5",
+      "source": "피앤피뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-10T08:59:28.000Z",
+      "description": "“지금 시작하지 않으면 늦어요” 표현 자제…교육부, 영유아 사교육 콘텐츠 제작 지침 마련 피앤피뉴스",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 72,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "85901898618c",
@@ -285,7 +445,7 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 65,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "e6d126c76eea",
@@ -299,7 +459,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 80,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "5ff49299314f",
@@ -313,7 +473,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "319786da32a0",
@@ -327,7 +487,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "539e28cfe744",
@@ -341,7 +501,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "daf0f8f6fe21",
@@ -355,7 +515,7 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 65,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "102eba27b23a",
@@ -369,7 +529,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "ec0042a5e7a2",
@@ -383,7 +543,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2186ca56e7b2",
@@ -397,7 +557,7 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 65,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2e523a1037be",
@@ -411,7 +571,7 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 66,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "38353697e591",
@@ -425,7 +585,7 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 66,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "4b7f322c658b",
@@ -439,7 +599,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "f38453cb689c",
@@ -453,7 +613,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "f72eb4d41890",
@@ -467,7 +627,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "e79da60d4bd4",
@@ -481,7 +641,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "fe3d4eb398d7",
@@ -495,7 +655,7 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 66,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "ec86a942bb7b",
@@ -509,7 +669,7 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "5064a43f48ae",
@@ -523,7 +683,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "27d1f002b5e9",
@@ -537,7 +697,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "a76f4be90a3e",
@@ -551,7 +711,21 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "d00b863e1cdf",
+      "title": "'4세 고시' 합격 미화 자제…교육부, 영유아 사교육 콘텐츠 지침 배포",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZMTNYeURMT0dhdDgxMlZEQUJNZ2Z3TUFxT2c4LW9IU2F3dEZLT0lZeHNBS3NDNDVYdVRuSDBpdlFhaGtQWkl0X0JsTWlUTTVNbzhXbzlISUY2dDJ4?oc=5",
+      "source": "뉴스핌",
+      "kind": "domestic",
+      "publishedAt": "2026-12-10T03:00:00.000Z",
+      "description": "'4세 고시' 합격 미화 자제…교육부, 영유아 사교육 콘텐츠 지침 배포 뉴스핌",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 72,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2a39a293e881",
@@ -565,7 +739,7 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 90,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "42713f741ca4",
@@ -579,7 +753,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "b57e7ccfad4b",
@@ -593,7 +767,7 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 67,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "836d578d8123",
@@ -607,12 +781,12 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "204f5adef8f8",
       "title": "교총 설문 응답자 91.8% 국교위 해체 필요…교육정책 책임 일원화 촉구",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YNTBabHZybW54dHlJMS1SUmYxdWF4bXVMSmx3TDFWNkY3bFBZZTVHbEdWc3c5OXktMVFQQU40dUxPa2pFNEs0TXdxekkwa3kxeFZFS2NpQzB4WkVZNzdOU0xZYmsxbEotS21UeA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9feklmU0VWMHR3Z0lTeXV2T2xwdGJ3ckcyTDRrUFJTYmhkVFQtMzRwQWo3M2dtNWprRFRlUHlRd1BRNkFHM0lheWlXMTVTN2JkV18xSjV5eTBvbUFzbjA1ZWxBZGJNVHJNWmxr?oc=5",
       "source": "서울뉴스통신",
       "kind": "domestic",
       "publishedAt": "2026-12-10T01:32:00.000Z",
@@ -621,7 +795,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "7442a5ae326e",
@@ -635,7 +809,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "e094075f5dba",
@@ -649,7 +823,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "c60746039b44",
@@ -663,7 +837,7 @@
       "feedProvider": "google",
       "policyRelevance": 47,
       "score": 64,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "53f59f52d81f",
@@ -676,7 +850,7 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "50b8c8e3b43c",
@@ -689,7 +863,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "b3649f9149ed",
@@ -702,7 +876,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2cf40bc35cef",
@@ -715,7 +889,21 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "9e4400c9bfb2",
+      "title": "국회의장이 아시아-유럽 국립대학교에서 명예교수 칭호를 받았습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXlnaHRYMUZONi1DaG92U3RXbUh2aHphUy02OTJkb1l5T0FkWFM3YlVNbDdnVzY0SnA5anNTZ2xIcVdYdm5ndWpSNnJ4RlFNWjZmalF4djZpRC1McFR3RHJlX3dUQk55bG01c05aNkJobE1udnM1YkUydXpDeGl2TERsaklHMmRzdzRJTWp2ZlZsMXgyV3p0OXR4SW1YaFFZMEE?oc=5",
+      "source": "Vietnam.vn",
+      "kind": "domestic",
+      "publishedAt": "2026-12-09T13:00:59.000Z",
+      "description": "국회의장이 아시아-유럽 국립대학교에서 명예교수 칭호를 받았습니다. Vietnam.vn",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 63,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "2d5a90a398cd",
@@ -729,7 +917,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 85,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "fd2bc3f7d158",
@@ -743,7 +931,7 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 90,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "470d60aaf027",
@@ -757,7 +945,7 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "5cf99f17e4ee",
@@ -770,8 +958,36 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 90,
-      "snapshotDate": "2026-12-11"
+      "score": 80,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "56c399b69bac",
+      "title": "교육부•EBS, 정시 합격 가능성 무료 분석⋯대학별 지원 전략 돕는다",
+      "url": "https://www.metroseoul.co.kr/article/20261209500462",
+      "source": "메트로신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-09T07:12:00.000Z",
+      "description": "수능 성적을 입력하면 대학과 모집 단위별 합격 가능성을 확인할 수 있는 무료 서비스가 운영된다. 수험생은 자신의 점수에 맞는 대학을 살펴보고, 모의 지원 결과를 바탕으로 정시 지원 조합도 검토할 수 있다. 교육부와 EBS는 2027학년도 대입 정시를 준비하는 수험생을 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 75,
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "f9c58fbab9c9",
+      "title": "세종교육청 ‘이룸’ 사업, 상호존중 학교문화 확산",
+      "url": "https://www.dtnews24.com/news/articleView.html?idxno=818250",
+      "source": "디트NEWS24",
+      "kind": "domestic",
+      "publishedAt": "2026-12-09T06:41:00.000Z",
+      "description": "세종시교육청이 추진하는 ‘다함께 존중하는 교육공동체 이룸’ 사업이 학생·교원·학부모의 상호존중 문화 확산과 교육활동 보호에 기여하고 있다.9일 시교육청에 따르면, 이룸은 교육 3주체가 서로 존중하고 함께 성장하는 학교문화를 조성하기 위한 사업이다. 올해 세종지역 50개 학교가 각자의 여건과 특성에 맞는 프로그램을 운영했다.유치원은 놀이 중심의 존중 교육과 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 57,
+      "score": 63,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "5ebd92345ed7",
@@ -784,8 +1000,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 77,
-      "snapshotDate": "2026-12-11"
+      "score": 67,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "56c399b69bac",
@@ -812,8 +1028,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 42,
-      "score": 74,
-      "snapshotDate": "2026-12-11"
+      "score": 64,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "4be27bd7f4d8",
@@ -910,8 +1126,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2026-12-11"
+      "score": 71,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "cd717924a30c",
@@ -952,8 +1168,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 57,
-      "score": 73,
-      "snapshotDate": "2026-12-11"
+      "score": 63,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "d9763c75c70f",
@@ -965,8 +1181,8 @@
       "description": "교육부 공식 보도자료",
       "category": "유·초중등",
       "policyRelevance": 100,
-      "score": 109,
-      "snapshotDate": "2026-12-11"
+      "score": 99,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "d286ab59d39a",
@@ -978,8 +1194,8 @@
       "description": "교육부 공식 보도자료",
       "category": "고등교육",
       "policyRelevance": 100,
-      "score": 105,
-      "snapshotDate": "2026-12-11"
+      "score": 95,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "50ae6d4ecab4",
@@ -991,8 +1207,8 @@
       "description": "교육부 공식 보도자료",
       "category": "기타",
       "policyRelevance": 100,
-      "score": 105,
-      "snapshotDate": "2026-12-11"
+      "score": 95,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "a874575d4011",
@@ -1032,8 +1248,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2026-12-11"
+      "score": 71,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "ead7b01d9b91",
@@ -1046,8 +1262,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2026-12-11"
+      "score": 71,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "35b35ce50a47",
@@ -1060,8 +1276,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 85,
-      "snapshotDate": "2026-12-11"
+      "score": 75,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "51a6d21e5270",
@@ -1088,8 +1304,8 @@
       "category": "지역·평생교육",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 78,
-      "snapshotDate": "2026-12-11"
+      "score": 68,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "11204a578d65",
@@ -1130,8 +1346,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 52,
-      "score": 82,
-      "snapshotDate": "2026-12-11"
+      "score": 72,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "7bf882981f30",
@@ -1427,7 +1643,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-11"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "1ab67afafa17",
@@ -8189,214 +8405,6 @@
       "policyRelevance": 75,
       "score": 85,
       "snapshotDate": "2026-11-25"
-    },
-    {
-      "id": "e8d468500666",
-      "title": "'수능 혼선' 최교진 교육부 장관, 사의 표명…청와대 사표 수리",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tbmFhbFVYbEF1aXN5N21ZX2lVY1hTOUtxbkJia1F1OXE3RzNXNFNhVXpKUVVaR2pDaHFfdjNSN2lvdGNsb0k1cg?oc=5",
-      "source": "신문고뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T07:34:00.000Z",
-      "description": "'수능 혼선' 최교진 교육부 장관, 사의 표명…청와대 사표 수리 신문고뉴스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "38b63ea53d43",
-      "title": "\"수능 혼란 책임\" 교육부 장관 사퇴에 최은옥 차관 직무대행 체제 예정",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%88%98%EB%8A%A5-%ED%98%BC%EB%9E%80-%EC%B1%85%EC%9E%84-%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%9E%A5%EA%B4%80-%EC%82%AC%ED%87%B4%EC%97%90-%EC%B5%9C%EC%9D%80%EC%98%A5-%EC%B0%A8%EA%B4%80-%EC%A7%81%EB%AC%B4%EB%8C%80%ED%96%89-%EC%B2%B4%EC%A0%9C-%EC%98%88%EC%A0%95/ar-AA2hXahJ",
-      "source": "머니투데이 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T06:13:00.000Z",
-      "description": "(상보)수능 부정행위 조사·학교비정규직 총파업 등 현안 산적 최교진 교육부 장관이 사퇴하면서 교육부는 당분간 최은옥 차관이 장관직을 대행할 전망이다. 교육부는 수능 부정행위 추가 적발, 대입 일정 마무리 외에도 학교 비정규직 총파업, 중장기 대입 개편, 유보통합(유치원·어린이집 통합) 로드맵 발표 등 현안이 산적해 있다. 22일 최 장관은 입장문을 통해 \" ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 77,
-      "score": 84,
-      "snapshotDate": "2026-11-26"
-    },
-    {
-      "id": "7bb6f571ff5d",
-      "title": "수능 앞두고 부정행위 혼선…최교진 교육부 장관 사의 수락 : 이슈인사이드",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uMGsxRUdrR0x3bkV2a3lWcmtLel82TWI5VWtkYzdldms4N29ZN0VSMXBRcEliZVhXY0ZHSjlIY3VJNWg1bTc3ZXRVRQ?oc=5",
-      "source": "재경일보",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T06:03:54.000Z",
-      "description": "수능 앞두고 부정행위 혼선…최교진 교육부 장관 사의 수락 : 이슈인사이드 재경일보",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "dc2b5da68d2a",
-      "title": "선거개입 논란·수시 먹통…최교진, '수능 대혼란'에 결국 사임",
-      "url": "https://www.yna.co.kr/view/AKR20261122026800530",
-      "source": "연합뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T06:00:00.000Z",
-      "description": "수험생·학부모에게 민감한 대입제도 개편 발언부터 정치적 중립성 논란, 수시 원서접수 시스템 장애 사태까지 여러 차례 위기를 겪은 끝에 수능을 코앞에 두고 불거진 인공지능 (AI) 부정행위 대응 혼선이 퇴진의 결정타가 됐다.",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 52,
-      "score": 82,
-      "snapshotDate": "2026-11-25"
-    },
-    {
-      "id": "524cd70e0882",
-      "title": "전교조 \"최교진, 수능 부정행위 대비 부족…AI 대응할 장관 와야\"",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XWWQwRUM5dnF3M1dVXzlKLVB0QXBSOFAxblE2RXlRZEFBUDR4am5oZ1JWZlljNjBRajJGaUE2VWNfQnZtRUdlWEI5WVhmekxoREd5c25EcnpTaGp0elJJV0N0cFR0OTgxOHVTd25sQW42alBIbDRmWdIBeEFVX3lxTE9XWWQwRUM5dnF3M1dVXzlKLVB0QXBSOFAxblE2RXlRZEFBUDR4am5oZ1JWZlljNjBRajJGaUE2VWNfQnZtRUdlWEI5WVhmekxoREd5c25EcnpTaGp0elJJV0N0cFR0OTgxOHVTd25sQW42alBIbDRmWQ?oc=5",
-      "source": "뉴시스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T05:38:30.000Z",
-      "description": "전교조 \"최교진, 수능 부정행위 대비 부족…AI 대응할 장관 와야\" 뉴시스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 80,
-      "snapshotDate": "2026-11-25"
-    },
-    {
-      "id": "dc2b5da68d2a",
-      "title": "선거개입 논란·수시 먹통…최교진, '수능 대혼란'에 결국 사임",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11NDA3eFY0d2Zaejd2MlB2NmxDb1FPZXlOSDBnTVh2S0V3cWlnOU85Z3hmbmMxVldGdG1XeDNXSnFUZGlXXzlTblRHN2lQdzh3bkhETWR1UE1fVTBlbEVtMNIBYEFVX3lxTE11NDA3eFY0d2Zaejd2MlB2NmxDb1FPZXlOSDBnTVh2S0V3cWlnOU85Z3hmbmMxVldGdG1XeDNXSnFUZGlXXzlTblRHN2lQdzh3bkhETWR1UE1fVTBlbEVtMA?oc=5",
-      "source": "연합뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T05:01:56.000Z",
-      "description": "선거개입 논란·수시 먹통…최교진, '수능 대혼란'에 결국 사임 연합뉴스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 76,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "262d8ae9c2b8",
-      "title": "수능 AI 대응에 발목 잡힌 최교진 교육장관…잇단 논란 끝 사의(종합)",
-      "url": "https://www.fnnews.com/news/202611221235377068",
-      "source": "파이낸셜뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T04:35:00.000Z",
-      "description": "(서울=뉴스1) 조수빈 김재현 기자 = 2027학년도 대학수학능력시험(수능)을 앞두고 인공지능(AI) 부정행위 대응 부실과 잇단 정책 혼선으로 비판을 받아온 최교진 교육부 장관이 결국 사의를 표명했다.",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 80,
-      "snapshotDate": "2026-11-26"
-    },
-    {
-      "id": "f98f9f381674",
-      "title": "정부의 국가 종합 계획 실행 계획 발표",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaldUTjNveVhudkJHMEY5UG1BcXp2TmdjYlZYZmFiSU9GaWx1S3dHWnJHUURzX2Y0UVQtYXZHbk5Lc21RMlAxdUpIcFlRZ3ZGVTJMbFZaVDA3UEhKRzQ0SGpQRkZvZ3pJekE0WndsWnJuR1h5SU5WU0NOSGZvNkd4QWxWSjFqN0IwbVZRQ1Zjbm9MdnpjYWZpZS1IT2psR0R4dlNlRg?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T03:03:25.000Z",
-      "description": "정부의 국가 종합 계획 실행 계획 발표 Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 78,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "00db8d64c00d",
-      "title": "[속보] 최교진 교육부 장관 사의 표명…\"수능 마무리된 만큼 책임 통감\"",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HdGNaQ0p1OWcyNjVoemxLbzRtVmtiRFM1bkw0cW9jYkZiU29EQXotaS11VjMwaGNUWmlTZXF4dVJycG1Gc1hWbjdZWHZrZTVGNDZvWUxnUGFueDQ2Z29F?oc=5",
-      "source": "전북미래교육신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T02:56:13.000Z",
-      "description": "[속보] 최교진 교육부 장관 사의 표명…\"수능 마무리된 만큼 책임 통감\" 전북미래교육신문",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "543352b7ade7",
-      "title": "교육부 장관 후임 최은옥·고민정·박백범 등 하마평 [금주의 이슈]",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%9E%A5%EA%B4%80-%ED%9B%84%EC%9E%84-%EC%B5%9C%EC%9D%80%EC%98%A5-%EA%B3%A0%EB%AF%BC%EC%A0%95-%EB%B0%95%EB%B0%B1%EB%B2%94-%EB%93%B1-%ED%95%98%EB%A7%88%ED%8F%89-%EA%B8%88%EC%A3%BC%EC%9D%98-%EC%9D%B4%EC%8A%88/ar-AA2hYf8L",
-      "source": "매일신문 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T02:29:02.000Z",
-      "description": "2027학년도 대학수학능력시험(수능)이 치러진 지 사흘 만에 최교진 교육부 장관이 22일 물러나면서 후임 인선에 관심이 쏠리고 있다. 수능 관련 논란으로 교육부 수장이 사퇴한 전례는 있지만, 시험 직전 부정행위 방지 대책 혼란에 대한 책임으로 수능 종 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 86,
-      "snapshotDate": "2026-11-24"
-    },
-    {
-      "id": "e716e2b5963d",
-      "title": "AI 부정행위에 서·논술형 확대?.. 사교육 지옥 열리나 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ULWROODRCN3VYaHZvY0dBYWZrWmhoVEgyMkJ5dnpETGhYMGRsdXp6OEpkeTdEQlBrczdSal9BWHRKQXZXNk5JbHBKNGM2a1V1ODBhQTZyRUlpSVNoX1U0bklQbnFrOGxqOHhycw?oc=5",
-      "source": "지데일리",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T02:19:00.000Z",
-      "description": "AI 부정행위에 서·논술형 확대?.. 사교육 지옥 열리나 > 뉴스 지데일리",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 66,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "dd5c4bf100b0",
-      "title": "[사설] '수능 혼란 책임' 교육부 장관 사퇴, 시험체계 전면 개편 서둘러야",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%EC%84%A4-%EC%88%98%EB%8A%A5-%ED%98%BC%EB%9E%80-%EC%B1%85%EC%9E%84-%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%9E%A5%EA%B4%80-%EC%82%AC%ED%87%B4-%EC%8B%9C%ED%97%98%EC%B2%B4%EA%B3%84-%EC%A0%84%EB%A9%B4-%EA%B0%9C%ED%8E%B8-%EC%84%9C%EB%91%98%EB%9F%AC%EC%95%BC/ar-AA2hXHuw",
-      "source": "경향신문 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T01:10:00.000Z",
-      "description": "최교진 교육부 장관이 지난 16일 서울 영등포구 영등포여자고등학교를 방문해 2027학년도 대학수학능력시험 시험장을 점검하고 있다. 공동취재사진 최교진 교육부 장관이 22일 2027학년도 대학수학능력시험을 앞두고 불거진 인공지능(AI) 부정행위 방지 대책 미비 등 혼란에 책임을 지고 사의를 표명했다. 이재명 대통령은 즉각 수용했다. 정부의 대처 미흡과 여론 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 79,
-      "snapshotDate": "2026-11-25"
-    },
-    {
-      "id": "f8e9c2ea871d",
-      "title": "경북교육청, 학생 성장 중심 평가체계 강화…초등 3·6학년 교원 의견 수렴",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YUzJRXzI4eHlNNHRyaTFBV0dyWFVuQWJhTlloZEFHMDIxdk82YWxEU1VoN3ZHRlpGRWt1UEc1NFhLaWQ1bUp0MUd1cUNzUGdPT2pyZnFIUlA1VkhVYkJLb1VST0g0RzcwSy0w?oc=5",
-      "source": "웹플러스뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T00:05:00.000Z",
-      "description": "경북교육청, 학생 성장 중심 평가체계 강화…초등 3·6학년 교원 의견 수렴 웹플러스뉴스",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 67,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "a1c7563c5f87",
-      "title": "영유아보육 분야 규제 개선을 위한 「영유아보육법 시행규칙 」 개정 공포",
-      "url": "https://www.moe.go.kr/boardCnts/listRenew.do?boardID=294&m=020402&page=1&searchType=S&searchStr=%EC%98%81%EC%9C%A0%EC%95%84%EB%B3%B4%EC%9C%A1%20%EB%B6%84%EC%95%BC%20%EA%B7%9C%EC%A0%9C%20%EA%B0%9C%EC%84%A0%EC%9D%84%20%EC%9C%84%ED%95%9C%20%E3%80%8C%EC%98%81%EC%9C%A0%EC%95%84%EB%B3%B4%EC%9C%A1%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%20%E3%80%8D%20%EA%B0%9C%EC%A0%95%20%EA%B3%B5%ED%8F%AC",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-11-22T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "유·초중등",
-      "policyRelevance": 100,
-      "score": 99,
-      "snapshotDate": "2026-11-25"
-    },
-    {
-      "id": "d69c2e6d9c8f",
-      "title": "영유아보육 분야 규제 개선을 위한 「영유아보육법 시행규칙 」 개정 공포",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107742&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-11-22T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "유·초중등",
-      "policyRelevance": 100,
-      "score": 109,
-      "snapshotDate": "2026-11-24"
     }
   ]
 }
