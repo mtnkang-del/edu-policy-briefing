@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:27:36.942Z",
+  "generatedAt": "2026-12-12T11:54:13.138Z",
   "retentionDays": 30,
   "days": [
     "2026-12-12",
@@ -46,7 +46,7 @@
       "score": 71,
       "originalTitle": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
       "titleKo": "시위대, 일본 정부에 13년 연속 한국인 학교에 대한 무상교육 정책 연장 촉구",
-      "summaryKo": "시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 확대 촉구 The Korea Times",
+      "summaryKo": "시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 확대 촉구 더코리아타임스",
       "snapshotDate": "2026-12-12"
     },
     {
@@ -76,8 +76,22 @@
       "policyRelevance": 44,
       "score": 67,
       "originalTitle": "Korea's guidelines on early private education content spark debate",
-      "titleKo": "한국의 조기 사교육 콘텐츠 가이드라인이 논란을 불러일으키다",
+      "titleKo": "한국의 조기 사교육 콘텐츠 관련 가이드라인이 논란을 불러일으키다",
       "summaryKo": "조기 사교육 콘텐츠에 대한 한국의 가이드라인이 논란을 불러일으키다 Chosunbiz",
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "ac3f074e11d3",
+      "title": "EBS 화상튜터링 만족도 상승…사교육비 월 31만4천원 절감",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3075152",
+      "source": "한국사회복지저널",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T15:30:00.000Z",
+      "description": "EBS가 ‘2026 EBS 화상튜터링 만족도 조사’를 통해 참여자들의 만족도와 사교육비 경감 효과, 학습역량 향상, 지역 간 교육격차 완화에 대한 응답 결과를 공개했다. EBS는 2024년 7월부터 교육부 및 시도교육청과 함께 사교육 부담을 줄이고 교육격차를 완화하기 위한 화상튜터링 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 82,
       "snapshotDate": "2026-12-12"
     },
     {
@@ -105,10 +119,24 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 53,
-      "score": 75,
+      "score": 65,
       "originalTitle": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-counties to strengthen their understanding of the curriculum and improve parental participation in education. The initiative is being implemented by the Kenya Institute of Curriculum Development (KICD), in collaboration with the National Parents Association (NPA) and the Ministry of Education. The participants are expected to share the knowledge gained with parents in their respective schools, extending awareness of CBE and encouraging families to take a more active role in learners' education. The training seeks to help parents understand th",
       "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템 하에서 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다.",
-      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자를 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템 하에서 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다.",
+      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표를 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다.",
+      "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "6560a1f37b8c",
+      "title": "거점국립대 교수들 “서울대 10개 만들기, 갈등 조장…고등교육 정책 전환해야”",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B1%B0%EC%A0%90%EA%B5%AD%EB%A6%BD%EB%8C%80-%EA%B5%90%EC%88%98%EB%93%A4-%EC%84%9C%EC%9A%B8%EB%8C%80-10%EA%B0%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EA%B0%88%EB%93%B1-%EC%A1%B0%EC%9E%A5-%EA%B3%A0%EB%93%B1%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85-%EC%A0%84%ED%99%98%ED%95%B4%EC%95%BC/ar-AA2jkytL",
+      "source": "서울신문 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T09:03:00.000Z",
+      "description": "거점국립대학교수회연합회(거국련)가 정부의 ‘서울대 10개 만들기’ 정책을 비판하며 고등교육 정책의 전면적인 전환을 촉구했다. 선별적 재정 지원에서 벗어나 대학의 자율성과 자발적인 협력을 보장해야 한다는 주장이다.거국련은 11일 성명을 내고 “현실을 무시한 현 정부의 ...",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 77,
       "snapshotDate": "2026-12-12"
     },
     {
@@ -164,8 +192,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-12"
+      "score": 71,
+      "snapshotDate": "2026-12-11"
     },
     {
       "id": "8362d50b170d",
@@ -224,20 +252,6 @@
       "snapshotDate": "2026-12-12"
     },
     {
-      "id": "702526039294",
-      "title": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5Za1JFRVpNQkM5dDlENkhMWXRLdWJpSlBvbDJzUkVVeHVYLXFPczhvR25CSmJaRWZvUFhyREZyM1pNbms?oc=5",
-      "source": "한국공공정책신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T04:18:51.000Z",
-      "description": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제 한국공공정책신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-12"
-    },
-    {
       "id": "caad5fcb96d1",
       "title": "전자·통신기기와 인공지능 이용 대학수학능력시험 등 부정행위 응시자격 10년 정지 고등교육법 개정안 국회 통과",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHQ1FUZXhHNThWbktGNmM4QlZRYnk0dTdIcHFvUWwtT1M2V3Utb19XQ09ZU2s0dC1lN2xZZnF0bGNjOVRkRXlmZHp5NVJXNjJqcEZmSjYwRHdpOVhJRlBlVGFESQ?oc=5",
@@ -262,8 +276,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 71,
-      "snapshotDate": "2026-12-11"
+      "score": 61,
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "49d5b647c3ba",
@@ -944,7 +958,7 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 77,
+      "score": 67,
       "snapshotDate": "2026-12-12"
     },
     {
@@ -1346,8 +1360,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 52,
-      "score": 72,
-      "snapshotDate": "2026-12-12"
+      "score": 82,
+      "snapshotDate": "2026-12-11"
     },
     {
       "id": "7bf882981f30",
@@ -8391,20 +8405,6 @@
       "policyRelevance": 65,
       "score": 86,
       "snapshotDate": "2026-11-23"
-    },
-    {
-      "id": "35784223f63f",
-      "title": "수능 혼선에 교육부 장관 사의…대구 수험생 부정행위 후속 처리 주목",
-      "url": "https://www.kbmaeil.com/article/20261122500576",
-      "source": "경북매일",
-      "kind": "domestic",
-      "publishedAt": "2026-11-22T07:56:00.000Z",
-      "description": "2027학년도 대학수학능력시험 준비 과정의 대책 혼선에 책임을 지고 최교진 교육부 장관이 사의를 표명한 가운데, 대구경북 지역에서 적발된 부정행위 사례들에 대한 후속 처리와 정부의 인공지능(AI) 부정행위 사후 추적 결과에 지역 교육계의 이목이 쏠리고 있다. 22일 대 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 85,
-      "snapshotDate": "2026-11-25"
     }
   ]
 }
