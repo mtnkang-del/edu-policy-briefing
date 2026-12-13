@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:13:36.029Z",
+  "generatedAt": "2026-12-13T09:43:00.920Z",
   "retentionDays": 30,
   "days": [
     "2026-12-13",
@@ -63,7 +63,7 @@
     {
       "id": "5d15eecfa632",
       "title": "경기도교육청 \"AI 대전환, 기술이 아니라 학생의 성장이 중심\"",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UbDZycktmbmtEY2xiRXhJeHNTbGo3Um8xTnVhVGd5UVRwak90am45czBnTnlqVi00VUxFOENPbUx0OTFVUldxblFTWlZPczhaaWFPMC1xVVZhYk5zTnQ3cTFfVm8ydk1CUVBN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ic0pRdHVfMmRUNHJiSUh3MndFT1hyYVJUeWJBTXlDNWhDUU0zT0pFMjMwMEgta244T3NsQzJzWHB4cTFMcTd2U1BYYmVyRmppZnFJM3MySEhqc01TQzl4Wl9MMmdJcU9WOThVYQ?oc=5",
       "source": "경기타임스 e",
       "kind": "domestic",
       "publishedAt": "2026-12-13T06:56:50.000Z",
@@ -157,7 +157,21 @@
       "score": 61,
       "originalTitle": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
       "titleKo": "시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 연장 촉구",
-      "summaryKo": "시위대, 일본에 13년 연속 한국 학교에 대한 무상교육 정책 확대 촉구 The Korea Times",
+      "summaryKo": "시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 확대 촉구 더코리아타임스",
+      "snapshotDate": "2026-12-13"
+    },
+    {
+      "id": "a45c65fe3c55",
+      "title": "대한민국교육감협의회, 시·도교육청 글로벌 교육협력 새 방향 제시",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xcDUzdi0xcndrd096cnZNUnRUN0tUbWZYR2hpdWZpREluSG1CYmJDSFR0TWpUeUw4Ny1RVV92T1h6eUVOb3RmOVN1SmRfV3p6Ykc4eE9uSnpxSXQ4SWhkRUd6N3c0cG5sanFGcXhsc3dXV0JT?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "kind": "domestic",
+      "publishedAt": "2026-12-12T01:40:30.000Z",
+      "description": "대한민국교육감협의회, 시·도교육청 글로벌 교육협력 새 방향 제시 글로벌뉴스통신GNA",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 64,
       "snapshotDate": "2026-12-13"
     },
     {
@@ -187,8 +201,8 @@
       "policyRelevance": 44,
       "score": 57,
       "originalTitle": "Korea's guidelines on early private education content spark debate",
-      "titleKo": "한국의 조기 사교육 콘텐츠 관련 가이드라인이 논란을 불러일으키다",
-      "summaryKo": "조기 사교육 콘텐츠에 대한 한국의 가이드라인이 논란을 불러일으키다 조선비즈",
+      "titleKo": "한국의 조기 사교육 콘텐츠 가이드라인이 논란을 불러일으키다",
+      "summaryKo": "조기 사교육 콘텐츠에 대한 한국의 가이드라인이 논란을 불러일으키다 Chosunbiz",
       "snapshotDate": "2026-12-13"
     },
     {
@@ -232,8 +246,8 @@
       "policyRelevance": 53,
       "score": 65,
       "originalTitle": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-counties to strengthen their understanding of the curriculum and improve parental participation in education. The initiative is being implemented by the Kenya Institute of Curriculum Development (KICD), in collaboration with the National Parents Association (NPA) and the Ministry of Education. The participants are expected to share the knowledge gained with parents in their respective schools, extending awareness of CBE and encouraging families to take a more active role in learners' education. The training seeks to help parents understand th",
-      "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다.",
-      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다.",
+      "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다.",
+      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템 하에서 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다.",
       "snapshotDate": "2026-12-13"
     },
     {
@@ -629,20 +643,6 @@
       "snapshotDate": "2026-12-13"
     },
     {
-      "id": "6ad4394c6f5b",
-      "title": "경북도의회 허지훈 의원, 지역 주도 대학지원체계 구축 위한 조례 전부개정",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqV1ZmVGRaNC1ha09ZQ2JqbjhDclRxMVBzdi1FcGF5NVk2OWVHNXNMeVAwN0JaX3c2WmZPOHBQTzQ0UDEwTTBJelRKSXQ?oc=5",
-      "source": "전국안전신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-10T09:14:00.000Z",
-      "description": "경북도의회 허지훈 의원, 지역 주도 대학지원체계 구축 위한 조례 전부개정 전국안전신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-13"
-    },
-    {
       "id": "ab1f5f6d8f3e",
       "title": "“지금 시작하지 않으면 늦어요” 표현 자제…교육부, 영유아 사교육 콘텐츠 제작 지침 마련",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WNExabDF0cW9BeVBtNUhHZ0tldUhyempRWlVFNXVGY19iQXMydDlScnBiRUVqbkItdEI4M0JMV1JVTjkwZU9NZDdLREppSUp3VFBYdEF3OUdDVkphSEHSAVZBVV95cUxOUkNlR2tNODV4UmNYVDdCcVQydjU2T1NhMGxsX053QlF2MXVtRFZYVDZ3UjcyVGtiTW1NTXhHZnNISXBqbHhkV2VmTV8yLVdaVTk5SUg1Zw?oc=5",
@@ -667,8 +667,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 65,
-      "snapshotDate": "2026-12-12"
+      "score": 55,
+      "snapshotDate": "2026-12-13"
     },
     {
       "id": "e6d126c76eea",
@@ -1182,7 +1182,7 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 80,
-      "snapshotDate": "2026-12-13"
+      "snapshotDate": "2026-12-12"
     },
     {
       "id": "56c399b69bac",
@@ -1795,8 +1795,8 @@
       "policyRelevance": 69,
       "score": 58,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development and the use of digital education systems",
-      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구",
-      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 Zawya",
+      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
+      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구 Zawya",
       "snapshotDate": "2026-12-13"
     },
     {
@@ -2047,7 +2047,7 @@
       "score": 58,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development, use of digital education systems",
       "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
-      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 조사 UrduPoint",
+      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 UrduPoint",
       "snapshotDate": "2026-12-13"
     },
     {

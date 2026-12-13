@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T09:13:06.796Z",
-  "generatedAtKST": "2026-12-13T18:13:04.230+09:00",
+  "generatedAt": "2026-12-13T09:42:30.844Z",
+  "generatedAtKST": "2026-12-13T18:42:27.805+09:00",
   "date": "2026-12-13",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 16,
-    "domesticGoogle": 175,
+    "domesticBing": 13,
+    "domesticGoogle": 172,
     "foreignBing": 10,
     "foreignGoogle": 223,
-    "carried": 125,
+    "carried": 199,
     "rawUnique": 381,
     "policyRejected": 288,
     "policyKept": 80
@@ -244,19 +244,6 @@
       "score": 80
     },
     {
-      "id": "5cf99f17e4ee",
-      "title": "경남교육청, 인공지능 교육정책 컨트롤타워 출범",
-      "url": "https://www.idomin.com/news/articleView.html?idxno=2021875",
-      "source": "경남도민일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-09T09:19:00.000Z",
-      "description": "앞서 경남교육청은 AI 전략위원회 출범을 위해 지난 9월부터 AI교육플랫폼 개선 자문단 협의회, AI·디지털 교육 심포지엄과 설문조사 등을 진행하며 전문가 및 교육 현장 의견을 수렴했다. 이어 지난달 11일 경남교육 AI 전략위원회 운영 계획을 수립하고, 도내 교원·교육전문직원·일반직공무원을 대상으로 위원 공모·선정을 진행했다.",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 80
-    },
-    {
       "id": "ab89e807b7bd",
       "title": "안민석 경기도교육감, AI 교육 대전환 본격화…학생 성장 중심 미래교육 강조",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HMFZXVWtqaHY0OE9mREd5N01DdnNhS0V4dENxampRQUluRmVFZmJsVjFEOHlCVDNZWE1yLVN2VTlLNlVfZnoxcy1PbE93REJfRWdNZVpCS2JKbEpZdDM0MnFsVU9ON0VzZXdqRdIBbEFVX3lxTE5HMFZXVWtqaHY0OE9mREd5N01DdnNhS0V4dENxampRQUluRmVFZmJsVjFEOHlCVDNZWE1yLVN2VTlLNlVfZnoxcy1PbE93REJfRWdNZVpCS2JKbEpZdDM0MnFsVU9ON0VzZXdqRQ?oc=5",
@@ -272,7 +259,7 @@
     {
       "id": "5d15eecfa632",
       "title": "경기도교육청 \"AI 대전환, 기술이 아니라 학생의 성장이 중심\"",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UbDZycktmbmtEY2xiRXhJeHNTbGo3Um8xTnVhVGd5UVRwak90am45czBnTnlqVi00VUxFOENPbUx0OTFVUldxblFTWlZPczhaaWFPMC1xVVZhYk5zTnQ3cTFfVm8ydk1CUVBN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ic0pRdHVfMmRUNHJiSUh3MndFT1hyYVJUeWJBTXlDNWhDUU0zT0pFMjMwMEgta244T3NsQzJzWHB4cTFMcTd2U1BYYmVyRmppZnFJM3MySEhqc01TQzl4Wl9MMmdJcU9WOThVYQ?oc=5",
       "source": "경기타임스 e",
       "kind": "domestic",
       "publishedAt": "2026-12-13T06:56:50.000Z",
@@ -659,8 +646,21 @@
       "policyRelevance": 53,
       "score": 65,
       "originalTitle": "𝐏𝐚𝐫𝐞𝐧𝐭𝐬 𝐠𝐚𝐢𝐧 𝐂𝐁𝐄 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐨 𝐛𝐞𝐭𝐭𝐞𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬. Parents in Busia County are being equipped with knowledge and skills to support their children's learning under the Competency-Based Education (CBE) system through a stakeholder engagement initiative targeting school representatives. The three-day seminar, which began on Wednesday, brought together 60 Parent-Teacher Association (PTA) chairpersons from schools in Matayos and Teso South sub-counties to strengthen their understanding of the curriculum and improve parental participation in education. The initiative is being implemented by the Kenya Institute of Curriculum Development (KICD), in collaboration with the National Parents Association (NPA) and the Ministry of Education. The participants are expected to share the knowledge gained with parents in their respective schools, extending awareness of CBE and encouraging families to take a more active role in learners' education. The training seeks to help parents understand th",
-      "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 협의회(PTA) 위원이 참석했습니다.",
-      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다."
+      "titleKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템에 따른 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다.",
+      "summaryKo": "학부모가 CBE에 대한 지식을 습득하여 학습자를 보다 잘 지원합니다. 부시아 카운티의 학부모들은 학교 대표자들을 대상으로 한 이해관계자 참여 이니셔티브를 통해 역량 기반 교육(CBE) 시스템 하에서 자녀의 학습을 지원할 수 있는 지식과 기술을 습득하고 있습니다. 수요일에 시작된 3일간의 세미나에는 60명의 학부모-교사 A가 참석했습니다."
+    },
+    {
+      "id": "a45c65fe3c55",
+      "title": "대한민국교육감협의회, 시·도교육청 글로벌 교육협력 새 방향 제시",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xcDUzdi0xcndrd096cnZNUnRUN0tUbWZYR2hpdWZpREluSG1CYmJDSFR0TWpUeUw4Ny1RVV92T1h6eUVOb3RmOVN1SmRfV3p6Ykc4eE9uSnpxSXQ4SWhkRUd6N3c0cG5sanFGcXhsc3dXV0JT?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "kind": "domestic",
+      "publishedAt": "2026-12-12T01:40:30.000Z",
+      "description": "대한민국교육감협의회, 시·도교육청 글로벌 교육협력 새 방향 제시 글로벌뉴스통신GNA",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 64
     },
     {
       "id": "3df75389e3b8",
@@ -949,19 +949,6 @@
       "score": 61
     },
     {
-      "id": "6ad4394c6f5b",
-      "title": "경북도의회 허지훈 의원, 지역 주도 대학지원체계 구축 위한 조례 전부개정",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqV1ZmVGRaNC1ha09ZQ2JqbjhDclRxMVBzdi1FcGF5NVk2OWVHNXNMeVAwN0JaX3c2WmZPOHBQTzQ0UDEwTTBJelRKSXQ?oc=5",
-      "source": "전국안전신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-10T09:14:00.000Z",
-      "description": "경북도의회 허지훈 의원, 지역 주도 대학지원체계 구축 위한 조례 전부개정 전국안전신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
       "id": "2cb4cb973395",
       "title": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0x4cGhxTnN4ckFScDlyanl1VFVfZGRlNDVwcGpDUTBaaHdGSURNZW5XclhVNjB2R1VLVnhSOHpEZGE4bXo0MS0tSXlTVEM2WlE5MnlfWWp2MzE2RU9xYndOMHlJT3NHLWhwUkxqY3R6TjFCY2FHLVNGb0QwSHdmU1Ywa2YzNk5FY2hPcFhLbEhKV1czV2Z5UFBIaDMxN29ldTkxaVN2QU5PdEh6RzZBVkFoWU9ma1ZXa2k5WlJhLWxGX2tidm5GNm5JWTNKSGgtUDFwblNTbXRKeUlnMDVvZ9IB5gFBVV95cUxPbFdVSnJHWTByZ3c2SGwzN0t1OXF5M2xKSklpMVZCMVF1LTJUeWI5b2RFSHpKU3BFOV8xQ05Qa1ZjMDlublBMSVlDdFVBTE5uUlZJYXhOWXo1THRXTG96S0FiLWhFTUNodVBwMlEtS1VlNFhBNkx0cGxYU3ZCVDNabGZNVE9CaFpfTnZuclBTYW52MjZaY1J0Rjg0T1BQZDFSaUFxRXlDVXBvUzEtZEtkMVNIUjZfc3ZmV1E1LTNlUlctRlFieG8ySnBjMnoxYVNBTm1IR0lyRXU2eTFiajdsdjBseF9UQQ?oc=5",
@@ -975,7 +962,7 @@
       "score": 61,
       "originalTitle": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
       "titleKo": "시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 연장 촉구",
-      "summaryKo": "시위대, 일본에 13년 연속 한국 학교에 대한 무상교육 정책 확대 촉구 The Korea Times"
+      "summaryKo": "시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 확대 촉구 더코리아타임스"
     },
     {
       "id": "e1730d3de046",
@@ -990,8 +977,8 @@
       "policyRelevance": 69,
       "score": 58,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development and the use of digital education systems",
-      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구",
-      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 Zawya"
+      "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
+      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 탐구 Zawya"
     },
     {
       "id": "7f7121480635",
@@ -1007,7 +994,7 @@
       "score": 58,
       "originalTitle": "Ministry of Education delegation explores Korea’s experience in curriculum development, use of digital education systems",
       "titleKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다",
-      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험 조사 UrduPoint"
+      "summaryKo": "교육부 대표단, 한국의 교육과정 개발 및 디지털 교육 시스템 활용 경험을 살펴보다 UrduPoint"
     },
     {
       "id": "b57e7ccfad4b",
@@ -1035,8 +1022,8 @@
       "policyRelevance": 44,
       "score": 57,
       "originalTitle": "Korea's guidelines on early private education content spark debate",
-      "titleKo": "한국의 조기 사교육 콘텐츠 관련 가이드라인이 논란을 불러일으키다",
-      "summaryKo": "조기 사교육 콘텐츠에 대한 한국의 가이드라인이 논란을 불러일으키다 조선비즈"
+      "titleKo": "한국의 조기 사교육 콘텐츠 가이드라인이 논란을 불러일으키다",
+      "summaryKo": "조기 사교육 콘텐츠에 대한 한국의 가이드라인이 논란을 불러일으키다 Chosunbiz"
     },
     {
       "id": "2e523a1037be",
@@ -1076,6 +1063,19 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 56
+    },
+    {
+      "id": "85901898618c",
+      "title": "수능·대학별 고사 부정행위 시 10년 응시 제한… ‘고등교육법’ 본회의 통과",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZ05TcXFSaHBqejNsZm8tTWYtSl8xTWtCbHpUdjZiNFlEMjYxNl9YMHduVnc5dnEzbE9ZNlYyLW1rem1lSnRPNmJLUDBRRUdEdnpSMW95bmRqZHBUeGM3X1VDam9lUQ?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-10T08:44:28.000Z",
+      "description": "수능·대학별 고사 부정행위 시 10년 응시 제한… ‘고등교육법’ 본회의 통과 한국대학신문",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 55
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1085,7 +1085,7 @@
     "throughDate": "2026-12-13",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-11T15:00:00.000Z",
-    "windowEnd": "2026-12-13T09:13:06.796Z",
+    "windowEnd": "2026-12-13T09:42:30.844Z",
     "itemIds": [
       "43f0f1517716",
       "0f2dfa918dc9",
@@ -1096,18 +1096,19 @@
       "ac3f074e11d3",
       "8484c459ffec",
       "9c00e532166e",
+      "a45c65fe3c55",
       "d012aa200f99",
       "2cb4cb973395",
       "9a5a2c5b056b"
     ],
     "stats": {
-      "total": 12,
+      "total": 13,
       "official": 1,
-      "domestic": 9,
+      "domestic": 10,
       "foreign": 2
     },
     "headline": "오늘 아침 교육뉴스는 유·초중등·고등교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 12건이 확인됐습니다. 교육부는 데이터로 읽는 우리 교육 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가? 등을 공식 발표했습니다. 국내 언론에서는 금천구 초등돌봄 정책, 2년 연속 교육부 장관상 수상와 금천구, 초등돌봄 정책으로 2년 연속 교육부장관상 등이 주요하게 다뤄졌습니다. 해외에서는 시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 연장 촉구 관련 보도가 확인됐습니다. 전체적으로는 유·초중등·고등교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 13건이 확인됐습니다. 교육부는 데이터로 읽는 우리 교육 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가? 등을 공식 발표했습니다. 국내 언론에서는 금천구 초등돌봄 정책, 2년 연속 교육부 장관상 수상와 금천구, 초등돌봄 정책으로 2년 연속 교육부장관상 등이 주요하게 다뤄졌습니다. 해외에서는 시위대, 일본에 13년 연속 한국인 학교에 대한 무상교육 정책 연장 촉구 관련 보도가 확인됐습니다. 전체적으로는 유·초중등·고등교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "유·초중등",
