@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:34:23.570Z",
+  "generatedAt": "2026-12-15T16:06:38.846Z",
   "retentionDays": 30,
   "days": [
     "2026-12-16",
@@ -113,6 +113,20 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 91,
+      "snapshotDate": "2026-12-16"
+    },
+    {
+      "id": "f60f5d95e46a",
+      "title": "국교위, 수능 절대평가·서논술형 추진… 대학별 고사 강화도 검토",
+      "url": "https://www.msn.com/ko-kr/news/national/%EA%B5%AD%EA%B5%90%EC%9C%84-%EC%88%98%EB%8A%A5-%EC%A0%88%EB%8C%80%ED%8F%89%EA%B0%80-%EC%84%9C%EB%85%BC%EC%88%A0%ED%98%95-%EC%B6%94%EC%A7%84-%EB%8C%80%ED%95%99%EB%B3%84-%EA%B3%A0%EC%82%AC-%EA%B0%95%ED%99%94%EB%8F%84-%EA%B2%80%ED%86%A0/ar-AA2jBUHJ",
+      "source": "조선일보 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-15T07:45:00.000Z",
+      "description": "대통령 소속 국가교육위원회가 대학수학능력시험(수능)을 절대평가로 전환하고, 서·논술형 평가를 도입하는 등 전면적인 대입 개편을 추진 중인 것으로 확인됐다. 이와함께 수능을 절대평가로 바꾸면 변별력이 떨어질 수 있는 만큼, 대학별 고사를 강화해 이를 보완하는 방안을 검토하고 있다. 국교위는 내년 1월 국민참여위원회 숙의와 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 104,
       "snapshotDate": "2026-12-16"
     },
     {
@@ -382,6 +396,58 @@
       "snapshotDate": "2026-12-16"
     },
     {
+      "id": "23ea48f40746",
+      "title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108091&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "AI·디지털",
+      "policyRelevance": 100,
+      "score": 119,
+      "snapshotDate": "2026-12-16"
+    },
+    {
+      "id": "b849621d6c9c",
+      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108098&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 115,
+      "snapshotDate": "2026-12-16"
+    },
+    {
+      "id": "18b334f4c173",
+      "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108097&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "유·초중등",
+      "policyRelevance": 100,
+      "score": 115,
+      "snapshotDate": "2026-12-16"
+    },
+    {
+      "id": "0271089d209b",
+      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108092&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "유·초중등",
+      "policyRelevance": 100,
+      "score": 115,
+      "snapshotDate": "2026-12-16"
+    },
+    {
       "id": "134aaa175b1a",
       "title": "AI로 시험 제도 흔들리는데…수능 폐지 운동은 왜 불붙지 않나",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HcTFINktQeHl2RDJSUUowTUtlOFlXYzdidmRfVGUxYURKa1hFaUxBMkZTakZDNmtmOWZ3UnVPblh3T3ROWklnRDhaUTRjRlZjY0VXaDVrUVlrN1FyYTBtcXowNEhqcWdaLXdz?oc=5",
@@ -480,6 +546,20 @@
       "snapshotDate": "2026-12-16"
     },
     {
+      "id": "9dbafaf7e52f",
+      "title": "한국교육개발원, 정신건강 위기 학생 학습권 보장 위한 제250차 교육정책포럼 개최",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3075973",
+      "source": "한국사회복지저널",
+      "kind": "domestic",
+      "publishedAt": "2026-12-14T15:20:00.000Z",
+      "description": "한국교육개발원은 12월 14일 한국학교정신건강의학회, 교육부, 제주특별자치도교육청과 공동으로 지난 11일 제주 썬호텔에서 「제250차 KEDI 교육정책포럼 및 2026 한국학교정신건강의학회 동계 학술대회」를 개최했다고 밝혔다. 이번 포럼은 '위기의 아이들, 배움과 회복을 잇다'를 주제 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 77,
+      "snapshotDate": "2026-12-16"
+    },
+    {
       "id": "39e20b98d721",
       "title": "경기도교육청, '교육 AX 대전환 웰컴투 NEW 경기교육'·'2027 정시 박람회' 성료",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HRlVWUnhPT3hCMnFHaFBBdmctZWVobjhVM2FhUXVoS2w1QmdLM0N5SWRDYXhVX0FkTEZ4ekRkQW9JUEpUdjRXcVUxU2RKdXJHMkdvc21Nd1Q0c1hVSkUtWThHd0c2ZG5XU0E?oc=5",
@@ -574,8 +654,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-16"
+      "score": 71,
+      "snapshotDate": "2026-12-14"
     },
     {
       "id": "45a2e8eac8d0",
@@ -630,8 +710,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-16"
+      "score": 71,
+      "snapshotDate": "2026-12-14"
     },
     {
       "id": "bfdf5e57756f",
@@ -687,20 +767,6 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 63,
-      "snapshotDate": "2026-12-16"
-    },
-    {
-      "id": "24212a6fee17",
-      "title": "대학 혁신부터 청년 자립까지...경남 교육·청년의 정책 성과 가시화",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMHJYQzJZRThUc0xlcm5pTUFXZXFGTThmUVZjaEpyZzI5ejlRUTlVdXFsR3ZjZGpwVk9CVk1STzJVQkVGQUhjY194OTVlQnJMUzRnQVhjZGJheU1CQ1NmNnc0VQ?oc=5",
-      "source": "경남도민뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-14T05:10:07.000Z",
-      "description": "대학 혁신부터 청년 자립까지...경남 교육·청년의 정책 성과 가시화 경남도민뉴스",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
       "snapshotDate": "2026-12-16"
     },
     {
@@ -1034,7 +1100,7 @@
       "feedProvider": "google",
       "policyRelevance": 42,
       "score": 62,
-      "snapshotDate": "2026-12-16"
+      "snapshotDate": "2026-12-14"
     },
     {
       "id": "ab89e807b7bd",
@@ -1076,7 +1142,7 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 61,
-      "snapshotDate": "2026-12-16"
+      "snapshotDate": "2026-12-14"
     },
     {
       "id": "88945714640a",
@@ -1104,7 +1170,7 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 63,
-      "snapshotDate": "2026-12-16"
+      "snapshotDate": "2026-12-14"
     },
     {
       "id": "1368f8f3a9a5",
@@ -1262,8 +1328,8 @@
       "category": "재정·법령",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-16"
+      "score": 72,
+      "snapshotDate": "2026-12-14"
     },
     {
       "id": "ac3f074e11d3",
@@ -2233,6 +2299,19 @@
       "policyRelevance": 47,
       "score": 64,
       "snapshotDate": "2026-12-12"
+    },
+    {
+      "id": "406bd473d1d5",
+      "title": "교육부 소관 법안 「고등교육법」 국회 본회의 통과",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108067&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-10T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "재정·법령",
+      "policyRelevance": 100,
+      "score": 99,
+      "snapshotDate": "2026-12-16"
     },
     {
       "id": "53f59f52d81f",
@@ -8331,90 +8410,6 @@
       "policyRelevance": 65,
       "score": 72,
       "snapshotDate": "2026-11-27"
-    },
-    {
-      "id": "f8fe95b535fe",
-      "title": "교육부, 수능 부정 논란에 내신까지 전면 통제…교사들 반발",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVajZjYzdtOVdCU0pFenNWR2dnOGxCZDAwcmJfWS04aGROdm1pZW5Va0ZqOTBoM2dPRDdiSXNrZXpPLUZYTnJyckpsOXdxOXZGQS0zUHJTZjJpLTJpTGVYRzY0dVBPTkQ5Q1E?oc=5",
-      "source": "OBC 뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-24T13:57:48.000Z",
-      "description": "교육부, 수능 부정 논란에 내신까지 전면 통제…교사들 반발 OBC 뉴스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 87,
-      "score": 76,
-      "snapshotDate": "2026-11-28"
-    },
-    {
-      "id": "d5cfbb5f1d5b",
-      "title": "경기도교육청, AX 시대 경기영어교육 대전환 포럼 개최…영어 사교육비 경감 모색 - 교사·학부모 등 교육공동체 150여 명 참석",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRZkdOUkk5Nm00UTlOSmk2eXo3UFJzMkZ6anpxeXRCQmNRYmltNS15UWRlX3VYa0hjYlVSSVpuWm80MUl1NmhLMkJPY2ZfS243V0JTQzJyV1VJa2QxNEtWRDl2UV9Dcnp0U24w?oc=5",
-      "source": "여성종합뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-24T11:23:35.000Z",
-      "description": "경기도교육청, AX 시대 경기영어교육 대전환 포럼 개최…영어 사교육비 경감 모색 - 교사·학부모 등 교육공동체 150여 명 참석 여성종합뉴스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 67,
-      "snapshotDate": "2026-11-28"
-    },
-    {
-      "id": "741d20e723e1",
-      "title": "충북교육청, 학생이 만드는 미래교육 정책 아이디어 공모…AI·진로 등 분야",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RVmY1T1FZSHJjWllISmkyQ2tuRUU2bGhKQUdySEdqREt4SnRqM0VDeWpsSGNQSk9Sd05pRHFuTW9LNGN3elM1YW9taHlxYTJsSnpuaU1saDlkbmljYVBCdmFJellRbGRFaXc?oc=5",
-      "source": "충청매일",
-      "kind": "domestic",
-      "publishedAt": "2026-11-24T09:40:06.000Z",
-      "description": "충북교육청, 학생이 만드는 미래교육 정책 아이디어 공모…AI·진로 등 분야 충청매일",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 71,
-      "snapshotDate": "2026-11-28"
-    },
-    {
-      "id": "3eef97753406",
-      "title": "경기도교육청 'AX 시대 경기영어교육 대전환 포럼'...사교육 경감 해법 모색",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UTmJ4emtmVENFY3ZGanRoUkcwOVB2aER6OGlGMm9qbnZBQXg5cEJYb0lVYWVkYXBIQTFJTE9kX0NkQmttZ01ZZWlIREZUVDlqalY0TjMtNG8yZ0RV?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-11-24T09:29:00.000Z",
-      "description": "경기도교육청 'AX 시대 경기영어교육 대전환 포럼'...사교육 경감 해법 모색 뉴스핌",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2026-11-27"
-    },
-    {
-      "id": "ec4e091d7d91",
-      "title": "경기도교육청 “영어 사교육, 공교육으로 줄인다”…AI 시대 영어교육 해법 찾기",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdVNXUmRWZ0wxU0tNZXdwdTFMVDFOLWRMQmZNaWhyLVRqZWc4ZFVyVDNOc2h4NWdzNFJBb0NrUmt3a2pwQjMwc1l5a1Q0aG0wRUhBS0U2MEljSlNadFJBR2tkSlVENnZMLWNV?oc=5",
-      "source": "경기타임스 e",
-      "kind": "domestic",
-      "publishedAt": "2026-11-24T09:19:35.000Z",
-      "description": "경기도교육청 “영어 사교육, 공교육으로 줄인다”…AI 시대 영어교육 해법 찾기 경기타임스 e",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 71,
-      "snapshotDate": "2026-11-28"
-    },
-    {
-      "id": "879152592a04",
-      "title": "경기도교육청, AX 시대 영어교육 포럼 개최…공교육 통한 사교육비 경감 방안 논의",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JdUNaRGQwZG1zYldnT2RSbkFwbTdJY2VnUElQaW5hR19LTkNhMEpBSDZ0T2hXeVVoZmdac1BLLXUxMjVGUEdYVEZyVkJfSmc3aTdReVhjWGxPTWZXTmg2SXRaYzJ0WFY0SmhPQ0swZw?oc=5",
-      "source": "월드장애인사랑뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-24T09:08:25.000Z",
-      "description": "경기도교육청, AX 시대 영어교육 포럼 개최…공교육 통한 사교육비 경감 방안 논의 월드장애인사랑뉴스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 67,
-      "snapshotDate": "2026-11-28"
     }
   ]
 }

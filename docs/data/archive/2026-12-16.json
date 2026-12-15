@@ -1,35 +1,83 @@
 {
-  "generatedAt": "2026-12-15T15:33:55.274Z",
-  "generatedAtKST": "2026-12-16T00:33:32.744+09:00",
+  "generatedAt": "2026-12-15T16:06:06.967Z",
+  "generatedAtKST": "2026-12-16T01:06:04.540+09:00",
   "date": "2026-12-16",
   "aiSummaryEnabled": false,
-  "foreignTranslationEnabled": false,
+  "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
-    "officialLive": 0,
-    "domesticBing": 20,
-    "domesticGoogle": 156,
-    "foreignBing": 14,
-    "foreignGoogle": 238,
-    "carried": 71,
-    "rawUnique": 376,
-    "policyRejected": 288,
+    "officialLive": 10,
+    "domesticBing": 17,
+    "domesticGoogle": 155,
+    "foreignBing": 10,
+    "foreignGoogle": 247,
+    "carried": 151,
+    "rawUnique": 390,
+    "policyRejected": 295,
     "policyKept": 80
   },
   "briefing": [
-    "수능 절대평가·서논술형 도입하나…국교위 “내년 초 대입 개편안 마련” — 이투데이",
-    "학생이 만드는 안전한 학교, 함께 실천하는 디지털 성폭력 예방 — 교육부",
-    "5단계 두뇌한국(BK)21 사업 기본계획 시안 공청회 개최 — 교육부",
-    "교육부, 하반기 진로체험 인증기관 351개 선정 — 교육부",
-    "데이터로 읽는 우리 교육 제20호 발간 - 한국의 아동, 건강하게 성장하고 있는가? — 교육부"
+    "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐 — 교육부",
+    "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정 — 교육부",
+    "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다 — 교육부",
+    "2026 정부 초청 외국인 장학생 송년의 밤 개최 — 교육부",
+    "수능 절대평가·서논술형 도입하나…국교위 “내년 초 대입 개편안 마련” — 이투데이"
   ],
   "stats": {
     "total": 80,
-    "official": 4,
-    "domestic": 76,
+    "official": 9,
+    "domestic": 71,
     "foreign": 0
   },
   "items": [
+    {
+      "id": "23ea48f40746",
+      "title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108091&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "AI·디지털",
+      "policyRelevance": 100,
+      "score": 119
+    },
+    {
+      "id": "b849621d6c9c",
+      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108098&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 115
+    },
+    {
+      "id": "18b334f4c173",
+      "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108097&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "유·초중등",
+      "policyRelevance": 100,
+      "score": 115
+    },
+    {
+      "id": "0271089d209b",
+      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108092&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "유·초중등",
+      "policyRelevance": 100,
+      "score": 115
+    },
     {
       "id": "d9e077950c34",
       "title": "수능 절대평가·서논술형 도입하나…국교위 “내년 초 대입 개편안 마련”",
@@ -92,6 +140,19 @@
       "score": 105
     },
     {
+      "id": "f60f5d95e46a",
+      "title": "국교위, 수능 절대평가·서논술형 추진… 대학별 고사 강화도 검토",
+      "url": "https://www.msn.com/ko-kr/news/national/%EA%B5%AD%EA%B5%90%EC%9C%84-%EC%88%98%EB%8A%A5-%EC%A0%88%EB%8C%80%ED%8F%89%EA%B0%80-%EC%84%9C%EB%85%BC%EC%88%A0%ED%98%95-%EC%B6%94%EC%A7%84-%EB%8C%80%ED%95%99%EB%B3%84-%EA%B3%A0%EC%82%AC-%EA%B0%95%ED%99%94%EB%8F%84-%EA%B2%80%ED%86%A0/ar-AA2jBUHJ",
+      "source": "조선일보 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-15T07:45:00.000Z",
+      "description": "대통령 소속 국가교육위원회가 대학수학능력시험(수능)을 절대평가로 전환하고, 서·논술형 평가를 도입하는 등 전면적인 대입 개편을 추진 중인 것으로 확인됐다. 이와함께 수능을 절대평가로 바꾸면 변별력이 떨어질 수 있는 만큼, 대학별 고사를 강화해 이를 보완하는 방안을 검토하고 있다. 국교위는 내년 1월 국민참여위원회 숙의와 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 104
+    },
+    {
       "id": "35b7c513a78f",
       "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
       "url": "https://www.ksw-news.com/news/articleView.html?idxno=3076635",
@@ -103,6 +164,18 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 104
+    },
+    {
+      "id": "406bd473d1d5",
+      "title": "교육부 소관 법안 「고등교육법」 국회 본회의 통과",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108067&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-10T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "재정·법령",
+      "policyRelevance": 100,
+      "score": 99
     },
     {
       "id": "739a1af4dee5",
@@ -415,6 +488,19 @@
       "feedProvider": "google",
       "policyRelevance": 77,
       "score": 78
+    },
+    {
+      "id": "9dbafaf7e52f",
+      "title": "한국교육개발원, 정신건강 위기 학생 학습권 보장 위한 제250차 교육정책포럼 개최",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3075973",
+      "source": "한국사회복지저널",
+      "kind": "domestic",
+      "publishedAt": "2026-12-14T15:20:00.000Z",
+      "description": "한국교육개발원은 12월 14일 한국학교정신건강의학회, 교육부, 제주특별자치도교육청과 공동으로 지난 11일 제주 썬호텔에서 「제250차 KEDI 교육정책포럼 및 2026 한국학교정신건강의학회 동계 학술대회」를 개최했다고 밝혔다. 이번 포럼은 '위기의 아이들, 배움과 회복을 잇다'를 주제 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 77
     },
     {
       "id": "3e2c038dee1a",
@@ -974,109 +1060,23 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 63
-    },
-    {
-      "id": "544d36373432",
-      "title": "국립창원대 대학홍보원 권기태 사무원, 대학홍보 유공 교육부장관 표창",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TkRCbzl2ZUNrOXI5Skg4QkVfSWNhdzM3QUpYUHhxalJydlkxWXVtSFI2VzVabmhvcUZXR29mV0tPQ3Y5UGZ2VUVHR2tWNzAzdDk0cXA3aWtmaFJtSWROa2dB?oc=5",
-      "source": "매일신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-13T04:51:23.000Z",
-      "description": "국립창원대 대학홍보원 권기태 사무원, 대학홍보 유공 교육부장관 표창 매일신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 63
-    },
-    {
-      "id": "11b0bf3ea47e",
-      "title": "거국련, 전북대 ‘S10’ 반발 전폭 지지···\"정책 전면 수정을\"",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRDhMV0dCbjR5dDJaX3lVMXNYdDhsaVVudXRzYTJVUVVBOExnZGxqeGpLbWRSTm9IcUpxSVJ5TlNkOEdGd0Z6U05jNmlyNUNTaVJoVzZPbFpOeFhzc3RJUmh5RkRCX0JnWHBpag?oc=5",
-      "source": "전라일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-13T07:16:00.000Z",
-      "description": "거국련, 전북대 ‘S10’ 반발 전폭 지지···\"정책 전면 수정을\" 전라일보",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 62
-    },
-    {
-      "id": "bfdd70a77664",
-      "title": "미 교육부, ABA 로스쿨 인증 흔들어… ABA “법적 근거 없는 조치”",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14YXdsS3FVQkJkT0FpNGRaZldLSXdMU0hkN3BkN2JZYmlyYVUtMzA2RGFnay1pMVRtWTlkb3o1TTd6bUNmVGFWY01VanlVWkpHdFZ2cW96cm5XMXBmMWN0Z2lXTjVyLVlsYlo0YWF30gFyQVVfeXFMUFBoY2ZZVDFUajVXaUtJZjM3NHI4MnFWMGQyR2djempiWlFZa25MZklGRUIwbUJYMTVCYzFIWVp5eFZORTJkRjRMM0wwRzBucjczXzlUUUh4REJtTXM3cmFFelFqd2gxNzJrS3ZSODJYLXhR?oc=5",
-      "source": "법률신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T20:00:00.000Z",
-      "description": "미 교육부, ABA 로스쿨 인증 흔들어… ABA “법적 근거 없는 조치” 법률신문",
-      "category": "재정·법령",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62
-    },
-    {
-      "id": "a83af550223e",
-      "title": "거점국립대 교수회 “대학 혁신 기회 동등하게”",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSndpRU12aU5LS3FmTWxaR1Fydk5wVUlWOEVCMm51UUprdW9Vc2t3UWtuMjM1YVNja0VmQW9aVG9YYWdydEUzM3MxclVmMTB3RTRMWmlVc3N5QldCRlEwYWx1YmVONm9vUUJ5ZA?oc=5",
-      "source": "삼다일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-14T07:20:48.000Z",
-      "description": "거점국립대 교수회 “대학 혁신 기회 동등하게” 삼다일보",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
-      "id": "a915406af8be",
-      "title": "허지훈 경북도의원, 대학 육성·지역인재 정착 지원 조례 전부개정안 발의",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVSjlPNmVnN2xfX2pxc3d0dS1FaWxDX3E3NVNuVUF2SUJOSGlEMDJsS2NVRXdONGJaLVM1RmlxTHFrOC15LVpWbFd6MDAwb0l0UkR5TG95aHp1MkpEUUZYMG9jc3dhWmVFNUZ3aWt2NA?oc=5",
-      "source": "경북일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-14T06:19:34.000Z",
-      "description": "허지훈 경북도의원, 대학 육성·지역인재 정착 지원 조례 전부개정안 발의 경북일보",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
-      "id": "24212a6fee17",
-      "title": "대학 혁신부터 청년 자립까지...경남 교육·청년의 정책 성과 가시화",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMHJYQzJZRThUc0xlcm5pTUFXZXFGTThmUVZjaEpyZzI5ejlRUTlVdXFsR3ZjZGpwVk9CVk1STzJVQkVGQUhjY194OTVlQnJMUzRnQVhjZGJheU1CQ1NmNnc0VQ?oc=5",
-      "source": "경남도민뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-14T05:10:07.000Z",
-      "description": "대학 혁신부터 청년 자립까지...경남 교육·청년의 정책 성과 가시화 경남도민뉴스",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
-      "id": "8484c459ffec",
-      "title": "거점국립대 교수들 \"서울대 10개 만들기, 기계적 지역 안배로 귀결\"",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00S3RzNHMxN283XzBmTnVKS1J0c2xmUFo0RlBYemJ0S3hkRGFRd0ZQTDNFLWRaLVNPQjRuai03b2wwZE1veENocWdha2dIS0l1bmhuNXBiZE5qSGQ3Wkk2Y053?oc=5",
-      "source": "매일신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-13T06:39:21.000Z",
-      "description": "거점국립대 교수들 \"서울대 10개 만들기, 기계적 지역 안배로 귀결\" 매일신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
     }
   ],
-  "translationProvider": "none",
+  "translationProvider": "MyMemory MT fallback",
   "dailyDigest": {
     "ai": false,
     "date": "2026-12-15",
     "throughDate": "2026-12-16",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-14T15:00:00.000Z",
-    "windowEnd": "2026-12-15T15:33:55.274Z",
+    "windowEnd": "2026-12-15T16:06:06.967Z",
     "itemIds": [
+      "23ea48f40746",
+      "b849621d6c9c",
+      "18b334f4c173",
+      "0271089d209b",
       "d9e077950c34",
+      "f60f5d95e46a",
       "35b7c513a78f",
       "739a1af4dee5",
       "2bd4cf27c5e2",
@@ -1097,6 +1097,7 @@
       "68ca9fec807e",
       "134aaa175b1a",
       "8e0a11eca902",
+      "9dbafaf7e52f",
       "be1c539554ca",
       "424e160a6c5c",
       "7268b4a084e0",
@@ -1110,13 +1111,13 @@
       "6274c1dd16c9"
     ],
     "stats": {
-      "total": 32,
-      "official": 0,
-      "domestic": 32,
+      "total": 38,
+      "official": 4,
+      "domestic": 34,
       "foreign": 0
     },
-    "headline": "오늘 아침 교육뉴스는 고등교육·입시·사교육·유·초중등 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 32건이 확인됐습니다. 국내 언론에서는 수능 절대평가·서논술형 도입하나…국교위 “내년 초 대입 개편안 마련”와 「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포 등이 주요하게 다뤄졌습니다. 전체적으로는 고등교육·입시·사교육·유·초중등 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "headline": "오늘 아침 교육뉴스는 고등교육·유·초중등·입시·사교육 이슈를 중심으로 형성됐습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 38건이 확인됐습니다. 교육부는 인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐, 삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정와 다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다 등을 공식 발표했습니다. 국내 언론에서는 수능 절대평가·서논술형 도입하나…국교위 “내년 초 대입 개편안 마련”와 국교위, 수능 절대평가·서논술형 추진… 대학별 고사 강화도 검토 등이 주요하게 다뤄졌습니다. 전체적으로는 고등교육·유·초중등·입시·사교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "고등교육",
@@ -1129,40 +1130,39 @@
         ]
       },
       {
+        "title": "유·초중등",
+        "summary": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다 · 2026 정부 초청 외국인 장학생 송년의 밤 개최 · 교육부, 현금성 복지 최대 100억 감액…학교 통폐합 지원은 확대",
+        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+        "sources": [
+          "교육부",
+          "전자신문"
+        ]
+      },
+      {
         "title": "입시·사교육",
-        "summary": "수능 절대평가·서논술형 도입하나…국교위 “내년 초 대입 개편안 마련” · [대입개편 논란] '수능 절대평가' 뒤엔 '대학별 시험?'…‘본고사 부활’ 우려 목소리 커져 · 33년 된 수능 절대평가·논술형 전환 추진…대입 대수술",
+        "summary": "수능 절대평가·서논술형 도입하나…국교위 “내년 초 대입 개편안 마련” · 국교위, 수능 절대평가·서논술형 추진… 대학별 고사 강화도 검토 · [대입개편 논란] '수능 절대평가' 뒤엔 '대학별 시험?'…‘본고사 부활’ 우려 목소리 커져",
         "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
         "sources": [
           "이투데이",
-          "교육을 비추다",
-          "아시아투데이 on MSN"
+          "조선일보 on MSN",
+          "교육을 비추다"
         ]
       },
       {
-        "title": "유·초중등",
-        "summary": "교육부, 현금성 복지 최대 100억 감액…학교 통폐합 지원은 확대 · 교육청 현금성 복지지출 교부금 최대 100억원 감액…2029년부터 적용 · 교육부, 지방교육재정 배분 기준 손질…학교 자율성 확대",
-        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+        "title": "AI·디지털",
+        "summary": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐 · 경기도교육청, '사람 중심 AI 시대 교육' 비전으로 한 '2027 경기교육 기본계획(안)' 발표 · 서울시교육청교육연구정보원, 초등교사 전보제도부터 학생 AI 활용·고교학점제까지… ‘2026 서울교육정책연구 심포지엄’ 개최",
+        "why": "AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
         "sources": [
-          "전자신문",
-          "조선에듀 on MSN",
-          "헤럴드경제 on MSN"
-        ]
-      },
-      {
-        "title": "교원·조직",
-        "summary": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포 · [60초 교육정책] 교권침해 땐 어디에?…서울교육청 'SEM119' 이용법 · 경남교육청, 학생 자존감 증대 전담팀 구성…생활교육 방안 마련",
-        "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
-        "sources": [
-          "한국사회복지저널",
-          "뉴스핌",
-          "내외경제TV"
+          "교육부",
+          "데일리안 on MSN",
+          "한국강사신문"
         ]
       }
     ],
     "watchpoints": [
       "고등교육: 대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
-      "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
-      "유·초중등: 학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다."
+      "유·초중등: 학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+      "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다."
     ]
   }
 }
