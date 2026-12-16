@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-16T09:33:40.978Z",
-  "generatedAtKST": "2026-12-16T18:33:38.814+09:00",
+  "generatedAt": "2026-12-16T09:54:17.302Z",
+  "generatedAtKST": "2026-12-16T18:54:15.210+09:00",
   "date": "2026-12-16",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 28,
-    "domesticGoogle": 181,
+    "domesticBing": 27,
+    "domesticGoogle": 183,
     "foreignBing": 9,
-    "foreignGoogle": 239,
-    "carried": 140,
-    "rawUnique": 421,
-    "policyRejected": 291,
+    "foreignGoogle": 244,
+    "carried": 141,
+    "rawUnique": 426,
+    "policyRejected": 297,
     "policyKept": 80
   },
   "briefing": [
@@ -218,7 +218,7 @@
     {
       "id": "7b8f553f3abb",
       "title": "교육부, '교육분야 AI 윤리원칙' 4년 만에 개정…교사·학생 역할 구체화",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1%EB%B6%84%EC%95%BC-ai-%EC%9C%A4%EB%A6%AC%EC%9B%90%EC%B9%99-4%EB%85%84-%EB%A7%8C%EC%97%90-%EA%B0%9C%EC%A0%95-%EA%B5%90%EC%82%AC-%ED%95%99%EC%83%9D-%EC%97%AD%ED%95%A0-%EA%B5%AC%EC%B2%B4%ED%99%94/ar-AA2jE0aE",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1%EB%B6%84%EC%95%BC-ai-%EC%9C%A4%EB%A6%AC%EC%9B%90%EC%B9%99-4%EB%85%84-%EB%A7%8C%EC%97%90-%EA%B0%9C%EC%A0%95-%EA%B5%90%EC%82%AC-%ED%95%99%EC%83%9D-%EC%97%AD%ED%95%A0-%EA%B5%AC%EC%B2%B4%ED%99%94/ar-AA2jE0aE",
       "source": "조선에듀 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-15T23:16:12.000Z",
@@ -279,6 +279,19 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 96
+    },
+    {
+      "id": "bacb860a26e0",
+      "title": "세종시교육청 조직개편…'학교안전·AI·학력 증진' 방점",
+      "url": "https://www.yna.co.kr/view/AKR20261216158700063",
+      "source": "연합뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-15T19:12:00.000Z",
+      "description": "교육청은 이번 조직개편을 통해 기초학력 신장부터 진로·유아·특수·예체능 교육까지 학생의 실질적 성장을 뒷받침하는 책임교육 전담 체계를 구축했다고 설명했다. 초등교육과에 '교육총괄담당'과 '학력증진담당'을 신설해 학생 학력 향상을 주도하고, 중등교육과 평가관리센터를 통해서는 학생 평가 전반을 강화한다.",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 95
     },
     {
       "id": "3c4ffe2d8f78",
@@ -555,7 +568,7 @@
     {
       "id": "972d5c54f30f",
       "title": "교육부, 과제·교육자료 작성 시 AI 활용 범위 명시 윤리원칙 시안 발표",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PbWlHWUFCN2VENi01M3RTQmd3ZU5qTk5zdDRKS3lhdFY5NzYtYTFLeGEyYzJQWThaNGhjVjFxVEZ3TTlkeGJMZzRwMUV3TzBYRzNmRkExR3pTU2FWX256YVNKOEhyRDhWU05vWHhfYllpMjA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85MTZkMDIwOUhSMk5FbTNrUTNabzVXRUE4anpKUWdEYmRLWjFZcWtZNW0wRjA3SlBKWWxwb2R4X3hmb25WUHNBSnh5QmkwX3I1Z2Vhb2YwbzZSYlE3LThNSGsyZHRnSmtSeFg2c1hRV2FvUQ?oc=5",
       "source": "스페셜타임스",
       "kind": "domestic",
       "publishedAt": "2026-12-16T08:07:18.000Z",
@@ -1045,19 +1058,6 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 71
-    },
-    {
-      "id": "a4a45fd7bfc8",
-      "title": "학생의 목소리로 교육정책을 함께 만들어 간다",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxVjY0UndUbVNSUkxaQVo0RVZ1cE14MFhsNXF6ZkkzbVh3dlpmd2JvbjJFbGlZQTdRSVVMWl8yWkU5UkRaSUZULWlHZmstMVFjYWswbDNUZUJxLUYyVGc?oc=5",
-      "source": "한국방송뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-16T05:25:45.000Z",
-      "description": "학생의 목소리로 교육정책을 함께 만들어 간다 한국방송뉴스",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 71
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1067,7 +1067,7 @@
     "throughDate": "2026-12-16",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-14T15:00:00.000Z",
-    "windowEnd": "2026-12-16T09:33:40.978Z",
+    "windowEnd": "2026-12-16T09:54:17.302Z",
     "itemIds": [
       "b488a3ccce06",
       "b15998f261b1",
@@ -1086,6 +1086,7 @@
       "0bb07b7bbff3",
       "21214d5cab87",
       "4cd76c6e21ca",
+      "bacb860a26e0",
       "f60f5d95e46a",
       "92f19e6dd832",
       "e444bb70e489",
@@ -1127,8 +1128,7 @@
       "399e1953b28e",
       "68ca9fec807e",
       "48a728940d3b",
-      "c3e7165b8bff",
-      "a4a45fd7bfc8"
+      "c3e7165b8bff"
     ],
     "stats": {
       "total": 60,

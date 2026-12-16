@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:34:07.569Z",
+  "generatedAt": "2026-12-16T09:54:48.798Z",
   "retentionDays": 30,
   "days": [
     "2026-12-16",
@@ -34,7 +34,7 @@
     {
       "id": "972d5c54f30f",
       "title": "교육부, 과제·교육자료 작성 시 AI 활용 범위 명시 윤리원칙 시안 발표",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PbWlHWUFCN2VENi01M3RTQmd3ZU5qTk5zdDRKS3lhdFY5NzYtYTFLeGEyYzJQWThaNGhjVjFxVEZ3TTlkeGJMZzRwMUV3TzBYRzNmRkExR3pTU2FWX256YVNKOEhyRDhWU05vWHhfYllpMjA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85MTZkMDIwOUhSMk5FbTNrUTNabzVXRUE4anpKUWdEYmRLWjFZcWtZNW0wRjA3SlBKWWxwb2R4X3hmb25WUHNBSnh5QmkwX3I1Z2Vhb2YwbzZSYlE3LThNSGsyZHRnSmtSeFg2c1hRV2FvUQ?oc=5",
       "source": "스페셜타임스",
       "kind": "domestic",
       "publishedAt": "2026-12-16T08:07:18.000Z",
@@ -169,20 +169,6 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 76,
-      "snapshotDate": "2026-12-16"
-    },
-    {
-      "id": "a4a45fd7bfc8",
-      "title": "학생의 목소리로 교육정책을 함께 만들어 간다",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxVjY0UndUbVNSUkxaQVo0RVZ1cE14MFhsNXF6ZkkzbVh3dlpmd2JvbjJFbGlZQTdRSVVMWl8yWkU5UkRaSUZULWlHZmstMVFjYWswbDNUZUJxLUYyVGc?oc=5",
-      "source": "한국방송뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-16T05:25:45.000Z",
-      "description": "학생의 목소리로 교육정책을 함께 만들어 간다 한국방송뉴스",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 71,
       "snapshotDate": "2026-12-16"
     },
     {
@@ -339,7 +325,7 @@
     {
       "id": "7b8f553f3abb",
       "title": "교육부, '교육분야 AI 윤리원칙' 4년 만에 개정…교사·학생 역할 구체화",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1%EB%B6%84%EC%95%BC-ai-%EC%9C%A4%EB%A6%AC%EC%9B%90%EC%B9%99-4%EB%85%84-%EB%A7%8C%EC%97%90-%EA%B0%9C%EC%A0%95-%EA%B5%90%EC%82%AC-%ED%95%99%EC%83%9D-%EC%97%AD%ED%95%A0-%EA%B5%AC%EC%B2%B4%ED%99%94/ar-AA2jE0aE",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1%EB%B6%84%EC%95%BC-ai-%EC%9C%A4%EB%A6%AC%EC%9B%90%EC%B9%99-4%EB%85%84-%EB%A7%8C%EC%97%90-%EA%B0%9C%EC%A0%95-%EA%B5%90%EC%82%AC-%ED%95%99%EC%83%9D-%EC%97%AD%ED%95%A0-%EA%B5%AC%EC%B2%B4%ED%99%94/ar-AA2jE0aE",
       "source": "조선에듀 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-15T23:16:12.000Z",
@@ -390,6 +376,20 @@
       "feedProvider": "bing",
       "policyRelevance": 65,
       "score": 86,
+      "snapshotDate": "2026-12-16"
+    },
+    {
+      "id": "bacb860a26e0",
+      "title": "세종시교육청 조직개편…'학교안전·AI·학력 증진' 방점",
+      "url": "https://www.yna.co.kr/view/AKR20261216158700063",
+      "source": "연합뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-15T19:12:00.000Z",
+      "description": "교육청은 이번 조직개편을 통해 기초학력 신장부터 진로·유아·특수·예체능 교육까지 학생의 실질적 성장을 뒷받침하는 책임교육 전담 체계를 구축했다고 설명했다. 초등교육과에 '교육총괄담당'과 '학력증진담당'을 신설해 학생 학력 향상을 주도하고, 중등교육과 평가관리센터를 통해서는 학생 평가 전반을 강화한다.",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 95,
       "snapshotDate": "2026-12-16"
     },
     {
