@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:52:59.480Z",
+  "generatedAt": "2026-12-18T01:35:31.984Z",
   "retentionDays": 30,
   "days": [
     "2026-12-18",
@@ -31,6 +31,48 @@
     "2026-11-19"
   ],
   "items": [
+    {
+      "id": "1d763717e173",
+      "title": "교총 “교육부, 교권보호전담과 신설 환영” … 안민석 “폰프리도 확대되길”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BeTBBcVVZcDU3M256Yzg5QWQ3emxrdUFCR0hwRlAweENwQm9GVVF6NTZRRHNvRzk0eDFDellOSjdyb2s5RFBNY0w5ZFlZMjg0Zzh3V3FEOF8td3VybGJSVkJWNnBpTm1U?oc=5",
+      "source": "에듀프레스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T01:12:57.000Z",
+      "description": "교총 “교육부, 교권보호전담과 신설 환영” … 안민석 “폰프리도 확대되길” 에듀프레스",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 77,
+      "score": 88,
+      "snapshotDate": "2026-12-18"
+    },
+    {
+      "id": "f755d34ecf25",
+      "title": "교총 \"교육부 교권보호 부서 신설 환영…컨트롤타워 역할엔 한계\"",
+      "url": "https://www.newspim.com/news/view/20261218000301",
+      "source": "뉴스핌",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "description": "[서울=뉴스핌] 송주원 기자 = 한국교원단체총연합회(교총)는 교육부가 교권 보호 업무를 맡을 교육공동체협력과를 신설하기로 한 데 대해 \"교권 보호 컨트롤 타워로의 역할 기대에는 못 미친다\"고 18일 밝혔다.교권 보호 업무를 교원정책과에서 분리한 점은 환영하면서 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91,
+      "snapshotDate": "2026-12-18"
+    },
+    {
+      "id": "d87807d7a7fc",
+      "title": "오세훈표 '서울런' 홍천까지 확대…지역 간 '교육 장벽' 낮춘다",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02522326645679832",
+      "source": "이데일리",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T12:30:00.000Z",
+      "description": "저소득층 학생들에게 온라인 강의와 멘토링을 제공하는 서울시의 대표 교육복지 정책 ‘서울런’이 강원 홍천군에 도입된다. 내년 초부터 홍천 지역 초·중·고교생 400여 명이 혜택을 받으며 서울런 협력 지방정부가 전국 9곳으로 늘었다. 경제적 여건에 따른 교육격차 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 92,
+      "snapshotDate": "2026-12-18"
+    },
     {
       "id": "dd7010f3da62",
       "title": "교육부, 교육공동체협력과 신설...교권보호·악성민원 대응",
@@ -144,6 +186,20 @@
       "snapshotDate": "2026-12-18"
     },
     {
+      "id": "332061cb6d33",
+      "title": "제천교육청 교육정책자문위 정기회의 ‘성료’",
+      "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457140",
+      "source": "충청일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T06:25:00.000Z",
+      "description": "충북도 제천교육지원청은 16일 지원청 소회의실에서 제천교육의 발전을 위한 정책 수립과 지역 교육 현안을 논의하는 ‘2026년 제2회 제천교육지원청 교육정책자문위원회’를 개최했다.이날 정기회에서는 2027년 제천교육지원청 주요업무계획을 공유하고 주요 교육정책의 추진 방향과 중점 과제에 대해 의견을 나눴다.지원청은 교육부 주관 교육 혁신 선도지역 공모사업 선정 ...",
+      "category": "지역·평생교육",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
+      "score": 88,
+      "snapshotDate": "2026-12-18"
+    },
+    {
       "id": "2b3ae2a6a777",
       "title": "교육부, 수능 부정행위 475명 성적 무효…“스마트기기 사용 6명은 10년간 응시 금지”",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CbUlvc0VsZjFHNDBpaUNiMjE0dU9KYWdDVTJPdm42SWFXSWZKQ0w3dDJBWDV1aTlBNmhNUTVoVXdyanhmYURKWWZQZW1NV3ZRNHQ3THZJcjhfRnM5M1BrbkN6b2h0bEdycWc?oc=5",
@@ -183,6 +239,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 90,
+      "snapshotDate": "2026-12-18"
+    },
+    {
+      "id": "08bd97b4c24e",
+      "title": "\"수능 커닝 한 번에 10년 날렸다\"…2038년에야 대학 간다(종합)",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%88%98%EB%8A%A5-%EC%BB%A4%EB%8B%9D-%ED%95%9C-%EB%B2%88%EC%97%90-10%EB%85%84-%EB%82%A0%EB%A0%B8%EB%8B%A4-2038%EB%85%84%EC%97%90%EC%95%BC-%EB%8C%80%ED%95%99-%EA%B0%84%EB%8B%A4%EC%A2%85%ED%95%A9/ar-AA2jJBao",
+      "source": "이데일리 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T04:13:00.000Z",
+      "description": "[이데일리 김응열 기자] 올해 대학수학능력시험(수능)에서 스마트기기를 활용해 부정행위를 저지른 수험생 6명이 2037학년도까지 국내 대학에 입학할 수 없게 됐다. 개정 고등교육법에 따라 내년부터 10년간 수능 응시는 물론 수능 성적을 반영하지 않는 대입전형 지원까지 금지됐기 때문이다. 2027학년도 대학수학능력시험(수능)이 실시된 지난달 19일 오전 서울 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 79,
       "snapshotDate": "2026-12-18"
     },
     {
@@ -256,6 +326,20 @@
       "snapshotDate": "2026-12-18"
     },
     {
+      "id": "445761ad37ba",
+      "title": "수능 부정행위 6건에 ‘10년 응시 자격 제한’ 통보",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%88%98%EB%8A%A5-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-6%EA%B1%B4%EC%97%90-10%EB%85%84-%EC%9D%91%EC%8B%9C-%EC%9E%90%EA%B2%A9-%EC%A0%9C%ED%95%9C-%ED%86%B5%EB%B3%B4/ar-AA2jJ8yu",
+      "source": "서울신문 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T02:38:00.000Z",
+      "description": "지난달 치러진 ‘2027학년도 대학수학능력시험’(수능)에서 발견된 부정행위 475건 중 6건에 대해 오는 2037학년도 수능까지 향후 10년간 응시 자격 제한 처리가 이뤄졌다.교육부는 수능 부정행위 심의위원회 심의 결과를 해당 수험생에게 통보를 시작했다고 17일 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91,
+      "snapshotDate": "2026-12-18"
+    },
+    {
       "id": "ff34bbea3690",
       "title": "'수능AI커닝' 6명, 10년간 응시자격 박탈…국내 대학입학도 금지(종합)",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eGFxdjI5Y05sZkVXakpvR0dhUUduWWZXSFRSVjRXcXNXTk5kQkdfei1wR01JaTF3Q1ZJOWZScGNuc1JxZVoyLVdHV1lrejUtQlJiQktvSjJuS0XSAWBBVV95cUxOamUzRU04M0NhbFprMlhSQW53bjgyWWcwclJzRW55U3JUNFYtQWwySF8tbEpVcDIzSjg1c0o2TlJOS2JlamRrYUVpeDM5a056ejlPYS1XYTc0dUdKRzBfWW0?oc=5",
@@ -298,20 +382,6 @@
       "snapshotDate": "2026-12-18"
     },
     {
-      "id": "3ab641ae3f2a",
-      "title": "충남교육청인공지능직업교육센터 인기 상한가",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%B6%A9%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%A7%81%EC%97%85%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0-%EC%9D%B8%EA%B8%B0-%EC%83%81%ED%95%9C%EA%B0%80/ar-AA2jM26l",
-      "source": "충청신문 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-17T01:22:00.000Z",
-      "description": "[충청신문=내포] 이의형 기자= 천안에 소재한 충남교육청인공지능직업교육센터(이하 센터)의 인공지능 기반 직업교육 우수사례를 견학하기 위한 발길이 이어지고 있다. 천안시 서북구 부대동에 자리잡은 센터는 사업비 268억 3000만원을 투자해 홍보관과 실습실 지원시설 7실 등을 갖추고 올해 6월 개관했다 센터는 초중고 학생은 물론 직업계고 교원, 학 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2026-12-18"
-    },
-    {
       "id": "8485d75276d1",
       "title": "교육부, 교육공동체협력과 신설…교권 보호 강화",
       "url": "https://www.msn.com/ko-kr/news/news/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%8F%99%EC%B2%B4%ED%98%91%EB%A0%A5%EA%B3%BC-%EC%8B%A0%EC%84%A4-%EA%B5%90%EA%B6%8C-%EB%B3%B4%ED%98%B8-%EA%B0%95%ED%99%94/ar-AA2jLp07",
@@ -322,7 +392,7 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 100,
+      "score": 90,
       "snapshotDate": "2026-12-18"
     },
     {
@@ -434,6 +504,20 @@
       "policyRelevance": 45,
       "score": 77,
       "snapshotDate": "2026-12-17"
+    },
+    {
+      "id": "e00f21b2b576",
+      "title": "교육부, 내년에 교권 보호 전담 조직 ‘교육공동체협력과’ 신설",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04267286645679504",
+      "source": "이데일리",
+      "kind": "domestic",
+      "publishedAt": "2026-12-16T22:02:00.000Z",
+      "description": "교육부가 교권 보호와 학교 악성 민원 대응을 강화하기 위해 전담 조직 ‘교육공동체협력과’를 신설한다. 그동안 교육부 내 일부 인력이 담당해 온 교권 보호 업무를 과 단위 조직으로 확대하고 교육활동 침해 예방부터 피해 교원 지원, 악성 민원 대응을 위한 제도 개선까지 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 86,
+      "snapshotDate": "2026-12-18"
     },
     {
       "id": "0ae16cebba68",
@@ -940,20 +1024,6 @@
       "snapshotDate": "2026-12-18"
     },
     {
-      "id": "f2be5593d297",
-      "title": "“정책 실행력 강화” 세종시교육청, 2년 6개월 만에 전면 조직개편",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsT2RhdWhlS1E3c1N6d3BEVHZDNjY3TUZvbjNPbmNVRzlMN2FJUE5UUzJyLVMyRDkyZGo3TzB3VWRpV1pnNDY2ZWVRNHo4QUhIcUd6ZTR5VUluVi1qbTZXcUF6MXhtdWdZZzg0?oc=5",
-      "source": "디트NEWS24",
-      "kind": "domestic",
-      "publishedAt": "2026-12-16T02:06:32.000Z",
-      "description": "“정책 실행력 강화” 세종시교육청, 2년 6개월 만에 전면 조직개편 디트NEWS24",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2026-12-18"
-    },
-    {
       "id": "578889ac655d",
       "title": "세종시교육청, 2027년 1월 조직개편 단행",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SNjB3X0xVT1FNSGhqeENYZGl2OHdCSklaQmpyaDZFc1ZadDhWdWxPclJFVnUtMjg5ZHdLM2JGemVYMnl0bEV4M2oydHU2alEzdHJXV20wRFJza3FrUGR1Y2ZqOUMzSGRiWnd2cERR?oc=5",
@@ -965,6 +1035,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
+      "snapshotDate": "2026-12-17"
+    },
+    {
+      "id": "f6354d7f02eb",
+      "title": "학력 증진·AI 역량 강화 주력… 세종시교육청 조직개편",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRm1sUkx1Y3NQYXp5NUxlZHhOWnZTWi1kZXJzbnBBbXA1UnJFZjZkNVhYQWNyV0FnQ3Z1a1pRMVJZcjdBRURIamI1V3ZFTVZHR1hVQjA2eDlNeWZrQXF6M3dKdXFLbFE?oc=5",
+      "source": "세종의소리",
+      "kind": "domestic",
+      "publishedAt": "2026-12-16T01:00:10.000Z",
+      "description": "학력 증진·AI 역량 강화 주력… 세종시교육청 조직개편 세종의소리",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 80,
       "snapshotDate": "2026-12-18"
     },
     {
@@ -993,7 +1077,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-18"
+      "snapshotDate": "2026-12-17"
     },
     {
       "id": "b488a3ccce06",
@@ -1326,7 +1410,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-18"
+      "snapshotDate": "2026-12-17"
     },
     {
       "id": "2bd4cf27c5e2",
@@ -1354,7 +1438,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-18"
+      "snapshotDate": "2026-12-17"
     },
     {
       "id": "00d27b027ca9",
@@ -1396,7 +1480,7 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-18"
+      "snapshotDate": "2026-12-17"
     },
     {
       "id": "4758e8ca5653",
@@ -1410,7 +1494,7 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 86,
-      "snapshotDate": "2026-12-18"
+      "snapshotDate": "2026-12-17"
     },
     {
       "id": "6357832b55e9",
@@ -8328,89 +8412,6 @@
       "policyRelevance": 100,
       "score": 99,
       "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "16027ee8e142",
-      "title": "국립대학 양성평등 추진 성과공유회 개최",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107868&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-11-27T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "고등교육",
-      "policyRelevance": 100,
-      "score": 95,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "211c9b8e39f6",
-      "title": "한국교육학술정보원, UAE 교육부와 디지털교육 실무 협력 확대",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHMDI2NmFBd1JLTjJpWHc0U3d3RWoxNzBsekpGaE94ZmF0emxWUml0MEkzM0RrdFFlNjhCaWpOQXJyTU1kbEsyOWw4TVpKc1MxUWtMXzNjaDA0cUdjSkJKM0pIZFphQQ?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T23:26:51.000Z",
-      "description": "한국교육학술정보원, UAE 교육부와 디지털교육 실무 협력 확대 한국대학신문",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 57,
-      "score": 59,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "af230f8de002",
-      "title": "‘유학생 30만 명 시대’ 대교협, 대학 입학 심사 가이드라인 마련",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92OWFiOEEyWFBLOEw5Vll0bFFKVVNsNEhSNENUZkRLQ3VEQ0JLRjNzbXVPZVRnRHlmTjdaSE1QZWE0amVlbW82VDN1Tlp5N3o4Qzlhc1BMbk5RaUpEblF2VThxTjFiZw?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T23:24:19.000Z",
-      "description": "‘유학생 30만 명 시대’ 대교협, 대학 입학 심사 가이드라인 마련 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 53,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "640f7a47bb1a",
-      "title": "대교협, 외국 학력·학위 심사 가이드라인 마련",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92OWFiOEEyWFBLOEw5Vll0bFFKVVNsNEhSNENUZkRLQ3VEQ0JLRjNzbXVPZVRnRHlmTjdaSE1QZWE0amVlbW82VDN1Tlp5N3o4Qzlhc1BMbk5RaUpEblF2VThxTjFiZw?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T23:24:19.000Z",
-      "description": "대교협, 외국 학력·학위 심사 가이드라인 마련 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 53,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "734158f790d7",
-      "title": "[27일 인천시교육청] '인천 기초학력 포럼' 개최 등",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/27%EC%9D%BC-%EC%9D%B8%EC%B2%9C%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%9D%B8%EC%B2%9C-%EA%B8%B0%EC%B4%88%ED%95%99%EB%A0%A5-%ED%8F%AC%EB%9F%BC-%EA%B0%9C%EC%B5%9C-%EB%93%B1/ar-AA2ikblw",
-      "source": "아시아타임즈 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T21:03:39.000Z",
-      "description": "[아시아타임즈 인천본부=최종만 기자] 인천시교육청은 26일 경원재 바이 워커힐 시그니처홀에서 ‘2026 인천 기초학력 포럼’을 개최했다. ‘현장 교사 중심, 인천 기초학력 점·선·면 완전 책임교육 실현’을 주제로 열린 이번 포럼에는 기초학력 전문교원, 학습지원 담당 교원, 시도교육청 기초학력 담당자, 인천기초학력지원센터 관계자 등 250여명이 참석했다. 이 ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 45,
-      "score": 57,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "d0b4966bbf2e",
-      "title": "금산교육지원청, AI와 함께 꿈꾸는 미래 진로 2026 창의 융합 AI·진로 캠프 운영",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B8%88%EC%82%B0%EA%B5%90%EC%9C%A1%EC%A7%80%EC%9B%90%EC%B2%AD-ai%EC%99%80-%ED%95%A8%EA%BB%98-%EA%BF%88%EA%BE%B8%EB%8A%94-%EB%AF%B8%EB%9E%98-%EC%A7%84%EB%A1%9C-2026-%EC%B0%BD%EC%9D%98-%EC%9C%B5%ED%95%A9-ai-%EC%A7%84%EB%A1%9C-%EC%BA%A0%ED%94%84-%EC%9A%B4%EC%98%81/ar-AA2ik5Em",
-      "source": "중도일보 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-26T20:14:33.000Z",
-      "description": "초·중 11개 학교를 대상으로 24회에 걸쳐 진행한 '2026 창의 융합 AI·진로 캠프'가 마무리 됐다. 금산교육지원청(교육장 권영선)은 교육부의 사교육 부담 없는 지역·학교 사업으로 10월부터 11월까지 추진한 '2026 창의 융..",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 55,
-      "score": 72,
-      "snapshotDate": "2026-11-28"
     }
   ]
 }
