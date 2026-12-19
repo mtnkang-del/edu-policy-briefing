@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-19T01:35:27.941Z",
+  "generatedAt": "2026-12-19T23:57:07.595Z",
   "retentionDays": 30,
   "days": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -27,10 +28,23 @@
     "2026-11-24",
     "2026-11-23",
     "2026-11-22",
-    "2026-11-21",
-    "2026-11-20"
+    "2026-11-21"
   ],
   "items": [
+    {
+      "id": "32f223377c1d",
+      "title": "교육부, ‘교권보호 전담 부서 신설’... 교총 “환영”",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qSjBuSEVhRWRQcXVIZTZSTkVyajRiYVlaVl93UFBQNFFTQUZVaEVsUldqTkNpV2dnVGF1MzdYejVoc29zcmVKd2dkYTduS3U3M2lsdkViWU5mR0g3RDUyU2JmQk1aMjNMa3RuZtIBcEFVX3lxTE1IaG56YlRVSmNtbnRKMWxqa3BaVXFQb3RwOTZfcDVUdW9xYTB3WkFOSk1PcTYtVWVySHpWR0dsY082M0JwcXJUcC1mSEQwb3NBVEFQS3hWYjBhdmpHa0x5c1l4ZjNlUmNQMS1LTXRaaDk?oc=5",
+      "source": "교육언론[창]",
+      "kind": "domestic",
+      "publishedAt": "2026-12-19T07:53:39.000Z",
+      "description": "교육부, ‘교권보호 전담 부서 신설’... 교총 “환영” 교육언론[창]",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 82,
+      "snapshotDate": "2026-12-20"
+    },
     {
       "id": "be262f74efdf",
       "title": "경남교육청, 2026년 정책 성과와 우수 사례 공유",
@@ -42,8 +56,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-19"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "8b6e10381a5f",
@@ -56,8 +70,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 57,
-      "score": 87,
-      "snapshotDate": "2026-12-19"
+      "score": 77,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "c302298c2a93",
@@ -70,8 +84,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 92,
-      "snapshotDate": "2026-12-19"
+      "score": 82,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "d9532c4c90eb",
@@ -84,8 +98,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-19"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "753ffb006ef8",
@@ -102,6 +116,20 @@
       "snapshotDate": "2026-12-19"
     },
     {
+      "id": "ce9715710694",
+      "title": "충남교육청, 교원안심공제 표준약관 검토·지원 확대 협의회 개최",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YeEg3Mm1qaDB6WERjVjlyVkJEV2d1Tkd4UTdzX19ZSm1udHlMcjBDcU5oRk9GaUFzNHVUeTJmOGtLSUluVDhrLTBnZnh6VmlWS1ljUlAzbnM3TXE4QlJQX3pkVjBoY1dlM0ZYZmNkUGY?oc=5",
+      "source": "충청일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T08:41:17.000Z",
+      "description": "충남교육청, 교원안심공제 표준약관 검토·지원 확대 협의회 개최 충청일보",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 57,
+      "score": 73,
+      "snapshotDate": "2026-12-20"
+    },
+    {
       "id": "5d01656f6f25",
       "title": "사교육·돌봄부터 AI 교육까지…경남교육청, 한 해 정책 성과 점검",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mWVBCQndQcnVsLXVxYzNrSE9fT05IODMzc2FEdDctc3UyaE1Nb1ZhLWl4NFJFYTBLN1VQVDRJR1JxdnhleEtOUjQwclNOZm1EamhzN19mYVZxMmhjTy1CMG1MTEZZd085UGxtdtIBcEFVX3lxTE9wSUgtWHlESkl1TEc1VnZ4YzhNZnRfMjlxYUFHeFJGMWJpdlZGaW1feUNSOHJFNVVoWkotdVI2TkwxV3BXd3M4cDNRS0IwblNobGF1dEFPbk9JNGhKY214WlNXSDJtaGhfcExlV1JIRjU?oc=5",
@@ -112,8 +140,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "0c7d1e8e7fd1",
@@ -126,8 +154,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "db43089a1353",
@@ -140,8 +168,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-19"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "988e2543bdb7",
@@ -154,8 +182,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 52,
-      "score": 80,
-      "snapshotDate": "2026-12-19"
+      "score": 70,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "a77ed9bd74cf",
@@ -168,8 +196,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-19"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "1de24032f119",
@@ -182,8 +210,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 65,
-      "score": 90,
-      "snapshotDate": "2026-12-19"
+      "score": 80,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "0b52a175f770",
@@ -196,8 +224,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 90,
-      "snapshotDate": "2026-12-19"
+      "score": 80,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "d3263ccf9138",
@@ -210,8 +238,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 104,
-      "snapshotDate": "2026-12-19"
+      "score": 94,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "31300078e741",
@@ -224,8 +252,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 108,
-      "snapshotDate": "2026-12-19"
+      "score": 98,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "59c0eb57e53e",
@@ -238,8 +266,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 100,
-      "snapshotDate": "2026-12-19"
+      "score": 90,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "901f4e7b60f8",
@@ -252,8 +280,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 87,
-      "snapshotDate": "2026-12-19"
+      "score": 77,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "1104b8a0cb6f",
@@ -266,8 +294,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "6a7dbe49f3ae",
@@ -280,8 +308,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-19"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "d87807d7a7fc",
@@ -294,8 +322,8 @@
       "category": "유·초중등",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 92,
-      "snapshotDate": "2026-12-19"
+      "score": 82,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "30952227236a",
@@ -308,8 +336,8 @@
       "category": "지역·평생교육",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 88,
-      "snapshotDate": "2026-12-19"
+      "score": 78,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "25a94e9128dd",
@@ -322,8 +350,8 @@
       "category": "지역·평생교육",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 88,
-      "snapshotDate": "2026-12-19"
+      "score": 78,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "f2dd9ee7f4a8",
@@ -351,7 +379,7 @@
       "feedProvider": "google",
       "policyRelevance": 77,
       "score": 78,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "0a15ef7ead34",
@@ -365,7 +393,7 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 78,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "0f9c35e3ba08",
@@ -379,7 +407,7 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 98,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "9f33eda0f7ad",
@@ -393,7 +421,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 85,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "f755d34ecf25",
@@ -407,7 +435,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "6211f742fcb8",
@@ -421,7 +449,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "dd7010f3da62",
@@ -434,8 +462,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-18"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "bbbf1b9f443f",
@@ -448,8 +476,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-18"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "372b443afa23",
@@ -463,7 +491,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "6d9e5b12f70e",
@@ -477,7 +505,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "6e136d2e1933",
@@ -490,8 +518,36 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-18"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "e00f21b2b576",
+      "title": "교육부, 내년에 교권 보호 전담 조직 ‘교육공동체협력과’ 신설",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFhZZjJ4QVcwYlN1REx2eGl2TkxOUUhqRjFWWDdJN3NuWkJJS0ktNlRiSWMtQnVXTHVEOFlXejdRenZna3N5ZFZIT1hUQW9ubENBODUxV1gtNVZJdkNKM3g5Q3U4NDB5MDhSd01ZR2RFdzhDb3N0QkM4dTB2cGw5Xw?oc=5",
+      "source": "이데일리",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T09:02:40.000Z",
+      "description": "교육부, 내년에 교권 보호 전담 조직 ‘교육공동체협력과’ 신설 이데일리",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 72,
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "6d346d1ca3e4",
+      "title": "\"평생직업교육은 교육시스템의 근본적인 전환\"…전문대교협, 2026 직업교육 정책 포럼 열어",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOFUwSlMwQXM3S0MxcFlhSkk4X3FKZ3NSVTJZZWJsTHZkUVdVbmMxQVY0Vk5iZTRrZTNGSEduYktZWXl2SWJfM0JqaHRsdHBQXzJ5Vk83QjUxYW5qUlg1VHdHQWNKUnc?oc=5",
+      "source": "교수신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "description": "\"평생직업교육은 교육시스템의 근본적인 전환\"…전문대교협, 2026 직업교육 정책 포럼 열어 교수신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 77,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "90c903ced896",
@@ -504,8 +560,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-18"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "458035c6ae9e",
@@ -518,8 +574,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-18"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "41c202a855be",
@@ -532,8 +588,8 @@
       "category": "재정·법령",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-18"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "332061cb6d33",
@@ -547,7 +603,7 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 78,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "2b3ae2a6a777",
@@ -561,7 +617,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "388559e6ac4b",
@@ -574,8 +630,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-18"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "690b3c6e491a",
@@ -589,7 +645,21 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 80,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "9744621eb872",
+      "title": "\"서·논술형 도입하고 대학 면접 강화해야\"…AI 시대 대입제도 개편 목소리",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwcDZEQ0lVcER4MERFekR2UnlFZy1rMGxXOHZ5aE9WS05WMUg0d1dnRTRnYy0zVWlGRXo5Z1lhaDJvVHdfakx6ZE0zeXB4c2ZfSlBBUkdkLUdkeUll?oc=5",
+      "source": "뉴스핌",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T04:41:00.000Z",
+      "description": "\"서·논술형 도입하고 대학 면접 강화해야\"…AI 시대 대입제도 개편 목소리 뉴스핌",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 52,
+      "score": 78,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "08bd97b4c24e",
@@ -602,8 +672,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-18"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "cdab9788efe0",
@@ -617,7 +687,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "1f733394db68",
@@ -644,8 +714,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 40,
-      "score": 83,
-      "snapshotDate": "2026-12-18"
+      "score": 73,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "9ed81de8af0d",
@@ -659,7 +729,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 85,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "a8406a7ab5b7",
@@ -687,7 +757,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "ff34bbea3690",
@@ -743,7 +813,21 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 90,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "e0f5f1968c84",
+      "title": "세종시교육청, 조직 개편 ‘단행’…“학력증진·AI·학교 안전망”강화",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5cDlQXzhJNzlhMWxuRm1yX3F2X1lJWEFzZ29DX2YzWkF5blVLOEdEVGRZYy1icW1XN2VtREE3TWZPV0VNX0tMMkxZRnFBeUdZLVJkakNfR3FuT1MwUGU0NjZXa0I3UdIBakFVX3lxTFBqZjJqdjJqRFc3Ym9zdEU4akNyc0RHeFA1YU42Vy1wOTByREF4aEdzeTJxZ2h6R3B3OG1lNlRkX1BBRjUwRFNNZkc5Ri0wQ3pGUjhrT2tZVkNWTGtEdmU4V0xSUW1PRkRMSUE?oc=5",
+      "source": "세종매일",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T00:56:46.000Z",
+      "description": "세종시교육청, 조직 개편 ‘단행’…“학력증진·AI·학교 안전망”강화 세종매일",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 80,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "332061cb6d33",
@@ -771,7 +855,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 80,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "f246d14c4d60",
@@ -785,7 +869,7 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "abe31f69872a",
@@ -798,7 +882,7 @@
       "category": "재정·법령",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "f36b4fc1437e",
@@ -811,7 +895,7 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "745b3d586e01",
@@ -870,6 +954,20 @@
       "snapshotDate": "2026-12-18"
     },
     {
+      "id": "21d887e15738",
+      "title": "AI안경·문제 촬영까지…수능 부정행위 6명, 10년간 대입 길 막혔다",
+      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/ai%EC%95%88%EA%B2%BD-%EB%AC%B8%EC%A0%9C-%EC%B4%AC%EC%98%81%EA%B9%8C%EC%A7%80-%EC%88%98%EB%8A%A5-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-6%EB%AA%85-10%EB%85%84%EA%B0%84-%EB%8C%80%EC%9E%85-%EA%B8%B8-%EB%A7%89%ED%98%94%EB%8B%A4/ar-AA2jJD17",
+      "source": "머니투데이 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-16T18:26:00.000Z",
+      "description": "(상보)교육부, 수능 부정행위 475건 심의 결과 통보 2027학년도 대학수학능력시험(수능)에서 중대한 부정행위로 적발된 6명이 10년간 수능과 대학별고사를 볼 수 없게 됐다. 단순 스마트기기 소지가 확인된 88명은 내년까지 수능 응시가 제한됐다. 교육부는 17일 수능 부정행위 심의위원회(심의위)의 심의 결과를 해당 수험생에게 통보했다. 심의위는 지난 3일 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 79,
+      "snapshotDate": "2026-12-20"
+    },
+    {
       "id": "0ae16cebba68",
       "title": "교육부-대한상의, 진로체험 인증기관 351곳 발표",
       "url": "http://www.eduyonhap.com/news/view.php?no=106383",
@@ -880,8 +978,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "c2dd00b8403a",
@@ -894,8 +992,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 90,
-      "snapshotDate": "2026-12-19"
+      "score": 80,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "873f9b3f31e4",
@@ -908,8 +1006,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 85,
-      "snapshotDate": "2026-12-19"
+      "score": 75,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "6d346d1ca3e4",
@@ -936,8 +1034,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 80,
-      "snapshotDate": "2026-12-19"
+      "score": 70,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "06201f70ae90",
@@ -950,22 +1048,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 80,
-      "snapshotDate": "2026-12-19"
-    },
-    {
-      "id": "6d346d1ca3e4",
-      "title": "\"평생직업교육은 교육시스템의 근본적인 전환\"…전문대교협, 2026 직업교육 정책 포럼 열어",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOFUwSlMwQXM3S0MxcFlhSkk4X3FKZ3NSVTJZZWJsTHZkUVdVbmMxQVY0Vk5iZTRrZTNGSEduYktZWXl2SWJfM0JqaHRsdHBQXzJ5Vk83QjUxYW5qUlg1VHdHQWNKUnc?oc=5",
-      "source": "교수신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-16T10:37:56.000Z",
-      "description": "\"평생직업교육은 교육시스템의 근본적인 전환\"…전문대교협, 2026 직업교육 정책 포럼 열어 교수신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 77,
-      "snapshotDate": "2026-12-18"
+      "score": 70,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "0c350b6e6621",
@@ -978,8 +1062,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 94,
-      "snapshotDate": "2026-12-19"
+      "score": 84,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "bacb860a26e0",
@@ -992,8 +1076,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 85,
-      "snapshotDate": "2026-12-19"
+      "score": 75,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "3b9892f59549",
@@ -1040,7 +1124,7 @@
     {
       "id": "3b4c793862e8",
       "title": "[Pocus 교육 정책 해설] 교육부 2026 AI 윤리원칙… 학생 과제 표기와 판별기 단정 금지, 무엇이 달라지나",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5cnh5YlMzUmJ3YUxwN0kzZFQtYW9PNkdEX0VYS05fU1RwbzBBc3lrLUgyMW5TRWpOZjE1elctQVNEV3NxaWlxajdB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2MUNFWE4zNkhvb3lzZTJsRTNGVUZJRVpIUFpNenFEQk5JeXFFRGlvUHBSaW1lNmhOMF9OQmx4a25FSVpQblZyM0lmdEVsWnM?oc=5",
       "source": "뉴스N연합",
       "kind": "domestic",
       "publishedAt": "2026-12-16T08:00:00.000Z",
@@ -1048,8 +1132,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2026-12-19"
+      "score": 71,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "5fe312eafc8b",
@@ -1062,8 +1146,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 80,
-      "snapshotDate": "2026-12-19"
+      "score": 70,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "48a728940d3b",
@@ -1090,8 +1174,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 87,
-      "score": 98,
-      "snapshotDate": "2026-12-19"
+      "score": 88,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "21214d5cab87",
@@ -1104,8 +1188,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "92f19e6dd832",
@@ -1118,8 +1202,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 82,
-      "snapshotDate": "2026-12-19"
+      "score": 72,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "81acf28ec684",
@@ -1160,8 +1244,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "f9b82c9d51fc",
@@ -1216,8 +1300,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "76175c7c23d4",
@@ -1244,8 +1328,8 @@
       "category": "고등교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2026-12-19"
+      "score": 71,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "e4b4646fefe0",
@@ -1384,8 +1468,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 86,
-      "snapshotDate": "2026-12-19"
+      "score": 76,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "5a3d1320ffb4",
@@ -1440,8 +1524,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 80,
-      "snapshotDate": "2026-12-18"
+      "score": 70,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "338d0c42cd0f",
@@ -1482,7 +1566,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "b15998f261b1",
@@ -1495,7 +1579,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "0f6efb2e32cf",
@@ -1508,7 +1592,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "8d6b0e9313d0",
@@ -1522,7 +1606,7 @@
       "feedProvider": "google",
       "policyRelevance": 87,
       "score": 76,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "4d673f7a3cba",
@@ -1903,6 +1987,19 @@
       "snapshotDate": "2026-12-17"
     },
     {
+      "id": "dc4812d891b5",
+      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108096&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "재정·법령",
+      "policyRelevance": 100,
+      "score": 103,
+      "snapshotDate": "2026-12-20"
+    },
+    {
       "id": "b849621d6c9c",
       "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
       "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108098&lev=0&m=020402",
@@ -1913,7 +2010,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "18b334f4c173",
@@ -1926,7 +2023,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "0271089d209b",
@@ -1939,7 +2036,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "52582991f397",
@@ -8310,105 +8407,6 @@
       "policyRelevance": 40,
       "score": 61,
       "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "68558971e0cd",
-      "title": "South Korean scholars propose long-term unification strategy",
-      "url": "https://www.upi.com/Top_News/World-News/2026/11/28/korean-unification-vision-korean-dream-hyun-jin-preston-moon-hongik-ingan/3671795819609/",
-      "source": "UPI",
-      "kind": "foreign",
-      "publishedAt": "2026-11-27T22:47:00.000Z",
-      "description": "Scholars proposed nonpartisan policy coordination, mandatory unification education and an inclusive national vision rooted in the Korean Dream.",
-      "category": "기타",
-      "score": 30,
-      "originalTitle": "South Korean scholars propose long-term unification strategy",
-      "titleKo": "한국 학자들이 장기적 통일 전략을 제안하다",
-      "summaryKo": "학자들은 초당적 정책 협력, 의무적 통일 교육, 그리고 '코리안 드림'에 뿌리를 둔 포용적 국가 비전을 제안했다.",
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "e02555bafcc3",
-      "title": "쩐 탄 만 국회 의장: 우리는 올바른 정책이 효과를 발휘하는 데 시간이 오래 걸리도록 내버려둬서는 안 됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWpsMklzaUdOTHFYSWlIX1ZLdWthcnBEUmJybkZrQXdBeDRkbDRLLUdaTTdpNlg5NllteDhVdlFhNmNzWWFxOURwbGt5UVlXbERpNkRtMnEtSXRDMzBfbWdHOU1NcnR3YWl6bVhpMjF2MHNHRlBVZUZoVmZMWk9uYjRlQi05STdnaVB0OWxWdGdIbFJ3YmxyaXhnTTg4VmQtVFlqZmtLZEdqQQ?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T15:24:12.000Z",
-      "description": "쩐 탄 만 국회 의장: 우리는 올바른 정책이 효과를 발휘하는 데 시간이 오래 걸리도록 내버려둬서는 안 됩니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "379b900a12d9",
-      "title": "국회의장: 하루 두 번 수업하는 제도를 보충 수업이나 시험 준비 과정으로 전락시키지 마십시오.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3UzNk9RaWl5TFpYN0t6ZzdWMXNmRlgwTmpFS3AtRkg3WkdRckRQTjhlSXBZekVkdjBWX3NreDNxX2NYQ2NvRndqNHZfWUFrYnR0LVctRk9fWXlaYUpEYzJIRks2T0cwaWdPdzN4THNnQmR1VlBJN2pOMTZBQzQtZVdfcmFfdGFfV2tlemE3S0pRcWVxSGRoYVVqNA?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T14:11:43.000Z",
-      "description": "국회의장: 하루 두 번 수업하는 제도를 보충 수업이나 시험 준비 과정으로 전락시키지 마십시오. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "2c0a08d61b35",
-      "title": "[현장영상] 수능 부정행위 474건, 1년 새 195건 늘어… 교육부 \"응시 제한 10년으로 상향\"",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fdVV6VG40RTJQZHhoZFppWU12Vm90UHZxd0t2QUp4cmFhVW5WeGYycXFyMHc2RUVTX2Jmc0hqcVh1VUNfZzVMSDN1N2dWa2RFUHpQX2hSY3RkeldBYjN3SA?oc=5",
-      "source": "전북미래교육신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T13:28:47.000Z",
-      "description": "[현장영상] 수능 부정행위 474건, 1년 새 195건 늘어… 교육부 \"응시 제한 10년으로 상향\" 전북미래교육신문",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "c5edc4f1b11e",
-      "title": "국회의장: 우리는 정책이 제대로 시행되더라도 조정 부족으로 인해 효과가 나타나는 데 시간이 오래 걸리는 것을 용납해서는 안 됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalBxRjBZcmpkckhrVHJqQy1xV3lvc2RlaFlOVmV0YTYwRkZDRkRPX2U4TWdsZmtlZ3EwM1BBT3RrelZfajk4NmljLUgxczBydFdpeExPVEFwc3JCQ0tGSmxNNF9jY3hfRXlXSkczczl4WXdvdmx5aEZnaE9ETFNsbVA2aVhxWVZ1OUFPdVh2ZlNFVl9Fcm5ld29ieWMyNmI3WDBQVVB3VUIxTkcwV2xpeEFKZ0NyTXc?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T13:13:27.000Z",
-      "description": "국회의장: 우리는 정책이 제대로 시행되더라도 조정 부족으로 인해 효과가 나타나는 데 시간이 오래 걸리는 것을 용납해서는 안 됩니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 77,
-      "score": 72,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "3b803452918f",
-      "title": "충남교육청, 어린이집과 초등학교가 함께 잇는 배움과 성장 지원",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tQTZfb2NQbmRXLTB4VlpGVVB6UGUyLVp5c01FOE1PZ2V3REhudFE5aDdYcTVqQllGX2loZUx5XzBPcEVZNm8xOGc0VkcwcGU5T1hoeG00aEI2WnJu?oc=5",
-      "source": "누리일보",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:30:02.000Z",
-      "description": "충남교육청, 어린이집과 초등학교가 함께 잇는 배움과 성장 지원 누리일보",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 63,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "146914b2d38a",
-      "title": "쩐 탄 만 국회 의장: 정책 결정을 더 나은 학습 환경과 더 높은 품질의 교육으로 전환합니다.",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekhVUERqbGM4UF9ZT0ZWbS1ZV3NSZkNMQVB0QVhhRWVGdGtsWmZUZWRQOUZLTjRoMVQ3UGM4c2N4WmdZLTBjNFEweURHclctbTRqeVlqWW92Yndld2VLeHRFenZXSU55dFdSc0twNWRUZG56b096Qjl1aXZwN3pBY2lBSlBHQ1FXdzhsUmVJZGo0VGtmWTFGSUpfSk9CcjFPR29Nc0ZlaDl0cXZiRjl5bWk3bHN4cTVpNjVvcUJJV1hQZlFjVEhBcFQwLVFiMnht?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:14:25.000Z",
-      "description": "쩐 탄 만 국회 의장: 정책 결정을 더 나은 학습 환경과 더 높은 품질의 교육으로 전환합니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-01"
     }
   ]
 }
