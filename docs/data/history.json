@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:47:39.947Z",
+  "generatedAt": "2026-12-19T01:35:27.941Z",
   "retentionDays": 30,
   "days": [
     "2026-12-19",
@@ -144,6 +144,20 @@
       "snapshotDate": "2026-12-19"
     },
     {
+      "id": "988e2543bdb7",
+      "title": "[앵커 선도대학을 가다/동국대학교 WISE] ‘모듈형 교육·앵커사업’으로 경북 미래 이끌 글로컬 인재 키운다",
+      "url": "https://news.unn.net/news/articleView.html?idxno=602756",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T08:15:00.000Z",
+      "description": "[한국대학신문 박인규 기자] 컴퓨터공학과 학생이 일본어와 영상촬영·편집을 배우고, 디자인미술학과 학생이 창업을 공부한다. 동국대학교 WISE캠퍼스(총장 류완하)가 학생의 진로 선택을 넓히기 위해 도입한 모듈형 교육과정의 사례다. 대학은 2025학년도 입학생부터 졸업 전까지 자기 전공 외 모듈 등을 1개 이상 이수하도록 했다. 전공·융합·AI·디지털·창업·산 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 52,
+      "score": 80,
+      "snapshotDate": "2026-12-19"
+    },
+    {
       "id": "a77ed9bd74cf",
       "title": "경남교육청, 올해 정책 성과·현장 우수 사례 한자리에서 공유",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xU0FnOXZGNVJLXzY0Y1VSZHhVeFNXb2ZFWWpnUWJzckJwTHM3N2lUbEIyblhyN0ZOeXBPcE51UHRpSDc2Mm92eEVB?oc=5",
@@ -158,6 +172,20 @@
       "snapshotDate": "2026-12-19"
     },
     {
+      "id": "1de24032f119",
+      "title": "교육부 \"수능 AI 부정행위 대책 내년 6·8월 모평서 시범 적용\"",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734446",
+      "source": "경북도민일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T07:31:00.000Z",
+      "description": "올해 대학수학능력시험(수능)에서 인공지능(AI) 스마트안경 등을 활용한 부정행위가 적발된 가운데 교육부가 내년 6월과 8월 모의평가에서 스마트기기 탐지 기술을 시범 적용한다. 이재명 정부의 핵심 교육정책인 '서울대 10개 만들기' 사업의 추가 지원 대학으로 경북대가 유력하다는 관측에 대해서는 아직 선정 방식이 결정되지 않았다며 신중한 입장을 보였다. 최은옥 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 90,
+      "snapshotDate": "2026-12-19"
+    },
+    {
       "id": "0b52a175f770",
       "title": "‘AI 커닝’ 잡는다…교육부, 내년 수능 모평서 탐지 기술 시범 적용",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zS2dnbUtOcnVka2ZjMHRLbXc3NUx3M3U4VUV3MXRPa0kzeHV0T2RId0dJUThxUDhxdFRTY2xVbnBoTF84N25UVUlqd2ltQXlUOWfSAVNBVV95cUxNSXRxVFVmS1VhM05CZDhKMVlNcVRXWUg1ejZBS1JtandlY2wwZ0dKV2JBOHdQSWZBVS0zMF9lQTRlQ0gwbGhxWTVzWkhvWEMxSUhGSQ?oc=5",
@@ -165,20 +193,6 @@
       "kind": "domestic",
       "publishedAt": "2026-12-18T05:25:57.000Z",
       "description": "‘AI 커닝’ 잡는다…교육부, 내년 수능 모평서 탐지 기술 시범 적용 서울경제",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 90,
-      "snapshotDate": "2026-12-19"
-    },
-    {
-      "id": "01ce80e9b72c",
-      "title": "교육부 \"수능 AI 부정행위 대책 내년 6·8월 모평서 시범 적용\"",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WbGVRYmpybXFDZjNWN1JkeEYxbHdCb0M3cWtBZENkVm9XdldUUTg0ck5DZm5UWEZ1SmJGRGwxSXZwczI1VnV2MDZaR2p1STRCS3FlbGU2MU95RDNuX1U5QjZXOVRIS3hXeGc?oc=5",
-      "source": "www.hidomin.com",
-      "kind": "domestic",
-      "publishedAt": "2026-12-18T05:10:15.000Z",
-      "description": "교육부 \"수능 AI 부정행위 대책 내년 6·8월 모평서 시범 적용\" www.hidomin.com",
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
@@ -200,6 +214,20 @@
       "snapshotDate": "2026-12-19"
     },
     {
+      "id": "31300078e741",
+      "title": "최은옥, 수능 서·논술형 도입 신중론…“사교육 유발 최소화해야”",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%B5%9C%EC%9D%80%EC%98%A5-%EC%88%98%EB%8A%A5-%EC%84%9C-%EB%85%BC%EC%88%A0%ED%98%95-%EB%8F%84%EC%9E%85-%EC%8B%A0%EC%A4%91%EB%A1%A0-%EC%82%AC%EA%B5%90%EC%9C%A1-%EC%9C%A0%EB%B0%9C-%EC%B5%9C%EC%86%8C%ED%99%94%ED%95%B4%EC%95%BC/ar-AA2jPPQe",
+      "source": "이데일리 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T04:00:00.000Z",
+      "description": "[이데일리 김응열 기자] 최은옥 교육부 장관 직무대행이 대입제도 개편과 관련해 “수능 서·논술형만이 답이라고 생각하지는 않는다”고 말했다. 인공지능(AI) 시대에 맞춰 대학수학능력시험(수능)에 서·논술형 문항을 도입해야 한다는 주장이 나오는 가운데 채점 공정성 확보와 사교육 부담 증가 우려 등 대입제도 개편에 따른 부작용도 고려해야 한다는 취지다. 최은옥 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 108,
+      "snapshotDate": "2026-12-19"
+    },
+    {
       "id": "59c0eb57e53e",
       "title": "교육부, 수능 ‘AI 커닝’ 차단 총력…내년 9월 종합대책 발표",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRSGE5eFpOYTBDWnV3LWkwMHhFcXlRVVpJQ2trZFZwbkFGSUM2Q082T1N0a1hpNmhMTlNGZ2pyV3ZhS3M1ZGpKZXFLa2JhTnRMMm1obk84Wm56UTY0Qk5OeGZKQXlxNHRnRzR5LTFtV2zSAXRBVV95cUxOeXpLMzRoNEswN1RIRWF0YzhzSHpFRW56bWs1eUZCMU5CcGNMbHRmSlQ0TEFZNHl1UC0yRzR5NGs1d2tFdkhBZ0pHQmNQdTh4b3BuSm1WVl9TczQ0aXhNRHVBRHJjMW5rX0VpX1FGR25DdjJsYg?oc=5",
@@ -211,20 +239,6 @@
       "feedProvider": "google",
       "policyRelevance": 77,
       "score": 100,
-      "snapshotDate": "2026-12-19"
-    },
-    {
-      "id": "0f98df82228c",
-      "title": "최은옥, 수능 서·논술형 도입 신중론…“사교육 유발 최소화해야”",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRVhKS0ZnZ1F6TzlqYi0zYS05VkNMUnVzRGdYX3d1dmwyLUs0cEI1WkJ4dUxyZ2ZmZmxvOHJHNW90LV9mTkt3N2VRanBSVzFSY2paYXFQdGdMQzJWTGdmV0JueHZBVzY0QWNXeVFLZGN0Z1Q3b1hlZk15emFrZ3dRaA?oc=5",
-      "source": "이데일리",
-      "kind": "domestic",
-      "publishedAt": "2026-12-18T03:00:04.000Z",
-      "description": "최은옥, 수능 서·논술형 도입 신중론…“사교육 유발 최소화해야” 이데일리",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 76,
       "snapshotDate": "2026-12-19"
     },
     {
@@ -270,6 +284,20 @@
       "snapshotDate": "2026-12-19"
     },
     {
+      "id": "d87807d7a7fc",
+      "title": "오세훈표 '서울런' 홍천까지 확대…지역 간 '교육 장벽' 낮춘다",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02522326645679832",
+      "source": "이데일리",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T02:29:00.000Z",
+      "description": "저소득층 학생들에게 온라인 강의와 멘토링을 제공하는 서울시의 대표 교육복지 정책 ‘서울런’이 강원 홍천군에 도입된다. 내년 초부터 홍천 지역 초·중·고교생 400여 명이 혜택을 받으며 서울런 협력 지방정부가 전국 9곳으로 늘었다. 경제적 여건에 따른 교육격차 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 92,
+      "snapshotDate": "2026-12-19"
+    },
+    {
       "id": "30952227236a",
       "title": "서울시 교육사다리 '서울런'… 강원 홍천까지 확대",
       "url": "https://www.msn.com/ko-kr/money/topstories/%EC%84%9C%EC%9A%B8%EC%8B%9C-%EA%B5%90%EC%9C%A1%EC%82%AC%EB%8B%A4%EB%A6%AC-%EC%84%9C%EC%9A%B8%EB%9F%B0-%EA%B0%95%EC%9B%90-%ED%99%8D%EC%B2%9C%EA%B9%8C%EC%A7%80-%ED%99%95%EB%8C%80/ar-AA2jPfKS",
@@ -298,6 +326,20 @@
       "snapshotDate": "2026-12-19"
     },
     {
+      "id": "f2dd9ee7f4a8",
+      "title": "‘서울런’ 교육복지 모델 전국으로…내년 ‘홍천런’ 출범",
+      "url": "https://www.sedaily.com/article/20128284",
+      "source": "서울경제",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T02:29:00.000Z",
+      "description": "내년부터 강원 홍천군 소재 초·중·고등학생 400여 명이 ‘홍천런’을 통해 온라인 학습 콘텐츠와 멘토링을 지원받는다. 경제적 여건에 따른 교육격차를 해소하기 위한 서울시의 대표 교육복지 정책 ‘서울런’을 홍천에도 도입하는 것이다.",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 52,
+      "score": 76,
+      "snapshotDate": "2026-12-19"
+    },
+    {
       "id": "1d763717e173",
       "title": "교총 “교육부, 교권보호전담과 신설 환영” … 안민석 “폰프리도 확대되길”",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BeTBBcVVZcDU3M256Yzg5QWQ3emxrdUFCR0hwRlAweENwQm9GVVF6NTZRRHNvRzk0eDFDellOSjdyb2s5RFBNY0w5ZFlZMjg0Zzh3V3FEOF8td3VybGJSVkJWNnBpTm1U?oc=5",
@@ -308,7 +350,7 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 88,
+      "score": 78,
       "snapshotDate": "2026-12-19"
     },
     {
@@ -323,6 +365,20 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 78,
+      "snapshotDate": "2026-12-19"
+    },
+    {
+      "id": "0f9c35e3ba08",
+      "title": "교육부 차관, 수능 서·논술형 신중론… 사교육 유발 고려해야",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%B0%A8%EA%B4%80-%EC%88%98%EB%8A%A5-%EC%84%9C-%EB%85%BC%EC%88%A0%ED%98%95-%EC%8B%A0%EC%A4%91%EB%A1%A0-%EC%82%AC%EA%B5%90%EC%9C%A1-%EC%9C%A0%EB%B0%9C-%EA%B3%A0%EB%A0%A4%ED%95%B4%EC%95%BC/ar-AA2jPp1g",
+      "source": "한국경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T20:29:09.000Z",
+      "description": "최은옥 교육부 장관 직무대행(차관)은 대학수학능력시험(수능)에 서·논술형 문항을 도입하자는 제안에 \"서·논술형만이 답이라고 생각하지 않는다\"고 밝혔다. 인공지능(AI) 시대에 맞춰 수능에 서·논술형 문항을 도입해야 한다는 주장이 나오는 가운데 채점 공정성 확보와 사교육 부담 증가 우려 등 대입제도 개편에 따른 부작용도 고려해야 한다는 취지다.최 직무대행은 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 98,
       "snapshotDate": "2026-12-19"
     },
     {
@@ -365,20 +421,6 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-19"
-    },
-    {
-      "id": "d87807d7a7fc",
-      "title": "오세훈표 '서울런' 홍천까지 확대…지역 간 '교육 장벽' 낮춘다",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02522326645679832",
-      "source": "이데일리",
-      "kind": "domestic",
-      "publishedAt": "2026-12-17T12:30:00.000Z",
-      "description": "저소득층 학생들에게 온라인 강의와 멘토링을 제공하는 서울시의 대표 교육복지 정책 ‘서울런’이 강원 홍천군에 도입된다. 내년 초부터 홍천 지역 초·중·고교생 400여 명이 혜택을 받으며 서울런 협력 지방정부가 전국 9곳으로 늘었다. 경제적 여건에 따른 교육격차 ...",
-      "category": "유·초중등",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 82,
       "snapshotDate": "2026-12-19"
     },
     {
@@ -870,6 +912,20 @@
       "snapshotDate": "2026-12-19"
     },
     {
+      "id": "6d346d1ca3e4",
+      "title": "\"평생직업교육은 교육시스템의 근본적인 전환\"…전문대교협, 2026 직업교육 정책 포럼 열어",
+      "url": "https://www.kyosu.net/news/articleView.html?idxno=213920",
+      "source": "교수신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-16T11:37:00.000Z",
+      "description": "포럼은 학령인구 감소와 AI 전환 등 환경 변화에 대응해 국가가 평생직업교육을 책임지는 체계와 법적 기반을 마련하는 방안을 논의하기 위해 마련됐다. 국회 교육위원회 김희정 위원장이 주최하고 한국전문대학교육협의회가 주관했다. 국민의힘 정점식 원내대표, 김태규 원내부대표, 국회 교육위원회 이인선 간사, 정성국 의원 등이 참석했다.",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 86,
+      "snapshotDate": "2026-12-19"
+    },
+    {
       "id": "08d29174283a",
       "title": "교육부, 4년 만에 ‘교육분야 AI 윤리원칙’ 전면 개편",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzVkU4Vk5wWXVwRmItajZmdHIyS2x3Q2pkMV9tcHJxVklwcjJjZWQ2a2NlTl9vbWNlSmQteEZ4OW9JTlNZd0xIQkRyTGEtcnJva084?oc=5",
@@ -909,7 +965,7 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-18"
     },
     {
       "id": "0c350b6e6621",
@@ -984,7 +1040,7 @@
     {
       "id": "3b4c793862e8",
       "title": "[Pocus 교육 정책 해설] 교육부 2026 AI 윤리원칙… 학생 과제 표기와 판별기 단정 금지, 무엇이 달라지나",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2MUNFWE4zNkhvb3lzZTJsRTNGVUZJRVpIUFpNenFEQk5JeXFFRGlvUHBSaW1lNmhOMF9OQmx4a25FSVpQblZyM0lmdEVsWnM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5cnh5YlMzUmJ3YUxwN0kzZFQtYW9PNkdEX0VYS05fU1RwbzBBc3lrLUgyMW5TRWpOZjE1elctQVNEV3NxaWlxajdB?oc=5",
       "source": "뉴스N연합",
       "kind": "domestic",
       "publishedAt": "2026-12-16T08:00:00.000Z",
@@ -1385,7 +1441,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 80,
-      "snapshotDate": "2026-12-19"
+      "snapshotDate": "2026-12-18"
     },
     {
       "id": "338d0c42cd0f",
@@ -1493,8 +1549,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 76,
-      "snapshotDate": "2026-12-19"
+      "score": 86,
+      "snapshotDate": "2026-12-18"
     },
     {
       "id": "c5d8de443877",
@@ -1507,8 +1563,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 76,
-      "snapshotDate": "2026-12-19"
+      "score": 86,
+      "snapshotDate": "2026-12-17"
     },
     {
       "id": "5753df0d47a1",
@@ -8348,65 +8404,6 @@
       "kind": "domestic",
       "publishedAt": "2026-11-27T12:14:25.000Z",
       "description": "쩐 탄 만 국회 의장: 정책 결정을 더 나은 학습 환경과 더 높은 품질의 교육으로 전환합니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "250664a455c0",
-      "title": "“Connected Curriculum. Connected School. Authentic Learning”: UNICEF and the Ministry of Education and Research, with support from the European Union, turn the curriculum into meaningful learning experiences for students",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0F6QUxuTWNHcDN0U2Vja3cwaHZPUFMyQkhKR2M1SzJfY2FkbnFzZW1FWVVfODNaT09HLXZZQWZLdElkUy0tbjJ4S0JiNy15TDlJaXJNdVpTZWlJbFFIYkx3S1I4QmhiUEk5MzVSNFRpczdLdGZSbHZXUmxJbnhYaGNvekpJcG44VXN4VERTY2lDUDRVZTFJMWdKSmR0VlVkaEtOaS01QVgwZnhSQnVkYWRXYzF4MjIzVHNjTnRlbHZYSGM?oc=5",
-      "source": "Unicef",
-      "kind": "foreign",
-      "publishedAt": "2026-11-27T12:12:11.000Z",
-      "description": "“Connected Curriculum. Connected School. Authentic Learning”: UNICEF and the Ministry of Education and Research, with support from the European Union, turn the curriculum into meaningful learning experiences for students Unicef",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 53,
-      "score": 61,
-      "originalTitle": "“Connected Curriculum. Connected School. Authentic Learning”: UNICEF and the Ministry of Education and Research, with support from the European Union, turn the curriculum into meaningful learning experiences for students",
-      "titleKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부(Ministry of Education and Research)는 유럽연합의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다.",
-      "summaryKo": "“연결된 커리큘럼. 연결된 학교. 진정한 학습”: 유니세프와 교육연구부(Ministry of Education and Research)는 유럽연합(EU)의 지원을 받아 교육과정을 학생들에게 의미 있는 학습 경험으로 전환합니다. 유니세프",
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "bcfc4ad0191f",
-      "title": "정부, 'AI 시험 부정행위' 스마트안경 탐지 기술 개발…상용화 추진",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sZ2tudVdvRVlCWmx4Nk42LUJKeWpLZmRSMlZKclhBak8xVUpNV2I0cXM1V2g2NmNUYUJMQUNqcFJRRkhJSHU5TndyUkRzdVZYZDRISUR5N3VHdUx4N0liVzNxSV8?oc=5",
-      "source": "https://www.ppss.kr/",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:06:23.000Z",
-      "description": "정부, 'AI 시험 부정행위' 스마트안경 탐지 기술 개발…상용화 추진 https://www.ppss.kr/",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 68,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "5fcf186c2440",
-      "title": "교육부, 대학별고사 스마트기기 부정행위 '0건'...AI 부정행위 대응 강화",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85VUZzUm5XSUdYX2k3ZDladkRyVkZJWkY4WWJsVWtsYmJtLUJFa0ZSWVZhU0VEQlBQejhkcWVDcGNUOENsdi1HekJZX0VPSTVjVy1zRzd0SEJsczNCLVdOWHpxU0g?oc=5",
-      "source": "https://www.ppss.kr/",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:06:23.000Z",
-      "description": "교육부, 대학별고사 스마트기기 부정행위 '0건'...AI 부정행위 대응 강화 https://www.ppss.kr/",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 67,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "463b0965d90e",
-      "title": "호앙 민 선 교육부 장관은 교육 정책의 효과는 구체적인 변화를 통해 검증되어야 한다고 강조했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY2h2YUFGZXB1NmRORW1oT1dlOWd6el80SjdRclBKc3R6TjFGRFVQbGdFbk1HTVAzZW8xM2xDYmhVaGtZMEZKaWhMNFdBdVdjWUpPc28zRmx4TWlOc01hMWJOa3dZc2Y1WUowamEzSXhkT0p4b2lnemFFd1J5Vm5wRmJBRVE4cFNRbEdURGJIYnhKQ1lvX0tsSXhxLVp2S0FGTjlHZTNZTmszNzdUM0VqSHh2TUhtUWJYSEgydUlRX0xDSVJL?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-27T12:04:22.000Z",
-      "description": "호앙 민 선 교육부 장관은 교육 정책의 효과는 구체적인 변화를 통해 검증되어야 한다고 강조했습니다. Vietnam.vn",
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
