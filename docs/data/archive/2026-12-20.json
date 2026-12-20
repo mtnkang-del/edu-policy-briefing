@@ -1,95 +1,35 @@
 {
-  "generatedAt": "2026-12-19T23:56:44.295Z",
-  "generatedAtKST": "2026-12-20T08:56:41.082+09:00",
+  "generatedAt": "2026-12-20T01:12:14.122Z",
+  "generatedAtKST": "2026-12-20T10:11:51.593+09:00",
   "date": "2026-12-20",
   "aiSummaryEnabled": false,
-  "foreignTranslationEnabled": true,
+  "foreignTranslationEnabled": false,
   "retentionDays": 30,
   "collectionHealth": {
-    "officialLive": 10,
+    "officialLive": 0,
     "domesticBing": 25,
-    "domesticGoogle": 206,
-    "foreignBing": 9,
-    "foreignGoogle": 239,
-    "carried": 198,
-    "rawUnique": 453,
-    "policyRejected": 312,
+    "domesticGoogle": 156,
+    "foreignBing": 12,
+    "foreignGoogle": 237,
+    "carried": 249,
+    "rawUnique": 416,
+    "policyRejected": 285,
     "policyKept": 80
   },
   "briefing": [
+    "최은옥, 수능 서·논술형 도입 신중론…“사교육 유발 최소화해야” — 이데일리 on MSN",
+    "교육부 차관, 수능 서·논술형 신중론… 사교육 유발 고려해야 — 한국경제 on MSN",
     "청소년의 입법 아이디어, 법률안에 담아 국회로! — 교육부",
     "개정 「고등교육법」에 따른 2027학년도 대학수학능력시험 부정행위 심의위원회 심의 결과 통보 — 교육부",
-    "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포 — 교육부",
-    "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내 — 교육부",
-    "‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표 — 교육부"
+    "최은옥 \"내년 6·8월 모평서 수능 AI 커닝 탐지 테스트…9월 최종 확정\" — 파이낸셜뉴스"
   ],
   "stats": {
     "total": 80,
-    "official": 9,
-    "domestic": 71,
+    "official": 2,
+    "domestic": 78,
     "foreign": 0
   },
   "items": [
-    {
-      "id": "abe31f69872a",
-      "title": "청소년의 입법 아이디어, 법률안에 담아 국회로!",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108115&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-17T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "재정·법령",
-      "policyRelevance": 100,
-      "score": 105
-    },
-    {
-      "id": "f36b4fc1437e",
-      "title": "개정 「고등교육법」에 따른 2027학년도 대학수학능력시험 부정행위 심의위원회 심의 결과 통보",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108116&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-17T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "입시·사교육",
-      "policyRelevance": 100,
-      "score": 105
-    },
-    {
-      "id": "dc4812d891b5",
-      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108096&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-15T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "재정·법령",
-      "policyRelevance": 100,
-      "score": 103
-    },
-    {
-      "id": "b488a3ccce06",
-      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108104&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-16T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "AI·디지털",
-      "policyRelevance": 100,
-      "score": 99
-    },
-    {
-      "id": "b15998f261b1",
-      "title": "‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108103&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-16T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "AI·디지털",
-      "policyRelevance": 100,
-      "score": 99
-    },
     {
       "id": "31300078e741",
       "title": "최은옥, 수능 서·논술형 도입 신중론…“사교육 유발 최소화해야”",
@@ -117,50 +57,26 @@
       "score": 98
     },
     {
-      "id": "0f6efb2e32cf",
-      "title": "모두를 위한 진로교육, 미래를 여는 희망",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108105&lev=0&m=020402",
+      "id": "abe31f69872a",
+      "title": "청소년의 입법 아이디어, 법률안에 담아 국회로!",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108115&lev=0&m=020402",
       "source": "교육부",
       "kind": "official",
-      "publishedAt": "2026-12-16T09:00:00+09:00",
+      "publishedAt": "2026-12-17T09:00:00+09:00",
       "description": "교육부 공식 보도자료",
-      "category": "기타",
+      "category": "재정·법령",
       "policyRelevance": 100,
       "score": 95
     },
     {
-      "id": "b849621d6c9c",
-      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108098&lev=0&m=020402",
+      "id": "f36b4fc1437e",
+      "title": "개정 「고등교육법」에 따른 2027학년도 대학수학능력시험 부정행위 심의위원회 심의 결과 통보",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108116&lev=0&m=020402",
       "source": "교육부",
       "kind": "official",
-      "publishedAt": "2026-12-15T09:00:00+09:00",
+      "publishedAt": "2026-12-17T09:00:00+09:00",
       "description": "교육부 공식 보도자료",
-      "category": "기타",
-      "policyRelevance": 100,
-      "score": 95
-    },
-    {
-      "id": "18b334f4c173",
-      "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108097&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-15T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "유·초중등",
-      "policyRelevance": 100,
-      "score": 95
-    },
-    {
-      "id": "0271089d209b",
-      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108092&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-15T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "유·초중등",
+      "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 95
     },
@@ -188,6 +104,19 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 77,
+      "score": 90
+    },
+    {
+      "id": "862b35550a2e",
+      "title": "부산, AI·정보 전담교사제 확산 추진",
+      "url": "https://www.hangyo.com/news/article.html?no=110474",
+      "source": "한국교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T03:35:00.000Z",
+      "description": "부산교육청이 학교 AI 교육 확대에 맞춰 AI·정보 전담교사제 확산과 디지털튜터 지원에 나선다. 모든 학생을 대상으로 AI 교육을 강화하되 교원의 기기 관리와 행정업무 부담을 줄여 수업에 집중할 수 있는 여건을 조성하겠다는 취지다. 시교육청은 15일 ‘2027년 AI 정책학교 공모 사업 설명회’를 열고 이 같은 내용의 내년도 학교 AI 교육 활성화 추진계획 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
       "score": 90
     },
     {
@@ -295,6 +224,19 @@
       "score": 82
     },
     {
+      "id": "8acc7cf310ae",
+      "title": "대전시교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xb05RekhSUFJNX0VmTTVVNV9jaHZ0aWxJaFk4ZXhBbkJacjRad3VDYTM2ck1kSjluTUpvVW4xSXQ2ZnNwZERYLWJzLVRJbDU1SEhPOFNYUHdENmQ3ZU54bV8zUGxVSWRUVThsMA?oc=5",
+      "source": "베이비뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T00:35:16.000Z",
+      "description": "대전시교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 베이비뉴스",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 81
+    },
+    {
       "id": "f755d34ecf25",
       "title": "교총 \"교육부 교권보호 부서 신설 환영…컨트롤타워 역할엔 한계\"",
       "url": "https://www.newspim.com/news/view/20261218000301",
@@ -399,32 +341,6 @@
       "score": 80
     },
     {
-      "id": "e0f5f1968c84",
-      "title": "세종시교육청, 조직 개편 ‘단행’…“학력증진·AI·학교 안전망”강화",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5cDlQXzhJNzlhMWxuRm1yX3F2X1lJWEFzZ29DX2YzWkF5blVLOEdEVGRZYy1icW1XN2VtREE3TWZPV0VNX0tMMkxZRnFBeUdZLVJkakNfR3FuT1MwUGU0NjZXa0I3UdIBakFVX3lxTFBqZjJqdjJqRFc3Ym9zdEU4akNyc0RHeFA1YU42Vy1wOTByREF4aEdzeTJxZ2h6R3B3OG1lNlRkX1BBRjUwRFNNZkc5Ri0wQ3pGUjhrT2tZVkNWTGtEdmU4V0xSUW1PRkRMSUE?oc=5",
-      "source": "세종매일",
-      "kind": "domestic",
-      "publishedAt": "2026-12-17T00:56:46.000Z",
-      "description": "세종시교육청, 조직 개편 ‘단행’…“학력증진·AI·학교 안전망”강화 세종매일",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 80
-    },
-    {
-      "id": "c036031dbf01",
-      "title": "세종교육청, 내년 조직개편…기초학력·AI·학교안전 강화",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HdEE2ZEU2QndGRlBBT29KbHN5VW1yOTEtb2Z0THZpcUNHc1lURmRXbjRYVy13QmhMYjhpcHMxRnNtUTQxWlVEUHpJQm9PRms2c0szZlp5UzMyTkw4bHhwcUFBM2x6R3VKV0QzVl9RSQ?oc=5",
-      "source": "내외일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-17T00:22:21.000Z",
-      "description": "세종교육청, 내년 조직개편…기초학력·AI·학교안전 강화 내외일보",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 80
-    },
-    {
       "id": "c2dd00b8403a",
       "title": "[이슈하이킥]새해 교육예산을 듣는다-교육부 김홍순 정책기획관",
       "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124714",
@@ -440,7 +356,7 @@
     {
       "id": "21d887e15738",
       "title": "AI안경·문제 촬영까지…수능 부정행위 6명, 10년간 대입 길 막혔다",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/ai%EC%95%88%EA%B2%BD-%EB%AC%B8%EC%A0%9C-%EC%B4%AC%EC%98%81%EA%B9%8C%EC%A7%80-%EC%88%98%EB%8A%A5-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-6%EB%AA%85-10%EB%85%84%EA%B0%84-%EB%8C%80%EC%9E%85-%EA%B8%B8-%EB%A7%89%ED%98%94%EB%8B%A4/ar-AA2jJD17",
+      "url": "https://www.msn.com/ko-kr/news/news/ai%EC%95%88%EA%B2%BD-%EB%AC%B8%EC%A0%9C-%EC%B4%AC%EC%98%81%EA%B9%8C%EC%A7%80-%EC%88%98%EB%8A%A5-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-6%EB%AA%85-10%EB%85%84%EA%B0%84-%EB%8C%80%EC%9E%85-%EA%B8%B8-%EB%A7%89%ED%98%94%EB%8B%A4/ar-AA2jJD17",
       "source": "머니투데이 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-16T18:26:00.000Z",
@@ -542,6 +458,19 @@
       "score": 77
     },
     {
+      "id": "5895895bbb5c",
+      "title": "지역혁신중심 대학지원체계 (라이즈) 구축, 교육부와 시.도가 함께 준비해 나갑니다.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhSzNjcjhteDh4UHQ1Z1plc1d2cVhvUjNjSEUyajdjWTNPdGU2cUt6Qk1UWGlwYWVkaFA1Rjh3MG4tR2dLOXNod25uNVpRWl8wbW9oYlBoMlFjM1FINF91bkVYa04wWDA0VmhubmlGUE9oNEVaRndEa0NLTQ?oc=5",
+      "source": "서울Pn",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T05:16:52.000Z",
+      "description": "지역혁신중심 대학지원체계 (라이즈) 구축, 교육부와 시.도가 함께 준비해 나갑니다. 서울Pn",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 77
+    },
+    {
       "id": "901f4e7b60f8",
       "title": "최은옥 교육부 장관 직무대행 “올 한 해 지역·대학 동반 성장 주력… 내년도 지역대학 혁신 집중”",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aMDZ5VWFEYjhyRDdhSEtjMzByQmxIQ3I0MUtuSnYxcERhV2M0MHpTd0k3c1BGVS1nbEUxQ2lGbkY3U0x3TWh5ZFRQMk9wbXpzeHMyTzMzTnlNMnlCX0ppd1UtM0k1QQ?oc=5",
@@ -551,6 +480,19 @@
       "description": "최은옥 교육부 장관 직무대행 “올 한 해 지역·대학 동반 성장 주력… 내년도 지역대학 혁신 집중” 한국대학신문",
       "category": "고등교육",
       "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 77
+    },
+    {
+      "id": "6d1f702487e5",
+      "title": "충북도교육청, 사립학교 재정결함 보조금",
+      "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879085",
+      "source": "동양일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T13:15:00.000Z",
+      "description": "충북도교육청이 최근 3년간 도내 47개 사립 중·고교에 지원한 재정결함보조금이 5399억 4312만원인 것으로 나타났다. 사립학교 재정결함지원금(보조금)은 사립학교의 자체 수입만으로 인건비나 운영비 등을 충당하기 어려울 때 교육청이 부족분을 지원하는 제도로 사립학교 학생들에게도 공립학교와 비슷한 교육 여건을 보장하기 위한 목적으로 운영되고 있다. 충북도교육 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 77
     },
@@ -576,19 +518,6 @@
       "publishedAt": "2026-12-17T08:00:00.000Z",
       "description": "\"평생직업교육은 교육시스템의 근본적인 전환\"…전문대교협, 2026 직업교육 정책 포럼 열어 교수신문",
       "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 77
-    },
-    {
-      "id": "f246d14c4d60",
-      "title": "학생들이 직접 만든 교육정책 26건…교육부 반응은?",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETzl0VEpnQ3pHck4wR1BIOExlY2hMWl9RVldlMzZGQ3cyQjZENGhDTEFnM0lNMnVOZF9lZlc4R3Z3N2NqeTBxNVlsZGpseUFtQ0ZfX3ljdi1rQXM?oc=5",
-      "source": "더에듀",
-      "kind": "domestic",
-      "publishedAt": "2026-12-17T00:12:33.000Z",
-      "description": "학생들이 직접 만든 교육정책 26건…교육부 반응은? 더에듀",
-      "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77
@@ -709,32 +638,6 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 76
-    },
-    {
-      "id": "8d6b0e9313d0",
-      "title": "부산교육청, 모든 학생에게 AI 교육 기회 확대···내년 AI 정책학교 159개교 운영",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXT3RybmRJSW9tOUtwR1VXRFJRS2dheGFkTXJWbTJTNW4yeU5XZ1F2OXo3bGFlMDFFbE5nVDFLaHpybkVNWFpGYVFBLUhnYmNTbjQ0RFk1Q2FDOXhjdW51Y29Fa0FmQmdIWnk0OQ?oc=5",
-      "source": "스마트비즈",
-      "kind": "domestic",
-      "publishedAt": "2026-12-15T23:59:05.000Z",
-      "description": "부산교육청, 모든 학생에게 AI 교육 기회 확대···내년 AI 정책학교 159개교 운영 스마트비즈",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 87,
-      "score": 76
-    },
-    {
-      "id": "873f9b3f31e4",
-      "title": "세종시교육청, 2027년 1월 1일 자 조직개편 단행... 기초학력·AI·학교안전 강화",
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520212",
-      "source": "뉴스워커",
-      "kind": "domestic",
-      "publishedAt": "2026-12-16T12:07:00.000Z",
-      "description": "또한 중등교육과 ‘진로직업담당’이 기존 진로교육원의 진로기획업무를 이관받아 정책 전반을 총괄함으로써 진로교육원이 본연의 현장 진로교육 역량에 온전히 집중할 수 있도록 체계를 개편했으며, ‘체육인성예술과’를 신설하고 산하에 ‘체육담당’ 및 ‘예술담당’ 전담체계를 구축해 학생의 신체적 건강과 정서적 균형 성장을 체계적으로 뒷받침한다. 이와 함께 ‘유아특수교육과 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 75
     },
     {
       "id": "bacb860a26e0",
@@ -919,6 +822,32 @@
       "score": 72
     },
     {
+      "id": "f128c014e4bb",
+      "title": "서울시 교육사다리 ‘서울런’, 강원 홍천까지 확산… 9번째 지자체 협력",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%84%9C%EC%9A%B8%EC%8B%9C-%EA%B5%90%EC%9C%A1%EC%82%AC%EB%8B%A4%EB%A6%AC-%EC%84%9C%EC%9A%B8%EB%9F%B0-%EA%B0%95%EC%9B%90-%ED%99%8D%EC%B2%9C%EA%B9%8C%EC%A7%80-%ED%99%95%EC%82%B0-9%EB%B2%88%EC%A7%B8-%EC%A7%80%EC%9E%90%EC%B2%B4-%ED%98%91%EB%A0%A5/ar-AA2jWFGk",
+      "source": "헤럴드경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-19T15:55:00.000Z",
+      "description": "[헤럴드경제=신상윤 기자] 서울시의 교육복지 플랫폼 ‘서울런’이 강원 홍천군으로 확산한다. 서울시가 5년간 축적한 온라인 교육 콘텐츠와 멘토링 운영 경험을 공유해 홍천 지역 학생들에게도 사교육 부담을 덜고 학습 기회를 넓힐 수 있도록 지원한다. 서울시는 18일 서울시청 영상회의실에서 홍천군과 ‘지역 간 교육자원 격차 해소를 위한 업무협약’을 체결했다고 20 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 71
+    },
+    {
+      "id": "b0c1f453ef81",
+      "title": "대전교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 운영",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04V3oyaklvUTZ6V01XYlNac2I1VWlfU2djSXFZQmY1dEdBQ1JXSW0wRWNiaU9lVGFSeHpKOTh0R1ZVcGxOd1FJdTRLa1VDYk1mZ3A5VXJuNXE?oc=5",
+      "source": "경충일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "description": "대전교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 운영 경충일보",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 71
+    },
+    {
       "id": "3b4c793862e8",
       "title": "[Pocus 교육 정책 해설] 교육부 2026 AI 윤리원칙… 학생 과제 표기와 판별기 단정 금지, 무엇이 달라지나",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2MUNFWE4zNkhvb3lzZTJsRTNGVUZJRVpIUFpNenFEQk5JeXFFRGlvUHBSaW1lNmhOMF9OQmx4a25FSVpQblZyM0lmdEVsWnM?oc=5",
@@ -958,6 +887,45 @@
       "score": 70
     },
     {
+      "id": "e0f5f1968c84",
+      "title": "세종시교육청, 조직 개편 ‘단행’…“학력증진·AI·학교 안전망”강화",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5cDlQXzhJNzlhMWxuRm1yX3F2X1lJWEFzZ29DX2YzWkF5blVLOEdEVGRZYy1icW1XN2VtREE3TWZPV0VNX0tMMkxZRnFBeUdZLVJkakNfR3FuT1MwUGU0NjZXa0I3UdIBakFVX3lxTFBqZjJqdjJqRFc3Ym9zdEU4akNyc0RHeFA1YU42Vy1wOTByREF4aEdzeTJxZ2h6R3B3OG1lNlRkX1BBRjUwRFNNZkc5Ri0wQ3pGUjhrT2tZVkNWTGtEdmU4V0xSUW1PRkRMSUE?oc=5",
+      "source": "세종매일",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T00:56:46.000Z",
+      "description": "세종시교육청, 조직 개편 ‘단행’…“학력증진·AI·학교 안전망”강화 세종매일",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 70
+    },
+    {
+      "id": "c036031dbf01",
+      "title": "세종교육청, 내년 조직개편…기초학력·AI·학교안전 강화",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HdEE2ZEU2QndGRlBBT29KbHN5VW1yOTEtb2Z0THZpcUNHc1lURmRXbjRYVy13QmhMYjhpcHMxRnNtUTQxWlVEUHpJQm9PRms2c0szZlp5UzMyTkw4bHhwcUFBM2x6R3VKV0QzVl9RSQ?oc=5",
+      "source": "내외일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T00:22:21.000Z",
+      "description": "세종교육청, 내년 조직개편…기초학력·AI·학교안전 강화 내외일보",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 70
+    },
+    {
+      "id": "873f9b3f31e4",
+      "title": "세종시교육청, 2027년 1월 1일 자 조직개편 단행... 기초학력·AI·학교안전 강화",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96SnlrWEQ5eUZ1OWlFYUstWXB0aERJdzdWYzViZW40R0hsQkIzQ1RkbzIzUHVIU3hTbG9mUFZWOVB1Z3RpNEU1TXhpb0pFWVRYZHpVRzBwTmV6UVpDa3NodHVJZ29pRTNZTWRnMkItcVDSAXRBVV95cUxNa19aYXc4THlveGQyQ3ZNZXhaRnJTakpCazNubmUxd0lMMFJVSWlwNFlXNjBHZ3VzZEJ0N21lMDA0bVg3LWl3dnBydkZRNGRnWGk3Wk5oZTUwZHV2dGd5YV95QmhNX3hqMjVtU2V0cDZzZjE2dQ?oc=5",
+      "source": "뉴스워커",
+      "kind": "domestic",
+      "publishedAt": "2026-12-16T13:25:00.000Z",
+      "description": "세종시교육청, 2027년 1월 1일 자 조직개편 단행... 기초학력·AI·학교안전 강화 뉴스워커",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 70
+    },
+    {
       "id": "08d29174283a",
       "title": "교육부, 4년 만에 ‘교육분야 AI 윤리원칙’ 전면 개편",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzVkU4Vk5wWXVwRmItajZmdHIyS2x3Q2pkMV9tcHJxVklwcjJjZWQ2a2NlTl9vbWNlSmQteEZ4OW9JTlNZd0xIQkRyTGEtcnJva084?oc=5",
@@ -992,19 +960,6 @@
       "publishedAt": "2026-12-16T07:56:00.000Z",
       "description": "세종교육청 2027년 조직개편… AI·기초학력·학교 안전에 '방점' 중도일보",
       "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 70
-    },
-    {
-      "id": "f6354d7f02eb",
-      "title": "학력 증진·AI 역량 강화 주력… 세종시교육청 조직개편",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRm1sUkx1Y3NQYXp5NUxlZHhOWnZTWi1kZXJzbnBBbXA1UnJFZjZkNVhYQWNyV0FnQ3Z1a1pRMVJZcjdBRURIamI1V3ZFTVZHR1hVQjA2eDlNeWZrQXF6M3dKdXFLbFE?oc=5",
-      "source": "세종의소리",
-      "kind": "domestic",
-      "publishedAt": "2026-12-16T01:00:10.000Z",
-      "description": "학력 증진·AI 역량 강화 주력… 세종시교육청 조직개편 세종의소리",
-      "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 70
@@ -1060,28 +1015,92 @@
       "feedProvider": "bing",
       "policyRelevance": 40,
       "score": 69
+    },
+    {
+      "id": "a8406a7ab5b7",
+      "title": "수능 'AI 커닝' 6명 10년간 응시자격 박탈…대학별고사도 제한",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zSGdmd3FuTVBiUWI3TEdHLWhXUy04TFVRdWlJaU5jc1NUdVU2WnZ5UU1RWHhZYnBJTXNSeVVEdFJiTUVuNV9CZjZJTnNMVGRuczYtZWx0Mm1mN3RLOTlRdE1CVERoMl8yVHN0S0RoTFpoZw?oc=5",
+      "source": "스페셜타임스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T02:39:39.000Z",
+      "description": "수능 'AI 커닝' 6명 10년간 응시자격 박탈…대학별고사도 제한 스페셜타임스",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 69
+    },
+    {
+      "id": "ff34bbea3690",
+      "title": "'수능AI커닝' 6명, 10년간 응시자격 박탈…국내 대학입학도 금지(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eGFxdjI5Y05sZkVXakpvR0dhUUduWWZXSFRSVjRXcXNXTk5kQkdfei1wR01JaTF3Q1ZJOWZScGNuc1JxZVoyLVdHV1lrejUtQlJiQktvSjJuS0XSAWBBVV95cUxOamUzRU04M0NhbFprMlhSQW53bjgyWWcwclJzRW55U3JUNFYtQWwySF8tbEpVcDIzSjg1c0o2TlJOS2JlamRrYUVpeDM5a056ejlPYS1XYTc0dUdKRzBfWW0?oc=5",
+      "source": "연합뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T02:31:40.000Z",
+      "description": "'수능AI커닝' 6명, 10년간 응시자격 박탈…국내 대학입학도 금지(종합) 연합뉴스",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 69
+    },
+    {
+      "id": "2e4c3982f898",
+      "title": "수능 'AI 커닝' 6명, 10년간 국내 대학 못간다…명단 통합 관리(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zd2hNY2RnUGNBZFJMT2xlTTNBZEo5d0d2dVZxTG9MRzFOZ1ljYU5sTUxZeXZXRno5Tmk0d3NHZEh3Wnk4T2JKUHl3RHk2MGVhWWdHZ1MzRmFmaWxidUlkbdIBeEFVX3lxTE9iSGJ2UkcxQ1F2TURJUDM0MmdKQ3BkeXlnZVhpNlJ6WU44WDNZdzNrNEpzMzdkX1Rtb3R4Y3J6aFRkR2puN01aZTZZWUUxMHNVMzVHT2FodUxYODB3ajBzMEFBSHdYZ1F6MWlKZGlNV1pjaEIzV2pkQg?oc=5",
+      "source": "뉴시스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T02:14:48.000Z",
+      "description": "수능 'AI 커닝' 6명, 10년간 국내 대학 못간다…명단 통합 관리(종합) 뉴시스",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 69
+    },
+    {
+      "id": "a5744498d829",
+      "title": "AI 안경에 수능 문제 '찰칵'…6명 10년간 국내 대학 못 간다(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BTmd2MWVlazZ1SHgxVGNEcmpVcmJwVnpaQjVEMkNnRWlCMDFNMjFZeExVMzJHUGdocjgzVzd1Q29EOEZFSUF2WlJzNzhBYVB6YnBWcGJQMHJlZw?oc=5",
+      "source": "뉴스1",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T01:51:46.000Z",
+      "description": "AI 안경에 수능 문제 '찰칵'…6명 10년간 국내 대학 못 간다(종합) 뉴스1",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 69
     }
   ],
-  "translationProvider": "MyMemory MT fallback",
+  "translationProvider": "none",
   "dailyDigest": {
     "ai": false,
     "date": "2026-12-19",
     "throughDate": "2026-12-20",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-18T15:00:00.000Z",
-    "windowEnd": "2026-12-19T23:56:44.295Z",
+    "windowEnd": "2026-12-20T01:12:14.122Z",
     "itemIds": [
-      "32f223377c1d"
+      "32f223377c1d",
+      "8acc7cf310ae",
+      "f128c014e4bb",
+      "b0c1f453ef81"
     ],
     "stats": {
-      "total": 1,
+      "total": 4,
       "official": 0,
-      "domestic": 1,
+      "domestic": 4,
       "foreign": 0
     },
-    "headline": "오늘 아침 교육뉴스는 교원·조직 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 1건이 확인됐습니다. 국내 언론에서는 교육부, ‘교권보호 전담 부서 신설’... 교총 “환영” 등이 주요하게 다뤄졌습니다. 전체적으로는 교원·조직 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "headline": "오늘 아침 교육뉴스는 AI·디지털·교원·조직·입시·사교육 이슈를 중심으로 형성됐습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 4건이 확인됐습니다. 국내 언론에서는 교육부, ‘교권보호 전담 부서 신설’... 교총 “환영”와 대전시교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 등이 주요하게 다뤄졌습니다. 전체적으로는 AI·디지털·교원·조직·입시·사교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
+      {
+        "title": "AI·디지털",
+        "summary": "대전시교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 · 대전교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 운영",
+        "why": "AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
+        "sources": [
+          "베이비뉴스",
+          "경충일보"
+        ]
+      },
       {
         "title": "교원·조직",
         "summary": "교육부, ‘교권보호 전담 부서 신설’... 교총 “환영”",
@@ -1089,10 +1108,20 @@
         "sources": [
           "교육언론[창]"
         ]
+      },
+      {
+        "title": "입시·사교육",
+        "summary": "서울시 교육사다리 ‘서울런’, 강원 홍천까지 확산… 9번째 지자체 협력",
+        "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
+        "sources": [
+          "헤럴드경제 on MSN"
+        ]
       }
     ],
     "watchpoints": [
-      "교원·조직: 교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다."
+      "AI·디지털: AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
+      "교원·조직: 교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
+      "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다."
     ]
   }
 }

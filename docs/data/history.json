@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:57:07.595Z",
+  "generatedAt": "2026-12-20T01:12:42.489Z",
   "retentionDays": 30,
   "days": [
     "2026-12-20",
@@ -32,6 +32,34 @@
   ],
   "items": [
     {
+      "id": "8acc7cf310ae",
+      "title": "대전시교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xb05RekhSUFJNX0VmTTVVNV9jaHZ0aWxJaFk4ZXhBbkJacjRad3VDYTM2ck1kSjluTUpvVW4xSXQ2ZnNwZERYLWJzLVRJbDU1SEhPOFNYUHdENmQ3ZU54bV8zUGxVSWRUVThsMA?oc=5",
+      "source": "베이비뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T00:35:16.000Z",
+      "description": "대전시교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 베이비뉴스",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 81,
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "f128c014e4bb",
+      "title": "서울시 교육사다리 ‘서울런’, 강원 홍천까지 확산… 9번째 지자체 협력",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%84%9C%EC%9A%B8%EC%8B%9C-%EA%B5%90%EC%9C%A1%EC%82%AC%EB%8B%A4%EB%A6%AC-%EC%84%9C%EC%9A%B8%EB%9F%B0-%EA%B0%95%EC%9B%90-%ED%99%8D%EC%B2%9C%EA%B9%8C%EC%A7%80-%ED%99%95%EC%82%B0-9%EB%B2%88%EC%A7%B8-%EC%A7%80%EC%9E%90%EC%B2%B4-%ED%98%91%EB%A0%A5/ar-AA2jWFGk",
+      "source": "헤럴드경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-19T15:55:00.000Z",
+      "description": "[헤럴드경제=신상윤 기자] 서울시의 교육복지 플랫폼 ‘서울런’이 강원 홍천군으로 확산한다. 서울시가 5년간 축적한 온라인 교육 콘텐츠와 멘토링 운영 경험을 공유해 홍천 지역 학생들에게도 사교육 부담을 덜고 학습 기회를 넓힐 수 있도록 지원한다. 서울시는 18일 서울시청 영상회의실에서 홍천군과 ‘지역 간 교육자원 격차 해소를 위한 업무협약’을 체결했다고 20 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 71,
+      "snapshotDate": "2026-12-20"
+    },
+    {
       "id": "32f223377c1d",
       "title": "교육부, ‘교권보호 전담 부서 신설’... 교총 “환영”",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qSjBuSEVhRWRQcXVIZTZSTkVyajRiYVlaVl93UFBQNFFTQUZVaEVsUldqTkNpV2dnVGF1MzdYejVoc29zcmVKd2dkYTduS3U3M2lsdkViWU5mR0g3RDUyU2JmQk1aMjNMa3RuZtIBcEFVX3lxTE1IaG56YlRVSmNtbnRKMWxqa3BaVXFQb3RwOTZfcDVUdW9xYTB3WkFOSk1PcTYtVWVySHpWR0dsY082M0JwcXJUcC1mSEQwb3NBVEFQS3hWYjBhdmpHa0x5c1l4ZjNlUmNQMS1LTXRaaDk?oc=5",
@@ -43,6 +71,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 82,
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "b0c1f453ef81",
+      "title": "대전교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 운영",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04V3oyaklvUTZ6V01XYlNac2I1VWlfU2djSXFZQmY1dEdBQ1JXSW0wRWNiaU9lVGFSeHpKOTh0R1ZVcGxOd1FJdTRLa1VDYk1mZ3A5VXJuNXE?oc=5",
+      "source": "경충일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "description": "대전교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 운영 경충일보",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 71,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -228,6 +270,20 @@
       "snapshotDate": "2026-12-20"
     },
     {
+      "id": "5895895bbb5c",
+      "title": "지역혁신중심 대학지원체계 (라이즈) 구축, 교육부와 시.도가 함께 준비해 나갑니다.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhSzNjcjhteDh4UHQ1Z1plc1d2cVhvUjNjSEUyajdjWTNPdGU2cUt6Qk1UWGlwYWVkaFA1Rjh3MG4tR2dLOXNod25uNVpRWl8wbW9oYlBoMlFjM1FINF91bkVYa04wWDA0VmhubmlGUE9oNEVaRndEa0NLTQ?oc=5",
+      "source": "서울Pn",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T05:16:52.000Z",
+      "description": "지역혁신중심 대학지원체계 (라이즈) 구축, 교육부와 시.도가 함께 준비해 나갑니다. 서울Pn",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 77,
+      "snapshotDate": "2026-12-20"
+    },
+    {
       "id": "d3263ccf9138",
       "title": "최은옥 \"내년 6·8월 모평서 수능 AI 커닝 탐지 테스트…9월 최종 확정\"",
       "url": "https://www.fnnews.com/news/202612181202327523",
@@ -266,6 +322,20 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 77,
+      "score": 90,
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "862b35550a2e",
+      "title": "부산, AI·정보 전담교사제 확산 추진",
+      "url": "https://www.hangyo.com/news/article.html?no=110474",
+      "source": "한국교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-18T03:35:00.000Z",
+      "description": "부산교육청이 학교 AI 교육 확대에 맞춰 AI·정보 전담교사제 확산과 디지털튜터 지원에 나선다. 모든 학생을 대상으로 AI 교육을 강화하되 교원의 기기 관리와 행정업무 부담을 줄여 수업에 집중할 수 있는 여건을 조성하겠다는 취지다. 시교육청은 15일 ‘2027년 AI 정책학교 공모 사업 설명회’를 열고 이 같은 내용의 내년도 학교 AI 교육 활성화 추진계획 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
       "score": 90,
       "snapshotDate": "2026-12-20"
     },
@@ -449,6 +519,20 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "6d1f702487e5",
+      "title": "충북도교육청, 사립학교 재정결함 보조금",
+      "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879085",
+      "source": "동양일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-17T13:15:00.000Z",
+      "description": "충북도교육청이 최근 3년간 도내 47개 사립 중·고교에 지원한 재정결함보조금이 5399억 4312만원인 것으로 나타났다. 사립학교 재정결함지원금(보조금)은 사립학교의 자체 수입만으로 인건비나 운영비 등을 충당하기 어려울 때 교육청이 부족분을 지원하는 제도로 사립학교 학생들에게도 공립학교와 비슷한 교육 여건을 보장하기 위한 목적으로 운영되고 있다. 충북도교육 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 77,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -742,8 +826,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-18"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "445761ad37ba",
@@ -770,8 +854,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-18"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "2e4c3982f898",
@@ -784,8 +868,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-18"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "a5744498d829",
@@ -798,8 +882,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-18"
+      "score": 69,
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "8485d75276d1",
@@ -826,7 +910,7 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 80,
+      "score": 70,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -854,7 +938,7 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 80,
+      "score": 70,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -869,7 +953,7 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "abe31f69872a",
@@ -881,7 +965,7 @@
       "description": "교육부 공식 보도자료",
       "category": "재정·법령",
       "policyRelevance": 100,
-      "score": 105,
+      "score": 95,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -894,7 +978,7 @@
       "description": "교육부 공식 보도자료",
       "category": "입시·사교육",
       "policyRelevance": 100,
-      "score": 105,
+      "score": 95,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -956,7 +1040,7 @@
     {
       "id": "21d887e15738",
       "title": "AI안경·문제 촬영까지…수능 부정행위 6명, 10년간 대입 길 막혔다",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/ai%EC%95%88%EA%B2%BD-%EB%AC%B8%EC%A0%9C-%EC%B4%AC%EC%98%81%EA%B9%8C%EC%A7%80-%EC%88%98%EB%8A%A5-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-6%EB%AA%85-10%EB%85%84%EA%B0%84-%EB%8C%80%EC%9E%85-%EA%B8%B8-%EB%A7%89%ED%98%94%EB%8B%A4/ar-AA2jJD17",
+      "url": "https://www.msn.com/ko-kr/news/news/ai%EC%95%88%EA%B2%BD-%EB%AC%B8%EC%A0%9C-%EC%B4%AC%EC%98%81%EA%B9%8C%EC%A7%80-%EC%88%98%EB%8A%A5-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-6%EB%AA%85-10%EB%85%84%EA%B0%84-%EB%8C%80%EC%9E%85-%EA%B8%B8-%EB%A7%89%ED%98%94%EB%8B%A4/ar-AA2jJD17",
       "source": "머니투데이 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-16T18:26:00.000Z",
@@ -979,6 +1063,20 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 76,
+      "snapshotDate": "2026-12-20"
+    },
+    {
+      "id": "873f9b3f31e4",
+      "title": "세종시교육청, 2027년 1월 1일 자 조직개편 단행... 기초학력·AI·학교안전 강화",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96SnlrWEQ5eUZ1OWlFYUstWXB0aERJdzdWYzViZW40R0hsQkIzQ1RkbzIzUHVIU3hTbG9mUFZWOVB1Z3RpNEU1TXhpb0pFWVRYZHpVRzBwTmV6UVpDa3NodHVJZ29pRTNZTWRnMkItcVDSAXRBVV95cUxNa19aYXc4THlveGQyQ3ZNZXhaRnJTakpCazNubmUxd0lMMFJVSWlwNFlXNjBHZ3VzZEJ0N21lMDA0bVg3LWl3dnBydkZRNGRnWGk3Wk5oZTUwZHV2dGd5YV95QmhNX3hqMjVtU2V0cDZzZjE2dQ?oc=5",
+      "source": "뉴스워커",
+      "kind": "domestic",
+      "publishedAt": "2026-12-16T13:25:00.000Z",
+      "description": "세종시교육청, 2027년 1월 1일 자 조직개편 단행... 기초학력·AI·학교안전 강화 뉴스워커",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 70,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -1006,8 +1104,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 75,
-      "snapshotDate": "2026-12-20"
+      "score": 85,
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "6d346d1ca3e4",
@@ -1524,8 +1622,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 70,
-      "snapshotDate": "2026-12-20"
+      "score": 80,
+      "snapshotDate": "2026-12-18"
     },
     {
       "id": "338d0c42cd0f",
@@ -1566,7 +1664,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "b15998f261b1",
@@ -1579,7 +1677,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "0f6efb2e32cf",
@@ -1592,7 +1690,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "8d6b0e9313d0",
@@ -1606,7 +1704,7 @@
       "feedProvider": "google",
       "policyRelevance": 87,
       "score": 76,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "4d673f7a3cba",
@@ -1987,19 +2085,6 @@
       "snapshotDate": "2026-12-17"
     },
     {
-      "id": "dc4812d891b5",
-      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108096&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-15T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "재정·법령",
-      "policyRelevance": 100,
-      "score": 103,
-      "snapshotDate": "2026-12-20"
-    },
-    {
       "id": "b849621d6c9c",
       "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
       "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108098&lev=0&m=020402",
@@ -2010,7 +2095,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "18b334f4c173",
@@ -2023,7 +2108,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "0271089d209b",
@@ -2036,7 +2121,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "52582991f397",
@@ -8320,93 +8405,6 @@
       "policyRelevance": 100,
       "score": 115,
       "snapshotDate": "2026-11-29"
-    },
-    {
-      "id": "a24ff9b659a6",
-      "title": "South Korea’s controversial military education reform",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWlROcGx2ZzVEV0x3d0ktR3FCcVB6S2RGZU4xRkp4TjBvS0kwZnFiWDZWa0ZOZFR0Tkw2RmdqVVVMNUpsVjh2NHJaWTRUVVhEZU8ydEZOSVVoSTUtV0s2dzNiWV9LQXRxMmUzZUN5blcwbVBGMHd6Y0FhME9UNmdVSWNpbzgtTWpIZmt0STk3UUpXalE?oc=5",
-      "source": "Defence24.com",
-      "kind": "foreign",
-      "publishedAt": "2026-11-28T18:00:00.000Z",
-      "description": "South Korea’s controversial military education reform Defence24.com",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 44,
-      "score": 61,
-      "originalTitle": "South Korea’s controversial military education reform",
-      "titleKo": "논란이 되고 있는 한국의 군사 교육 개혁",
-      "summaryKo": "한국의 논란이 많은 군사 교육 개혁 Defence24.com",
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "b64dec40f63c",
-      "title": "[대학 진학 자금] 민간 변동금리로 빌리지 마라!? 고정금리로 원금을 거치할 수 있는 '정부 지원 교육 대출' 현명한 활용 매뉴얼",
-      "url": "https://note.com/ma_ko_622/n/nd265ecf0d0e9?hl=ko",
-      "source": "note",
-      "kind": "domestic",
-      "publishedAt": "2026-11-28T17:02:00.000Z",
-      "description": "고등학생의 진학처가 결정되기 시작하는 가을부터 겨울에 걸쳐, 학부모 앞을 가로막는 가장 큰 장벽은 '첫해 납입금(입학금·수업료·시설비 등 약 100만~150만 엔)'의 마련입니다.\"우리 집은 일본학생지원기구(JASSO) 장학금을 예약해 두었으니 괜찮다\"며 안심하는 학부모가 많지만, 여기에는 치명적인 시간차가 존재합니다.JASSO 장학금이 처음 계좌로 입금되 ...",
-      "category": "고등교육",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 77,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "2b5b79bf13cb",
-      "title": "인구 규모가 매우 작은 소수 민족 출신 학생들을 위한 교육 지원 정책.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkRrX0R6b3VkeTFIRDZNZElmRmNjTkduRW1YQnVvUUhIT2hZRWJRQVNQR2JobTQtdEM3RVljRS15eWpKY3ZHanM2OWNEaDhCYmgwM1k5NjFhYVhrQVFqR0hPeTYySzY5a3M2bUYyM19OSElyQ0pRaWR3U19GVlFqYlNDUmhueEJ3ZXJ1elkyUEYwUGlmTEtTNGZQeWg1TUg2NUV4cW5rSHpfQ1l0Mmc?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-28T16:32:36.000Z",
-      "description": "인구 규모가 매우 작은 소수 민족 출신 학생들을 위한 교육 지원 정책. Vietnam.vn",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "68daf855eaef",
-      "title": "APEC 교육 리더 한자리에…AI 시대 교육혁신 논의",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/apec-%EA%B5%90%EC%9C%A1-%EB%A6%AC%EB%8D%94-%ED%95%9C%EC%9E%90%EB%A6%AC%EC%97%90-ai-%EC%8B%9C%EB%8C%80-%EA%B5%90%EC%9C%A1%ED%98%81%EC%8B%A0-%EB%85%BC%EC%9D%98/ar-AA2is7jX",
-      "source": "머니투데이 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-11-28T16:00:00.000Z",
-      "description": "교육부가 아시아태평양경제협력체(APEC) 회원국 교육부 고위 정책 담당자들을 초청해 인공지능(AI) 시대 교육 정책을 논의하는 국제 연수를 연다. 각국의 AI 교육 혁신 사례를 공유하고 회원국 간 정책 공조를 강화하기 위한 자리다. 교육부는 오는 30일부터 다음 달 2일까지 서울 호텔나루에서 '2026 APEC 교육 리더스 프로그램'을 개최한다고 29일 밝 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2026-11-30"
-    },
-    {
-      "id": "5c3e768c7b7f",
-      "title": "수능 서·논술형 도입에 “사교육 확대 우려”…정근식 “철저히 준비” [2026 국감]",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LWGdySWJVTlV0VHFYRVljUUZqMmRnRkM2Z2w0eGJUUXlOM3QxTTE4NTRjVXVkejZuNV9oUXIzUnhMQkZwdjN6RUh3U2RwRU5VSV95M3JNVTItQkZfcTB2ZklNQQ?oc=5",
-      "source": "쿠키뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-11-28T14:39:50.000Z",
-      "description": "수능 서·논술형 도입에 “사교육 확대 우려”…정근식 “철저히 준비” [2026 국감] 쿠키뉴스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 66,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "389f82344731",
-      "title": "호앙민선 장관이 교사 급여 정책에 대해 언급했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmNnb01mNXJfVHJNZ3VSRi1wcEtOd0EzMlM1SVpMWE96WlYyNU9GcXNxTDFOblo5aXVJc1JJNUFyNFlidVBncFZCSHVXdVhpM1RlQmpkSGFROXluRTF0bHZmQmdxWHlRWDFsSDJpeU9VRGtlZkZkYVJyYjVKdGJNRTExdkpxNVF6SkRzNlYwaHB3dnhWVjBFVw?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-28T10:15:13.000Z",
-      "description": "호앙민선 장관이 교사 급여 정책에 대해 언급했습니다. Vietnam.vn",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-11-30"
     }
   ]
 }
