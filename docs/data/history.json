@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:34:55.362Z",
+  "generatedAt": "2026-12-21T01:23:27.897Z",
   "retentionDays": 30,
   "days": [
     "2026-12-21",
@@ -31,6 +31,34 @@
     "2026-11-22"
   ],
   "items": [
+    {
+      "id": "5df79ee7b73d",
+      "title": "세종시교육청, 지방교육재정 분석 2년 연속 우수…특별교부금 15억 확보 - 보도자료 | 기사",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45WVhlUnUwQkJ6OFN5RTVQVG5Wc2hIWmpzUWVybTNvZkZoYktxQ29xMTJlUUxFd1QyNC1jcGNsdTltUktYRnZfQkg3NTV4NU1FWWxoOFdHTjZLRE5DUWhn?oc=5",
+      "source": "더팩트",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T00:57:46.000Z",
+      "description": "세종시교육청, 지방교육재정 분석 2년 연속 우수…특별교부금 15억 확보 - 보도자료 | 기사 더팩트",
+      "category": "재정·법령",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 86,
+      "snapshotDate": "2026-12-21"
+    },
+    {
+      "id": "3f6fe599e225",
+      "title": "세종시교육청, 지방교육재정 분석 2년 연속 우수교육청 선정",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTk02eDhOU1Q5OVdjTFVESFlRMEE5cG5PcTQtUmdlM2dNMS04RUpXYlpIVmZneEcweG5neHl2Z0dnWEtrMEJIS19LNmtndFFpVGt6cE5pNUh6NkFMRUxJWmhCZm4tY01v?oc=5",
+      "source": "세종포스트",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T00:29:52.000Z",
+      "description": "세종시교육청, 지방교육재정 분석 2년 연속 우수교육청 선정 세종포스트",
+      "category": "재정·법령",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 82,
+      "snapshotDate": "2026-12-21"
+    },
     {
       "id": "27eedbb591bd",
       "title": "부산교육청, AI·디지털 기반 교육혁신 교원연수 정리단계 워크숍 개최",
@@ -74,20 +102,6 @@
       "snapshotDate": "2026-12-21"
     },
     {
-      "id": "e0786936204e",
-      "title": "세종시교육청, 지방교육재정 분석 2년 연속 우수교육청 선정",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IUVpSbUZyZnBoNkxraFZROTBBT0ZfMHZpeFNkbjdjRXFOUFBEVnpRZ21mQnlyZ3J4NFQyOG9Qbk5LQWZYb2xtYVV1SVBVZGt0Z0V0YnBfUXZxaExPWVZvVFdKODR3WWJS?oc=5",
-      "source": "투데이플러스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-20T23:48:17.000Z",
-      "description": "세종시교육청, 지방교육재정 분석 2년 연속 우수교육청 선정 투데이플러스",
-      "category": "재정·법령",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-21"
-    },
-    {
       "id": "b8f389e6945c",
       "title": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3F5bEd1QnhMc1RHNW1OZjlMa3Y3cUhSbFpqN19JeHJfMXJmY3V6b3Brb0o4eFBQLU5kNVZ4VTVjamhMMi1NUmEyQk9PZDk2eGI4cjh3MElYRXhjWFczTTFvVDFkaklQYURNMzJGUU8wdTZBOFlZTGZSTGdPemE5VEN1aGVxbkRDTHA4UWVyd1h0TkRtTnZxOFpvZkZYSDZFaDhWOGJLQ2dJeVJZY3I5QWtUdw?oc=5",
@@ -100,6 +114,8 @@
       "policyRelevance": 53,
       "score": 75,
       "originalTitle": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
+      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다.",
+      "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn",
       "snapshotDate": "2026-12-21"
     },
     {
@@ -131,6 +147,34 @@
       "snapshotDate": "2026-12-21"
     },
     {
+      "id": "cdabca7cd81a",
+      "title": "세종시교육청, 지방교육재정 분석 2년 연속 우수…특별교부금 15억 확보",
+      "url": "https://news.tf.co.kr/read/releasecopy/2403436.htm",
+      "source": "더팩트",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T11:57:00.000Z",
+      "description": "세종시교육청이 교육부가 실시한 '2026년 지방교육재정 분석'에서 지방교육재정 분석 2년 연속 우수 교육청에 선정돼 18일 정부세종청사에서 기관 표창을 받은 후 기념 촬영을 하고 있다. /세종시교육청 [더팩트ㅣ세종=이병수 기자] 세종시교육청이 교육부 주관 지방교육재정 분석에서 2년 연속 우수 교육청에 선정되며 재정 운용 역량을 인정받았다. 특별교부금 15억 ...",
+      "category": "재정·법령",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 86,
+      "snapshotDate": "2026-12-21"
+    },
+    {
+      "id": "5b20b2c871bf",
+      "title": "세종교육청, 교육재정 분석 2년 연속 우수기관 선정",
+      "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2481490",
+      "source": "내외일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T11:30:00.000Z",
+      "description": "[내외일보] 김주환 기자 = 세종시교육청이 교육부의 지방교육재정 분석에서 2년 연속 우수교육청으로 선정돼 특별교부금 15억원을 확보했다. 세종시교육청은 교육부가 전국 17개 시도교육청을 대상으로 실시한 ‘2026년 지방교육재정 분석’에서 우수기관에 선정돼 교육부 장관 기관 표창을 받는다고 밝혔다.",
+      "category": "재정·법령",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 86,
+      "snapshotDate": "2026-12-21"
+    },
+    {
       "id": "2a147e35a8df",
       "title": "울산시교육청 내년 교육협력국 신설 조직 개편",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQm93cXlNQXVtNDVpM3ZaaXA3N0pWTm5UN1pRdmIxaGRfSnljRml3WllGanZYNjhrdmMySV9FS3Bxd2F2cl9BYWM2Sm9XVTgtN0RWRUJSV2tCcHFkNjZyMjNzNzhsa3FwN1NJQ1dR0gFyQVVfeXFMTy1IbEZKX2VrZmI4SDdqS0FIS1VudG55TDR2UFpGMEFEMGhaX1pNNThyQjBhd0FaVDBzenl5WklsTlUwMmdtRERfbllxYjJNY090MklWLVM4UU1aaWNaUEttZmtCRldyTm51MmpFbHFqSVZ3?oc=5",
@@ -142,6 +186,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 86,
+      "snapshotDate": "2026-12-21"
+    },
+    {
+      "id": "324bbdea3574",
+      "title": "교육부 “AI 커닝 방지 기술 실험 중…내년 수능 모의평가에 적용”",
+      "url": "https://www.kyeonggi.com/article/20261220580182",
+      "source": "경기일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T08:23:00.000Z",
+      "description": "시험에서 AI를 활용한 부정행위가 잇따르면서 수능과 중·고교 내신시험을 중심으로 감독 강화 대책이 추진되는 가운데, 정작 수험생들의 대입 준비에 중요한 척도가 되는 수능 모의평가는 관리 사각지대에 놓여 있다는 지적(경기일보 12월15일자 7면)에 따라 교육부가 내년 모 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
+      "score": 100,
       "snapshotDate": "2026-12-21"
     },
     {
@@ -211,7 +269,7 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 42,
-      "score": 76,
+      "score": 66,
       "snapshotDate": "2026-12-21"
     },
     {
@@ -225,7 +283,7 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 81,
+      "score": 71,
       "snapshotDate": "2026-12-21"
     },
     {
@@ -337,8 +395,8 @@
       "category": "유·초중등",
       "feedProvider": "bing",
       "policyRelevance": 52,
-      "score": 66,
-      "snapshotDate": "2026-12-21"
+      "score": 76,
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "ac44411c075f",
@@ -715,8 +773,8 @@
       "category": "유·초중등",
       "feedProvider": "bing",
       "policyRelevance": 52,
-      "score": 66,
-      "snapshotDate": "2026-12-21"
+      "score": 76,
+      "snapshotDate": "2026-12-19"
     },
     {
       "id": "2a550debf9c8",
@@ -785,21 +843,21 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 78,
+      "score": 68,
       "snapshotDate": "2026-12-21"
     },
     {
-      "id": "f755d34ecf25",
-      "title": "교총 \"교육부 교권보호 부서 신설 환영…컨트롤타워 역할엔 한계\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYmxTU1FzLWo5WjZRU1lscTZvdERpZGxlb1V1V2M5UmE1Vzltck9MeHFFRENBMklGM0JPX3c4dFJMRFluUWdMNjVxWFNfbVlaRkF6OFRVODlINjR3?oc=5",
-      "source": "뉴스핌",
+      "id": "6d9e5b12f70e",
+      "title": "이자형 의원, ‘개별학생교육지원 조례안’ 본회의 통과…학교 현장 지원 강화",
+      "url": "https://www.thesegye.com/news/view/1065565327430636",
+      "source": "세계타임즈",
       "kind": "domestic",
-      "publishedAt": "2026-12-18T00:50:00.000Z",
-      "description": "교총 \"교육부 교권보호 부서 신설 환영…컨트롤타워 역할엔 한계\" 뉴스핌",
+      "publishedAt": "2026-12-17T23:21:00.000Z",
+      "description": "[경기도 세계타임즈=송민수 기자] 경기도의회 기획재정위원회 이자형 의원(더불어민주당, 광주3)이 대표발의한 「경기도교육청 개별학생교육지원 조례안」이 17일 열린 제395회 정례회 제7차 본회의를 통과했다. 이번 조례 제정으로 학생의 학습권과 교원의 정당한 교육활동을 보호하고, 개별학생교육지원이 학교 현장에서 안정적으로 운영될 수 있도록 교육청 차원의 제도적 ...",
       "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 72,
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 71,
       "snapshotDate": "2026-12-21"
     },
     {
@@ -926,20 +984,6 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 67,
-      "snapshotDate": "2026-12-21"
-    },
-    {
-      "id": "6d9e5b12f70e",
-      "title": "이자형 의원, ‘개별학생교육지원 조례안’ 본회의 통과…학교 현장 지원 강화",
-      "url": "https://www.thesegye.com/news/view/1065565327430636",
-      "source": "세계타임즈",
-      "kind": "domestic",
-      "publishedAt": "2026-12-17T09:22:00.000Z",
-      "description": "[경기도 세계타임즈=송민수 기자] 경기도의회 기획재정위원회 이자형 의원(더불어민주당, 광주3)이 대표발의한 「경기도교육청 개별학생교육지원 조례안」이 17일 열린 제395회 정례회 제7차 본회의를 통과했다. 이번 조례 제정으로 학생의 학습권과 교원의 정당한 교육활동을 보호하고, 개별학생교육지원이 학교 현장에서 안정적으로 운영될 수 있도록 교육청 차원의 제도적 ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 71,
       "snapshotDate": "2026-12-21"
     },
     {
@@ -1290,7 +1334,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 70,
-      "snapshotDate": "2026-12-21"
+      "snapshotDate": "2026-12-20"
     },
     {
       "id": "332061cb6d33",
@@ -8367,48 +8411,6 @@
       "policyRelevance": 47,
       "score": 64,
       "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "c752b9a749f3",
-      "title": "대한민국교육감협의회, “AX 시대, 교육투자 줄일 때 아니라 교육 대전환 준비할 때”",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mZFpERndUMmpUZkMwNTVOMEFHczN6T1dHVUYwZUVVSERGQUNsNW5PYkJVYm90YWlYcmVYNzE2ZG5Nb1FnZlAwWnl5VXRLZzQ0OWpRT2sybldiTkJRRjBueVdfdw?oc=5",
-      "source": "대한민국교육신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-30T02:49:15.000Z",
-      "description": "대한민국교육감협의회, “AX 시대, 교육투자 줄일 때 아니라 교육 대전환 준비할 때” 대한민국교육신문",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 64,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "c132c4c8700d",
-      "title": "충북교육청, AI 공교육 1번지에서 지역을 잇고 미래를 열다",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BQkZaazVkN0NDS0doMUVNejQ5ZHJNZXd5ZHhub253MEIycFA3dVdRV3dtZE5RRm5NTDRVY1ppOXR3QUxqVE9RVk9VMHlTYlB4eGpJTWZXQWltVmh1ZHB3bHRTWQ?oc=5",
-      "source": "대한민국교육신문",
-      "kind": "domestic",
-      "publishedAt": "2026-11-30T02:49:00.000Z",
-      "description": "충북교육청, AI 공교육 1번지에서 지역을 잇고 미래를 열다 대한민국교육신문",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 67,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "d76bf991a362",
-      "title": "12월부터 몇 가지 주목할 만한 정책이 시행될 예정입니다.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85TE53YUZRdmoyRDJPck93X1BxNGQ1V01TUnlSX3prNTVFLXg4WTdHVnFKdFFXem5ITXQwczlnN3pPelZjVE9qeUZsR3g5elZIZ1pOaVJ5QTZ1cWZKZmdUMnVSaW1MOHhiOHp6RlF0bWdaSmhKZ3VEOEc1WUZJOGs?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-11-30T02:42:31.000Z",
-      "description": "12월부터 몇 가지 주목할 만한 정책이 시행될 예정입니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 66,
-      "snapshotDate": "2026-12-03"
     }
   ]
 }
