@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-22T02:47:35.755Z",
-  "generatedAtKST": "2026-12-22T11:47:32.272+09:00",
+  "generatedAt": "2026-12-22T03:23:25.654Z",
+  "generatedAtKST": "2026-12-22T12:23:23.168+09:00",
   "date": "2026-12-22",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 16,
-    "domesticGoogle": 178,
-    "foreignBing": 8,
-    "foreignGoogle": 257,
-    "carried": 88,
-    "rawUnique": 415,
-    "policyRejected": 318,
+    "domesticBing": 12,
+    "domesticGoogle": 176,
+    "foreignBing": 9,
+    "foreignGoogle": 260,
+    "carried": 153,
+    "rawUnique": 422,
+    "policyRejected": 323,
     "policyKept": 80
   },
   "briefing": [
+    "2027학년도 정시 원서접수 안정적 운영 방안 발표 — 교육부",
+    "교육부, 총 1조 1,584억 원 규모 「2027년 학술연구지원사업 종합계획」 발표 — 교육부",
+    "누구나 쉽고 편리하게 한국어를 배워요! 「모두의 한국어」 전면 개방 — 교육부",
     "교육부 2030청년자문단 성과공유회 개최 — 교육부",
-    "대한민국의 미래를 이끌 청년 인재, 2026년 대한민국 인재상 수여 — 교육부",
-    "전공의 경계를 넘어 인공지능을 배우다, 2026년 대학 인공지능 기본교육 성과공유회 개최 — 교육부",
-    "대학생 6만 명의 첫 경력을 지원합니다 — 교육부",
-    "경미한 갈등은 교육적으로 회복하고, 중대한 학교폭력은 더 엄정하게 — 교육부"
+    "대한민국의 미래를 이끌 청년 인재, 2026년 대한민국 인재상 수여 — 교육부"
   ],
   "stats": {
     "total": 80,
@@ -30,6 +30,42 @@
     "foreign": 2
   },
   "items": [
+    {
+      "id": "457bc99fcca7",
+      "title": "2027학년도 정시 원서접수 안정적 운영 방안 발표",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108148&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "입시·사교육",
+      "policyRelevance": 100,
+      "score": 119
+    },
+    {
+      "id": "c60023a7e499",
+      "title": "교육부, 총 1조 1,584억 원 규모 「2027년 학술연구지원사업 종합계획」 발표",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108146&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 119
+    },
+    {
+      "id": "255ead572271",
+      "title": "누구나 쉽고 편리하게 한국어를 배워요! 「모두의 한국어」 전면 개방",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108147&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 115
+    },
     {
       "id": "447132640ef3",
       "title": "교육부 2030청년자문단 성과공유회 개최",
@@ -103,18 +139,6 @@
       "score": 105
     },
     {
-      "id": "b488a3ccce06",
-      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108104&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-16T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "AI·디지털",
-      "policyRelevance": 100,
-      "score": 99
-    },
-    {
       "id": "41ee73520548",
       "title": "고교 졸업 때까지 학폭 조치 대입 반영…교육부, 대학 입학 취소 근거 마련 추진",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XOFM1dVAxTnBuM2RHbFdhUDA3TGw4ZkVfQ3duRUd0SGVHa1Q1YmgxU0o4SFpGT0RqeTgwOUNuZElmMUt2RC1oM2w1RTZNTXp3M2VyOUJtelozaXpFTUJoRnJDSHNMdw?oc=5",
@@ -153,28 +177,17 @@
       "score": 95
     },
     {
-      "id": "f36b4fc1437e",
-      "title": "개정 「고등교육법」에 따른 2027학년도 대학수학능력시험 부정행위 심의위원회 심의 결과 통보",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108116&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-17T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
+      "id": "b9544f1f137b",
+      "title": "교육부, 학폭 사안처리 개편…졸업 후에도 심의·대입 재심의",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fbE9HZElldTNiTndpRlM3X3J4VFpBU2FvUFQ2MEpPSWhuT3I4S040TF9UWE9GNkJpeDBWVFJmRWpMNGE5eVhGUS1jOWtRazN5eTNWdnRhc0huWjhxeEJYM25OdGZzNlVxRmpkSGpR0gFyQVVfeXFMTkFpbFFYVU9OZm5NaXFLanpXVEhOSHZYb2h3QURRMzNQZUNCSTgtS2RQUlZhSVhzRzJsZS1yRTVCSWVsSTl0QlNhSGFZTVJLWl9VMHBUT1dnYWZxelVHeU9KWE03Vm9BVFR1bmpsTWVlM3VR?oc=5",
+      "source": "에듀플러스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "description": "교육부, 학폭 사안처리 개편…졸업 후에도 심의·대입 재심의 에듀플러스",
       "category": "입시·사교육",
-      "policyRelevance": 100,
-      "score": 95
-    },
-    {
-      "id": "0f6efb2e32cf",
-      "title": "모두를 위한 진로교육, 미래를 여는 희망",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108105&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-16T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "기타",
-      "policyRelevance": 100,
-      "score": 95
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 90
     },
     {
       "id": "324bbdea3574",
@@ -192,7 +205,7 @@
     {
       "id": "a5fba802398a",
       "title": "제주도교육청, 교육재정 확충 추진단 출범…외부 재원 확보·재정 다변화 추진",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05VEtYel9ESVFOdE0tb0Z0SXR2LVRvUkNLbGtDT28yWTNUaVRaRzhFMXNiY2t5aUtzbEM1T0hLZXBnVUFjVDdNcVRDLVpnOHQ5dW1XWFZXLU83djl6MzFlUUpIVFVDT3FhSlHSAW5BVV95cUxQcmhTMDduODVnRW5iVnZjVlVMZjZsZWFWanA3djJHc3lzcTNSRmRMZm1jc0RoUmRCdVd1MjBWR0JydG1rZW1JaTlPeDVVekFlQklTOUw2dDhIVGRwa21LMEVXVW9ER1Nwc0pJcmFFUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWmF1RmF1dzNWMlZ6TkN2d0wwM0NlSm90QWExN19hUE9XdE1KWlE4c01Ba3ptMldkSHpnWjN0MWpHZTM4STNxWjVzZ1VVYjhKbXp3YVBGNE91eVNoazl2STY0UUs2VjJkOFkw0gFuQVVfeXFMUHJoUzA3bjg1Z0VuYlZ2Y1ZVTGY2bGVhVmpwN3YyR3N5c3EzUkZkTGZtY3NEaFJkQnVXdTIwVkdCcnRta2VtSWk5T3g1VXpBZUJJUzlMNnQ4SFRkcGttSzBFV1VvREdTcHNKSXJhRVE?oc=5",
       "source": "제주뉴스",
       "kind": "domestic",
       "publishedAt": "2026-12-21T06:11:48.000Z",
@@ -307,16 +320,16 @@
       "score": 86
     },
     {
-      "id": "32a5cfbfd251",
-      "title": "교육부, 졸업 직전 학폭도 대입 반영…입학 취소까지 가능",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUk1UGJTWDNWeGhiTDIzNlN0UEJsa2Q3NUdJM1ctMHBBbHk2cFU0VUJhR0F4MTZBN1Q1Mmt3T19ldDdxNnZCMnRsOXlVd0lvOUs0U1EzTlJacXdaOUU0bW9rWHQybzM3bkRxWUdvX0hFak56LVIzYzV1WlhESDJtZTA1UzJWckk?oc=5",
-      "source": "조선일보",
+      "id": "55e4f5eb60f1",
+      "title": "교육부, 고교 졸업까지 학폭 조치 대입 반영 추진…피해학생 퇴원·치료 이후 보호도 강화",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TenRfbWhaZ0RxWUdHWlFLVHN4NW0yZTMzYmtlWDZEcG13NEFza2ttcWdSOXEtUDVaU3JYMkdOeUtyNTk1aTZhNk9wWWRYWm5McENQSWRLdzZINm1FS3NTSWtMQTdMSUlULTRaazU3QQ?oc=5",
+      "source": "월드장애인사랑뉴스",
       "kind": "domestic",
-      "publishedAt": "2026-12-21T03:11:11.000Z",
-      "description": "교육부, 졸업 직전 학폭도 대입 반영…입학 취소까지 가능 조선일보",
+      "publishedAt": "2026-12-21T03:08:44.000Z",
+      "description": "교육부, 고교 졸업까지 학폭 조치 대입 반영 추진…피해학생 퇴원·치료 이후 보호도 강화 월드장애인사랑뉴스",
       "category": "입시·사교육",
       "feedProvider": "google",
-      "policyRelevance": 65,
+      "policyRelevance": 87,
       "score": 86
     },
     {
@@ -333,6 +346,19 @@
       "score": 84
     },
     {
+      "id": "6d084d09f0af",
+      "title": "경기도교육청, 역사 현장 탐방 성과 공유…2027년 역사교육 정책 방향 모색",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qeGFka2VrZWpOeE5sdDd5dnZmdk52a0t4MTR5MWZjaFFBOFFHNG1kcHl4aTMwLVVycnV4RkNSQmtHRVVXWHNCQTRsbUdnb0NnSm9idjlwR2ZQM1paLU9hN3FsUG9mRFFmREE?oc=5",
+      "source": "뉴스티앤티",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T02:50:10.000Z",
+      "description": "경기도교육청, 역사 현장 탐방 성과 공유…2027년 역사교육 정책 방향 모색 뉴스티앤티",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 82
+    },
+    {
       "id": "7e3de9eff075",
       "title": "청년이 직접 설계한 교육정책…교육부 2030청년자문단, 12대 과제 제안",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JMkR5N1hoWHhTX1c0WDB4cFRFWEcyNHlqRy01RjI2dXgzdkF2bTVwcW4yUXptUlhFRk51XzMwVzJqOEw2ZW9Sc296V0hmZXh3MjdRNkVESWdRZVhD?oc=5",
@@ -343,6 +369,19 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
+      "score": 82
+    },
+    {
+      "id": "fc09a925f713",
+      "title": "교육부, 교육 정책에 청년 목소리 담는다… 2030 청년자문단 성과공유",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
+      "source": "조선에듀 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T18:14:39.000Z",
+      "description": "교육부가 ‘교육부 2030청년자문단 성과공유회’를 개최한다.이번 성과공유회는 22일 코트야드 바이 메리어트 세종에서 열리며, 2030 청년자문단의 연간 활동 성과를 공유하고 청년의 시각에서 발굴한 정책 제안을 발표하기 위해 마련됐다. 고등 ...",
+      "category": "기타",
+      "feedProvider": "bing",
+      "policyRelevance": 55,
       "score": 82
     },
     {
@@ -383,19 +422,6 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 81
-    },
-    {
-      "id": "90b14545fce3",
-      "title": "고교 졸업 직전 학폭도 대입 반영…대학 합격 취소까지 추진",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RbkpFejVhUzhPeU5xXzY5eXprWVUwYktlQ0tsenlJb2dLeGxaT1FuRUhUNE5OYUdma1RFNVUyMnpuQ3pNNkxfbkw2bEx1YlRNNmIwY1A3NFp2V0lQZ3ZmWVRPNzFLZVBxeFE?oc=5",
-      "source": "www.hidomin.com",
-      "kind": "domestic",
-      "publishedAt": "2026-12-21T03:22:45.000Z",
-      "description": "고교 졸업 직전 학폭도 대입 반영…대학 합격 취소까지 추진 www.hidomin.com",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 52,
-      "score": 80
     },
     {
       "id": "bc1c7ebf7f73",
@@ -450,6 +476,22 @@
       "score": 79
     },
     {
+      "id": "60e040ff14ea",
+      "title": "Korea revises university admissions rules to prevent disruptions and unfairness",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSlVoZkNsMVJKc1VNbm1JRVJfWDZxX0Y5NW1LNDNIMUZZZ0d1NnZyMnJVN0RvTTBtRkt4Ml9uV0VsSE41UHhLSjM3emhkdXIwNEpWUWdBSjlQaWN1cURIdzFFalc5Njhnb3ptWWdHVUJ6bHFUaGVVc191STVYN3I0V9IBlAFBVV95cUxQaTFpUXVKOGh5RmxJeUhiaWMzd0dwanBvTUhHdC1qbEdVTUR4LWpjRzV6V1dEaUFVcTM1RzduZWppczc0dWV2clhNZFpqd0s4WHZmMkNUaDBQRnNiLUhCM3FjeXFZUWZ2TkdsTE9RSm5KVjJZS1dseU42aHJQcmt1VW1NSkl3YjdVaVl4bTVjYkRfdEg5?oc=5",
+      "source": "Chosunbiz",
+      "kind": "foreign",
+      "publishedAt": "2026-12-22T03:00:00.000Z",
+      "description": "Korea revises university admissions rules to prevent disruptions and unfairness Chosunbiz",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 44,
+      "score": 79,
+      "originalTitle": "Korea revises university admissions rules to prevent disruptions and unfairness",
+      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정",
+      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 조선비즈"
+    },
+    {
       "id": "5b7ed5309e60",
       "title": "경남교육청, 독서토론교육 대전환 선포하고 4년 중기 추진 계획 발표",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YY2l6WGZQZ2p1ZWlLNkNIUlM2Q1N4WmhuZ1dPMjBHaTNtM2owRGJyWUtWTDlrNmI1S3BwVERnN0VzSzZvaGhTTkg1OE5BV09IaGNQZTctdmcteFdH?oc=5",
@@ -500,6 +542,19 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77
+    },
+    {
+      "id": "32a5cfbfd251",
+      "title": "교육부, 졸업 직전 학폭도 대입 반영…입학 취소까지 가능",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUk1UGJTWDNWeGhiTDIzNlN0UEJsa2Q3NUdJM1ctMHBBbHk2cFU0VUJhR0F4MTZBN1Q1Mmt3T19ldDdxNnZCMnRsOXlVd0lvOUs0U1EzTlJacXdaOUU0bW9rWHQybzM3bkRxWUdvX0hFak56LVIzYzV1WlhESDJtZTA1UzJWckk?oc=5",
+      "source": "조선일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T03:11:11.000Z",
+      "description": "교육부, 졸업 직전 학폭도 대입 반영…입학 취소까지 가능 조선일보",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 76
     },
     {
       "id": "5df79ee7b73d",
@@ -606,20 +661,17 @@
       "score": 75
     },
     {
-      "id": "a24d282afb2f",
-      "title": "Korea plans to close school violence loopholes in university admissions",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUm9hVXVsV2hGby16OWt5bEVBVy15cGE4ZHJXREdRY1M5S0dPR0ZEaTdHVDduLURCUUdnM3VndDNyVXdOX0haRlV2dURaZ1Vkcjl6SzNDNzNBT0VlbE9JVGpOZktKbVZ5MzJwVml4cW5MZGZXMHlvOEMwYVNCWjhYatIBlAFBVV95cUxPbTZ0YVlHQzZMaWZCSGNmMjZMbWVjSWdnemZ1d1pJWU1CT0gzWGJ2bDQzNHFSOWVfVTNwVnlhNXBLcXFoNkREcGVaVTVKek9GdHl3WkZNMlhWamx3U0FrU01TMWJaSXRXYkRhenFhV1l5cGNMUE1tb0xNMFJUa040Q284dkJDY0N1Z1RUTE45TlI5RTZW?oc=5",
-      "source": "Chosunbiz",
-      "kind": "foreign",
-      "publishedAt": "2026-12-21T03:00:00.000Z",
-      "description": "Korea plans to close school violence loopholes in university admissions Chosunbiz",
-      "category": "입시·사교육",
+      "id": "bdda8742e5d2",
+      "title": "[인사] 학교 현장이 체감하는 변화에 초점… 세종시교육청, 지방공무원 436명 인사",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54MmlvUVZlc2ViaWpzdWxQODZ2aHNXcWZLQmpqcDBETDNIVzRYeU04eTd6YTh6cUVGN3BSM1hzRjVCX0oxYTBCcE04T1RVb1Jkajl6RG1YSVhKQ1A2NHlMT3M4VG5ic29sMVpV?oc=5",
+      "source": "충청시사신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T02:57:32.000Z",
+      "description": "[인사] 학교 현장이 체감하는 변화에 초점… 세종시교육청, 지방공무원 436명 인사 충청시사신문",
+      "category": "유·초중등",
       "feedProvider": "google",
-      "policyRelevance": 44,
-      "score": 75,
-      "originalTitle": "Korea plans to close school violence loopholes in university admissions",
-      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획",
-      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 Chosunbiz"
+      "policyRelevance": 45,
+      "score": 73
     },
     {
       "id": "837b2b08d5d4",
@@ -643,19 +695,6 @@
       "publishedAt": "2026-12-21T06:05:00.000Z",
       "description": "전남 학생의회 ‘지역혐오 예방’ 제안…장관상·국회의장상 호남교육신문",
       "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 73
-    },
-    {
-      "id": "b987dc153d59",
-      "title": "교육부, 내년부터 대학생 6만 명에 ‘첫 경력’ 지원… 참여대학 모집",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ySHVzNDlsWHAxYU5YOGo3X0VGS1kwSTRjY1JDbGliYVdtT2J5eDE0R0x6aXZ1YnFZRGw1UWktd2NfeGt1TldveTB3M3VHWU40TVBnUjVNT0EtN0Y2Uk1aZm5JMFJKZw?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-21T03:00:00.000Z",
-      "description": "교육부, 내년부터 대학생 6만 명에 ‘첫 경력’ 지원… 참여대학 모집 한국대학신문",
-      "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 73
@@ -830,6 +869,19 @@
       "score": 71
     },
     {
+      "id": "90b14545fce3",
+      "title": "고교 졸업 직전 학폭도 대입 반영…대학 합격 취소까지 추진",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RbkpFejVhUzhPeU5xXzY5eXprWVUwYktlQ0tsenlJb2dLeGxaT1FuRUhUNE5OYUdma1RFNVUyMnpuQ3pNNkxfbkw2bEx1YlRNNmIwY1A3NFp2V0lQZ3ZmWVRPNzFLZVBxeFE?oc=5",
+      "source": "www.hidomin.com",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T03:22:45.000Z",
+      "description": "고교 졸업 직전 학폭도 대입 반영…대학 합격 취소까지 추진 www.hidomin.com",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 52,
+      "score": 70
+    },
+    {
       "id": "8e91f4096de9",
       "title": "[2027수능] 대통령 국가시험 개편 주문 과연 실효성 있을까.. '신뢰 잃은' 교육부 '뒷방' 국교위 '주체부터 문제'",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HUWFIOWFjM1lXTWs3eDctNlNWVW9FVFJFam05T1lyTmo2b0MtT0o1bnFhVEFWMXZOa0V1ZUpTX0d6eVRRV1ViMUJYV3RLMUhjS0FHWG53WFkxNDdZNVZRUnlpUFd2S0dXSzFmUA?oc=5",
@@ -921,19 +973,6 @@
       "score": 67
     },
     {
-      "id": "901f4e7b60f8",
-      "title": "최은옥 교육부 장관 직무대행 “올 한 해 지역·대학 동반 성장 주력… 내년도 지역대학 혁신 집중”",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aMDZ5VWFEYjhyRDdhSEtjMzByQmxIQ3I0MUtuSnYxcERhV2M0MHpTd0k3c1BGVS1nbEUxQ2lGbkY3U0x3TWh5ZFRQMk9wbXpzeHMyTzMzTnlNMnlCX0ppd1UtM0k1QQ?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
-      "description": "최은옥 교육부 장관 직무대행 “올 한 해 지역·대학 동반 성장 주력… 내년도 지역대학 혁신 집중” 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 67
-    },
-    {
       "id": "d6c7005aec96",
       "title": "[주간 서울시 20] 오세훈 시장,청년 50만 명 AI 무료 지원…교육·건강·민생 정책 확대",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40SHNZR1ZOenhLeHpIT19yX3pRdXlJMVdFQkswVm1qTGtfc1pvX3ZiSEFoandkdzhqajJEZ21Ea2g4aTBKNjVTWElNelFCeUkzaUktZ1hCVVBkR0tobHRfdTZaWkt4cDlOTEJ3YXp3?oc=5",
@@ -1012,59 +1051,20 @@
       "score": 66
     },
     {
-      "id": "1104b8a0cb6f",
-      "title": "최은옥 교육부 차관 \"내년 수능 부정행위 방지책 9월 확정…모평서 시범 적용\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vTEl4X3BsRl84MzVCeW0ySkdLYnVXWGZFWmxUMXhOdlI3VE5nYk94MHZhSXRxMUJVbW9QNmJvSlY1NFRuSUVHNS01VmVWV1VYY3pzaTVRZ0g5Njla?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
-      "description": "최은옥 교육부 차관 \"내년 수능 부정행위 방지책 9월 확정…모평서 시범 적용\" 뉴스핌",
+      "id": "a24d282afb2f",
+      "title": "Korea plans to close school violence loopholes in university admissions",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUm9hVXVsV2hGby16OWt5bEVBVy15cGE4ZHJXREdRY1M5S0dPR0ZEaTdHVDduLURCUUdnM3VndDNyVXdOX0haRlV2dURaZ1Vkcjl6SzNDNzNBT0VlbE9JVGpOZktKbVZ5MzJwVml4cW5MZGZXMHlvOEMwYVNCWjhYatIBlAFBVV95cUxPbTZ0YVlHQzZMaWZCSGNmMjZMbWVjSWdnemZ1d1pJWU1CT0gzWGJ2bDQzNHFSOWVfVTNwVnlhNXBLcXFoNkREcGVaVTVKek9GdHl3WkZNMlhWamx3U0FrU01TMWJaSXRXYkRhenFhV1l5cGNMUE1tb0xNMFJUa040Q284dkJDY0N1Z1RUTE45TlI5RTZW?oc=5",
+      "source": "Chosunbiz",
+      "kind": "foreign",
+      "publishedAt": "2026-12-21T03:00:00.000Z",
+      "description": "Korea plans to close school violence loopholes in university admissions Chosunbiz",
       "category": "입시·사교육",
       "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 66
-    },
-    {
-      "id": "c9916c172f0a",
-      "title": "제주대, 양덕순 총장 취임 후 첫 행정조직 개편...‘대학 경쟁력 강화’ 체질 개선 단행",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SGQzaUt3MnJReTFtM1E0UkFnc3A2dkIyMzZneDR4RDZ1cFRsUllWQWdvcWpoOU1hWFJtdk16LVdDenIycmZIM0pWTFZzV0JkM09aNXU1ZDgzUkxoa2V0Ym1WWXZYX05XMWVuTw?oc=5",
-      "source": "일간제주",
-      "kind": "domestic",
-      "publishedAt": "2026-12-20T11:29:15.000Z",
-      "description": "제주대, 양덕순 총장 취임 후 첫 행정조직 개편...‘대학 경쟁력 강화’ 체질 개선 단행 일간제주",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 65
-    },
-    {
-      "id": "18656a9d7188",
-      "title": "교육훈련부는 고등학교 교육과정 개편에 대한 교사와 전문가들의 의견을 수렴하고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTVOR1g4YWJqLVQzSEV4aXVySWdyYmN2emp4QmpWdmFWSktjUUhZOTlGOERGZ1B3Nmt2Q3Exdlc5QTg0U0VDRjJFT09hN0ZvZzdfdGlOMnRiSzdRcGlnbVRHQzZNVmZLUkJjVkdGLV9qa2w5QnMzQWdsZzJTUThuck1hTTVMcGI4RkxyOTV1LTJtZ0tQMUd6b0ZEb2I4OHdDcHJMalpuS0I?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-12-20T07:29:40.000Z",
-      "description": "교육훈련부는 고등학교 교육과정 개편에 대한 교사와 전문가들의 의견을 수렴하고 있습니다. Vietnam.vn",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 65
-    },
-    {
-      "id": "b8f389e6945c",
-      "title": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3F5bEd1QnhMc1RHNW1OZjlMa3Y3cUhSbFpqN19JeHJfMXJmY3V6b3Brb0o4eFBQLU5kNVZ4VTVjamhMMi1NUmEyQk9PZDk2eGI4cjh3MElYRXhjWFczTTFvVDFkaklQYURNMzJGUU8wdTZBOFlZTGZSTGdPemE5VEN1aGVxbkRDTHA4UWVyd1h0TkRtTnZxOFpvZkZYSDZFaDhWOGJLQ2dJeVJZY3I5QWtUdw?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "foreign",
-      "publishedAt": "2026-12-20T13:08:29.000Z",
-      "description": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum. Vietnam.vn",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 53,
+      "policyRelevance": 44,
       "score": 65,
-      "originalTitle": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
-      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다.",
-      "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn"
+      "originalTitle": "Korea plans to close school violence loopholes in university admissions",
+      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점을 보완할 계획",
+      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 Chosunbiz"
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1074,8 +1074,11 @@
     "throughDate": "2026-12-22",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-20T15:00:00.000Z",
-    "windowEnd": "2026-12-22T02:47:35.755Z",
+    "windowEnd": "2026-12-22T03:23:25.654Z",
     "itemIds": [
+      "457bc99fcca7",
+      "c60023a7e499",
+      "255ead572271",
       "447132640ef3",
       "e833cad119fd",
       "3c614e906930",
@@ -1083,6 +1086,7 @@
       "fec2a7912e3f",
       "41ee73520548",
       "53e5320c7ef3",
+      "b9544f1f137b",
       "a5fba802398a",
       "a332317eb7a1",
       "f999f9de82de",
@@ -1091,24 +1095,26 @@
       "1d4670a393d9",
       "38ee45848631",
       "0723955c31cc",
-      "32a5cfbfd251",
+      "55e4f5eb60f1",
+      "6d084d09f0af",
       "7e3de9eff075",
+      "fc09a925f713",
       "e8d323b895cf",
       "7971cf29e5bc",
       "3135bb48282d",
-      "90b14545fce3",
       "d0a5f69ff15f",
+      "60e040ff14ea",
       "5b7ed5309e60",
       "c0f30808f265",
       "0fda090f43a4",
+      "32a5cfbfd251",
       "5df79ee7b73d",
       "7ad62fbabc5c",
       "9f59b2a72d7a",
       "c7079ec7791d",
-      "a24d282afb2f",
+      "bdda8742e5d2",
       "837b2b08d5d4",
       "b3eb0bbaa48e",
-      "b987dc153d59",
       "f8d62c1a5f8b",
       "3f6fe599e225",
       "4771d4155ded",
@@ -1118,17 +1124,29 @@
       "447897dd341a",
       "fa04a7faed65",
       "8e82d4117d17",
-      "27eedbb591bd"
+      "27eedbb591bd",
+      "90b14545fce3",
+      "a24d282afb2f"
     ],
     "stats": {
-      "total": 43,
-      "official": 5,
-      "domestic": 37,
-      "foreign": 1
+      "total": 51,
+      "official": 8,
+      "domestic": 41,
+      "foreign": 2
     },
-    "headline": "오늘 아침 교육뉴스는 유·초중등·입시·사교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 43건이 확인됐습니다. 교육부는 교육부 2030청년자문단 성과공유회 개최, 대한민국의 미래를 이끌 청년 인재, 2026년 대한민국 인재상 수여와 전공의 경계를 넘어 인공지능을 배우다, 2026년 대학 인공지능 기본교육 성과공유회 개최 등을 공식 발표했습니다. 국내 언론에서는 고교 졸업 때까지 학폭 조치 대입 반영…교육부, 대학 입학 취소 근거 마련 추진와 “교육 예산 0.1%면 신변처리 지원”…장애 학생 13대 요구안, 교육부와 2시간 협의 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 관련 보도가 확인됐습니다. 전체적으로는 유·초중등·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "headline": "오늘 아침 교육뉴스는 입시·사교육·유·초중등·AI·디지털 이슈를 중심으로 형성됐습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 51건이 확인됐습니다. 교육부는 2027학년도 정시 원서접수 안정적 운영 방안 발표, 교육부, 총 1조 1,584억 원 규모 「2027년 학술연구지원사업 종합계획」 발표와 누구나 쉽고 편리하게 한국어를 배워요! 「모두의 한국어」 전면 개방 등을 공식 발표했습니다. 국내 언론에서는 고교 졸업 때까지 학폭 조치 대입 반영…교육부, 대학 입학 취소 근거 마련 추진와 “교육 예산 0.1%면 신변처리 지원”…장애 학생 13대 요구안, 교육부와 2시간 협의 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·유·초중등·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
+      {
+        "title": "입시·사교육",
+        "summary": "2027학년도 정시 원서접수 안정적 운영 방안 발표 · 고교 졸업 때까지 학폭 조치 대입 반영…교육부, 대학 입학 취소 근거 마련 추진 · 교육부, 학폭 사안처리 개편…졸업 후에도 심의·대입 재심의",
+        "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
+        "sources": [
+          "교육부",
+          "일요신문",
+          "에듀플러스"
+        ]
+      },
       {
         "title": "유·초중등",
         "summary": "경미한 갈등은 교육적으로 회복하고, 중대한 학교폭력은 더 엄정하게 · “교육 예산 0.1%면 신변처리 지원”…장애 학생 13대 요구안, 교육부와 2시간 협의 · 전남광주 학생들, 지역혐오 예방 정책·법률안으로 교육부장관상·국회의장상 수상",
@@ -1137,16 +1155,6 @@
           "교육부",
           "유스연합",
           "브레이크뉴스"
-        ]
-      },
-      {
-        "title": "입시·사교육",
-        "summary": "고교 졸업 때까지 학폭 조치 대입 반영…교육부, 대학 입학 취소 근거 마련 추진 · 교육부 장관 공백 한 달…새 대입 앞두고 길어지는 '대행 체제' · 교육부, 고교 졸업 전 학폭 조치 대입 반영... 합격 후 입학 취소도",
-        "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
-        "sources": [
-          "일요신문",
-          "뉴스1",
-          "경기일보"
         ]
       },
       {
@@ -1160,19 +1168,19 @@
         ]
       },
       {
-        "title": "고등교육",
-        "summary": "대학생 6만 명의 첫 경력을 지원합니다 · 교육부, ‘대학생 첫경력 지원’…4천 650억 투입해 6만 명 현장실습 지원 · 교육부, 내년부터 대학생 6만 명에 ‘첫 경력’ 지원… 참여대학 모집",
-        "why": "대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
+        "title": "재정·법령",
+        "summary": "제주도교육청, 교육재정 확충 추진단 출범…외부 재원 확보·재정 다변화 추진 · 세종시교육청, 지방교육재정 분석 2년 연속 우수…특별교부금 15억 확보 - 보도자료 | 기사 · 나랏돈 어디에 얼마나 썼나… 중앙·지방·교육 재정 한눈에",
+        "why": "예산·법령 변화는 정책 집행의 직접 근거가 되므로 세부 기준과 시행 일정 확인이 중요합니다.",
         "sources": [
-          "교육부",
-          "교수신문",
-          "한국대학신문"
+          "제주뉴스",
+          "더팩트",
+          "뉴스핌 on MSN"
         ]
       }
     ],
     "watchpoints": [
-      "유·초중등: 학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
       "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
+      "유·초중등: 학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
       "AI·디지털: AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다."
     ]
   }

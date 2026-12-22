@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:47:59.231Z",
+  "generatedAt": "2026-12-22T03:23:55.171Z",
   "retentionDays": 30,
   "days": [
     "2026-12-22",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "60e040ff14ea",
+      "title": "Korea revises university admissions rules to prevent disruptions and unfairness",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSlVoZkNsMVJKc1VNbm1JRVJfWDZxX0Y5NW1LNDNIMUZZZ0d1NnZyMnJVN0RvTTBtRkt4Ml9uV0VsSE41UHhLSjM3emhkdXIwNEpWUWdBSjlQaWN1cURIdzFFalc5Njhnb3ptWWdHVUJ6bHFUaGVVc191STVYN3I0V9IBlAFBVV95cUxQaTFpUXVKOGh5RmxJeUhiaWMzd0dwanBvTUhHdC1qbEdVTUR4LWpjRzV6V1dEaUFVcTM1RzduZWppczc0dWV2clhNZFpqd0s4WHZmMkNUaDBQRnNiLUhCM3FjeXFZUWZ2TkdsTE9RSm5KVjJZS1dseU42aHJQcmt1VW1NSkl3YjdVaVl4bTVjYkRfdEg5?oc=5",
+      "source": "Chosunbiz",
+      "kind": "foreign",
+      "publishedAt": "2026-12-22T03:00:00.000Z",
+      "description": "Korea revises university admissions rules to prevent disruptions and unfairness Chosunbiz",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 44,
+      "score": 79,
+      "originalTitle": "Korea revises university admissions rules to prevent disruptions and unfairness",
+      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정",
+      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 조선비즈",
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "bdda8742e5d2",
+      "title": "[인사] 학교 현장이 체감하는 변화에 초점… 세종시교육청, 지방공무원 436명 인사",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54MmlvUVZlc2ViaWpzdWxQODZ2aHNXcWZLQmpqcDBETDNIVzRYeU04eTd6YTh6cUVGN3BSM1hzRjVCX0oxYTBCcE04T1RVb1Jkajl6RG1YSVhKQ1A2NHlMT3M4VG5ic29sMVpV?oc=5",
+      "source": "충청시사신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T02:57:32.000Z",
+      "description": "[인사] 학교 현장이 체감하는 변화에 초점… 세종시교육청, 지방공무원 436명 인사 충청시사신문",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 73,
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "6d084d09f0af",
+      "title": "경기도교육청, 역사 현장 탐방 성과 공유…2027년 역사교육 정책 방향 모색",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qeGFka2VrZWpOeE5sdDd5dnZmdk52a0t4MTR5MWZjaFFBOFFHNG1kcHl4aTMwLVVycnV4RkNSQmtHRVVXWHNCQTRsbUdnb0NnSm9idjlwR2ZQM1paLU9hN3FsUG9mRFFmREE?oc=5",
+      "source": "뉴스티앤티",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T02:50:10.000Z",
+      "description": "경기도교육청, 역사 현장 탐방 성과 공유…2027년 역사교육 정책 방향 모색 뉴스티앤티",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 82,
+      "snapshotDate": "2026-12-22"
+    },
+    {
       "id": "41ee73520548",
       "title": "고교 졸업 때까지 학폭 조치 대입 반영…교육부, 대학 입학 취소 근거 마련 추진",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XOFM1dVAxTnBuM2RHbFdhUDA3TGw4ZkVfQ3duRUd0SGVHa1Q1YmgxU0o4SFpGT0RqeTgwOUNuZElmMUt2RC1oM2w1RTZNTXp3M2VyOUJtelozaXpFTUJoRnJDSHNMdw?oc=5",
@@ -57,6 +102,45 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 86,
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "457bc99fcca7",
+      "title": "2027학년도 정시 원서접수 안정적 운영 방안 발표",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108148&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "입시·사교육",
+      "policyRelevance": 100,
+      "score": 119,
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "c60023a7e499",
+      "title": "교육부, 총 1조 1,584억 원 규모 「2027년 학술연구지원사업 종합계획」 발표",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108146&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 119,
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "255ead572271",
+      "title": "누구나 쉽고 편리하게 한국어를 배워요! 「모두의 한국어」 전면 개방",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108147&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 115,
       "snapshotDate": "2026-12-22"
     },
     {
@@ -153,6 +237,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 86,
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "fc09a925f713",
+      "title": "교육부, 교육 정책에 청년 목소리 담는다… 2030 청년자문단 성과공유",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
+      "source": "조선에듀 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T18:14:39.000Z",
+      "description": "교육부가 ‘교육부 2030청년자문단 성과공유회’를 개최한다.이번 성과공유회는 22일 코트야드 바이 메리어트 세종에서 열리며, 2030 청년자문단의 연간 활동 성과를 공유하고 청년의 시각에서 발굴한 정책 제안을 발표하기 위해 마련됐다. 고등 ...",
+      "category": "기타",
+      "feedProvider": "bing",
+      "policyRelevance": 55,
+      "score": 82,
       "snapshotDate": "2026-12-22"
     },
     {
@@ -368,7 +466,7 @@
     {
       "id": "a5fba802398a",
       "title": "제주도교육청, 교육재정 확충 추진단 출범…외부 재원 확보·재정 다변화 추진",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05VEtYel9ESVFOdE0tb0Z0SXR2LVRvUkNLbGtDT28yWTNUaVRaRzhFMXNiY2t5aUtzbEM1T0hLZXBnVUFjVDdNcVRDLVpnOHQ5dW1XWFZXLU83djl6MzFlUUpIVFVDT3FhSlHSAW5BVV95cUxQcmhTMDduODVnRW5iVnZjVlVMZjZsZWFWanA3djJHc3lzcTNSRmRMZm1jc0RoUmRCdVd1MjBWR0JydG1rZW1JaTlPeDVVekFlQklTOUw2dDhIVGRwa21LMEVXVW9ER1Nwc0pJcmFFUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWmF1RmF1dzNWMlZ6TkN2d0wwM0NlSm90QWExN19hUE9XdE1KWlE4c01Ba3ptMldkSHpnWjN0MWpHZTM4STNxWjVzZ1VVYjhKbXp3YVBGNE91eVNoazl2STY0UUs2VjJkOFkw0gFuQVVfeXFMUHJoUzA3bjg1Z0VuYlZ2Y1ZVTGY2bGVhVmpwN3YyR3N5c3EzUkZkTGZtY3NEaFJkQnVXdTIwVkdCcnRta2VtSWk5T3g1VXpBZUJJUzlMNnQ4SFRkcGttSzBFV1VvREdTcHNKSXJhRVE?oc=5",
       "source": "제주뉴스",
       "kind": "domestic",
       "publishedAt": "2026-12-21T06:11:48.000Z",
@@ -405,6 +503,20 @@
       "feedProvider": "bing",
       "policyRelevance": 65,
       "score": 86,
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "b9544f1f137b",
+      "title": "교육부, 학폭 사안처리 개편…졸업 후에도 심의·대입 재심의",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fbE9HZElldTNiTndpRlM3X3J4VFpBU2FvUFQ2MEpPSWhuT3I4S040TF9UWE9GNkJpeDBWVFJmRWpMNGE5eVhGUS1jOWtRazN5eTNWdnRhc0huWjhxeEJYM25OdGZzNlVxRmpkSGpR0gFyQVVfeXFMTkFpbFFYVU9OZm5NaXFLanpXVEhOSHZYb2h3QURRMzNQZUNCSTgtS2RQUlZhSVhzRzJsZS1yRTVCSWVsSTl0QlNhSGFZTVJLWl9VMHBUT1dnYWZxelVHeU9KWE03Vm9BVFR1bmpsTWVlM3VR?oc=5",
+      "source": "에듀플러스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "description": "교육부, 학폭 사안처리 개편…졸업 후에도 심의·대입 재심의 에듀플러스",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 90,
       "snapshotDate": "2026-12-22"
     },
     {
@@ -446,7 +558,7 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 52,
-      "score": 80,
+      "score": 70,
       "snapshotDate": "2026-12-22"
     },
     {
@@ -460,6 +572,20 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
+      "score": 76,
+      "snapshotDate": "2026-12-22"
+    },
+    {
+      "id": "55e4f5eb60f1",
+      "title": "교육부, 고교 졸업까지 학폭 조치 대입 반영 추진…피해학생 퇴원·치료 이후 보호도 강화",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TenRfbWhaZ0RxWUdHWlFLVHN4NW0yZTMzYmtlWDZEcG13NEFza2ttcWdSOXEtUDVaU3JYMkdOeUtyNTk1aTZhNk9wWWRYWm5McENQSWRLdzZINm1FS3NTSWtMQTdMSUlULTRaazU3QQ?oc=5",
+      "source": "월드장애인사랑뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T03:08:44.000Z",
+      "description": "교육부, 고교 졸업까지 학폭 조치 대입 반영 추진…피해학생 퇴원·치료 이후 보호도 강화 월드장애인사랑뉴스",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 87,
       "score": 86,
       "snapshotDate": "2026-12-22"
     },
@@ -474,24 +600,10 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 44,
-      "score": 75,
+      "score": 65,
       "originalTitle": "Korea plans to close school violence loopholes in university admissions",
-      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획",
+      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점을 보완할 계획",
       "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 Chosunbiz",
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "id": "b987dc153d59",
-      "title": "교육부, 내년부터 대학생 6만 명에 ‘첫 경력’ 지원… 참여대학 모집",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ySHVzNDlsWHAxYU5YOGo3X0VGS1kwSTRjY1JDbGliYVdtT2J5eDE0R0x6aXZ1YnFZRGw1UWktd2NfeGt1TldveTB3M3VHWU40TVBnUjVNT0EtN0Y2Uk1aZm5JMFJKZw?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-21T03:00:00.000Z",
-      "description": "교육부, 내년부터 대학생 6만 명에 ‘첫 경력’ 지원… 참여대학 모집 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 73,
       "snapshotDate": "2026-12-22"
     },
     {
@@ -642,11 +754,11 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 53,
-      "score": 65,
+      "score": 75,
       "originalTitle": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
       "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다.",
       "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn",
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-21"
     },
     {
       "id": "e445ede68292",
@@ -705,20 +817,6 @@
       "snapshotDate": "2026-12-22"
     },
     {
-      "id": "c9916c172f0a",
-      "title": "제주대, 양덕순 총장 취임 후 첫 행정조직 개편...‘대학 경쟁력 강화’ 체질 개선 단행",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SGQzaUt3MnJReTFtM1E0UkFnc3A2dkIyMzZneDR4RDZ1cFRsUllWQWdvcWpoOU1hWFJtdk16LVdDenIycmZIM0pWTFZzV0JkM09aNXU1ZDgzUkxoa2V0Ym1WWXZYX05XMWVuTw?oc=5",
-      "source": "일간제주",
-      "kind": "domestic",
-      "publishedAt": "2026-12-20T11:29:15.000Z",
-      "description": "제주대, 양덕순 총장 취임 후 첫 행정조직 개편...‘대학 경쟁력 강화’ 체질 개선 단행 일간제주",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 65,
-      "snapshotDate": "2026-12-22"
-    },
-    {
       "id": "2a147e35a8df",
       "title": "울산시교육청 내년 교육협력국 신설 조직 개편",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQm93cXlNQXVtNDVpM3ZaaXA3N0pWTm5UN1pRdmIxaGRfSnljRml3WllGanZYNjhrdmMySV9FS3Bxd2F2cl9BYWM2Sm9XVTgtN0RWRUJSV2tCcHFkNjZyMjNzNzhsa3FwN1NJQ1dR0gFyQVVfeXFMTy1IbEZKX2VrZmI4SDdqS0FIS1VudG55TDR2UFpGMEFEMGhaX1pNNThyQjBhd0FaVDBzenl5WklsTlUwMmdtRERfbllxYjJNY090MklWLVM4UU1aaWNaUEttZmtCRldyTm51MmpFbHFqSVZ3?oc=5",
@@ -771,8 +869,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 65,
-      "snapshotDate": "2026-12-22"
+      "score": 75,
+      "snapshotDate": "2026-12-21"
     },
     {
       "id": "2051cc0b18c6",
@@ -1288,8 +1386,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 67,
-      "snapshotDate": "2026-12-22"
+      "score": 77,
+      "snapshotDate": "2026-12-21"
     },
     {
       "id": "1104b8a0cb6f",
@@ -1302,8 +1400,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-12-22"
+      "score": 76,
+      "snapshotDate": "2026-12-21"
     },
     {
       "id": "6a7dbe49f3ae",
@@ -2001,7 +2099,7 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-21"
     },
     {
       "id": "745b3d586e01",
@@ -2686,20 +2784,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "id": "0f6efb2e32cf",
-      "title": "모두를 위한 진로교육, 미래를 여는 희망",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108105&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-16T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "기타",
-      "policyRelevance": 100,
-      "score": 95,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-21"
     },
     {
       "id": "b15998f261b1",
@@ -2712,6 +2797,19 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
+      "snapshotDate": "2026-12-21"
+    },
+    {
+      "id": "0f6efb2e32cf",
+      "title": "모두를 위한 진로교육, 미래를 여는 희망",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108105&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-16T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 95,
       "snapshotDate": "2026-12-21"
     },
     {
@@ -8314,104 +8412,6 @@
       "policyRelevance": 65,
       "score": 72,
       "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "34297a393908",
-      "title": "제주도교육청·제주대, 특수교육과 신설 협의를 위한 실무 전담팀 구성 추진",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jb0ZqcTRnOElrUHpYRGpHUWZxcmxoc2ZJME5lWjRuSW5XNGFqNEJ1WWxjb0U3RmxiUGZwb2tmLW5lSTNEa0VEZ0pJdFJ1am1RLTVBY1pUekVqd3RT?oc=5",
-      "source": "누리일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T05:30:20.000Z",
-      "description": "제주도교육청·제주대, 특수교육과 신설 협의를 위한 실무 전담팀 구성 추진 누리일보",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 74,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "ba768fbf6860",
-      "title": "권순기 경남교육감, 지방교육재정교부금 개편안 전면 재검토 촉구",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55TXNjb0FfUDZTUTlGYjZHMDRSdklkVEpoQzBJSjRtOWFHdlpzcDZIY29IbW1wdU05cnJqMmN0VllXbFluOVlwWmM4N2l0ZDJYZ3pEbEdZR1JKNDNzaXpPRjhtaE1ydDJWMmkw?oc=5",
-      "source": "내외경제TV",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T05:24:17.000Z",
-      "description": "권순기 경남교육감, 지방교육재정교부금 개편안 전면 재검토 촉구 내외경제TV",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 70,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "c97c31b635d8",
-      "title": "제주대에 특수교육과 신설되나...도교육청·제주대, 실무 전담팀 구성 추진",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BV0psRENCTG5HendZX0FQRGFzQXV4eXFxYk9zcU80NUVONkd6YmZqalN2NjkxUEw0MWQ4LTRxemhIMjVadnRZdmF4MlVUdXV3SmZaTXBtYkdPUGduemFfaE9qNjZoT19ycWVuUU9WZHpGUGc?oc=5",
-      "source": "헤드라인제주",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T05:16:53.000Z",
-      "description": "제주대에 특수교육과 신설되나...도교육청·제주대, 실무 전담팀 구성 추진 헤드라인제주",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 74,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "40b57db2a5fa",
-      "title": "주목할 만한 교육 정책들이 12월부터 시행될 예정입니다.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHBESnJpczk2eHlRZWo0blRpQWpSUG8ta3JUSm1iUUtGYWUtN0kxMkFXZnV2ZXcybFZOa2RvNmxENGdTMnRmdVZDUE9KU25jc2p4TFRmcUdIRDJwZmotSTlpQVpzX2dGTEJ3Q2FQdkdsMnR3bS16SmwtcmVOek93OW4zOGVySTZCUGRIdQ?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T05:05:46.000Z",
-      "description": "주목할 만한 교육 정책들이 12월부터 시행될 예정입니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 66,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "6f19e6cbbc9c",
-      "title": "제주대·도교육청, 교육 현안 공동 대응·인재 양성 추진",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtQlhCY0Z5WmFXNDg5MDdRUXcyOWd6cUZoNWVyMDlWc3hENWdZZTdaSmg3TTh0eUZMQTJ1MUp4aVRISnp3UGFMNXNVNi1ONE52UlF2R21YYjFzWGJJNGpCZ2FGU1dBV2RXX0g4RlNsYw?oc=5",
-      "source": "제주도민일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T05:03:18.000Z",
-      "description": "제주대·도교육청, 교육 현안 공동 대응·인재 양성 추진 제주도민일보",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 74,
-      "snapshotDate": "2026-12-01"
-    },
-    {
-      "id": "650cb2529fbc",
-      "title": "인천시교육청교육연수원, 경인교대 정현선 교수 강연…인천 교원 대상 AI·미디어교육 연수 진행",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rN2xndi11d2dINThrSktNQmVuSHY2dU5lLU1RRFJwRVRjdnRlSDdXM3MwRHZvX3NsaEthWHM0STBFOFZJdHl1S0p0QVIwNzlsUWs1Y1Fja2gzcFIxbG9kSDdUcUJ6N2t0dUdJblZIOTQ?oc=5",
-      "source": "한국강사신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T04:52:00.000Z",
-      "description": "인천시교육청교육연수원, 경인교대 정현선 교수 강연…인천 교원 대상 AI·미디어교육 연수 진행 한국강사신문",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 71,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "014bd30cec20",
-      "title": "이은미 경기도의원, AI·디지털 예산 중복투자 방지 촉구",
-      "url": "https://jeonmae.co.kr/news/articleView.html?idxno=1317772",
-      "source": "전국매일신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T04:44:00.000Z",
-      "description": "경기도의회 이은미 의원(더불어민주당, 안산5)은 지난 11월 30일 경기도교육청 예산결산특별위원회의 2027년도 경기도교육비특별회계 예산안 총괄·직속기관 심사에서 예산 사업설명서 작성체계 개선과 AI·디지털 사업의 중복투자 방지를 요구했다고 1일 밝혔다.이 의원은 본격적인 심사에 앞서 사업설명서에 예산 산출 근거는 포함돼 있지만, 구체적인 사업 내용과 예산 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 65,
-      "score": 70,
-      "snapshotDate": "2026-12-05"
     }
   ]
 }
