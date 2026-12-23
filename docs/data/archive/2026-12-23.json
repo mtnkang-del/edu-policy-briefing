@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-23T01:32:46.291Z",
-  "generatedAtKST": "2026-12-23T10:32:42.717+09:00",
+  "generatedAt": "2026-12-23T02:39:18.603Z",
+  "generatedAtKST": "2026-12-23T11:39:15.247+09:00",
   "date": "2026-12-23",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 22,
-    "domesticGoogle": 173,
-    "foreignBing": 7,
+    "domesticBing": 18,
+    "domesticGoogle": 177,
+    "foreignBing": 8,
     "foreignGoogle": 280,
-    "carried": 84,
-    "rawUnique": 426,
-    "policyRejected": 327,
+    "carried": 164,
+    "rawUnique": 432,
+    "policyRejected": 334,
     "policyKept": 80
   },
   "briefing": [
@@ -333,6 +333,19 @@
       "score": 84
     },
     {
+      "id": "a04074c24506",
+      "title": "대교협 세종·교직원공제회 전북으로 교육부 관련 10곳 이전 [2차 공공기관 이전]",
+      "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EA%B5%90%ED%98%91-%EC%84%B8%EC%A2%85-%EA%B5%90%EC%A7%81%EC%9B%90%EA%B3%B5%EC%A0%9C%ED%9A%8C-%EC%A0%84%EB%B6%81%EC%9C%BC%EB%A1%9C-%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B4%80%EB%A0%A8-10%EA%B3%B3-%EC%9D%B4%EC%A0%84-2%EC%B0%A8-%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%9D%B4%EC%A0%84/ar-AA2kawFW",
+      "source": "파이낸셜뉴스 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T18:27:32.000Z",
+      "description": "[파이낸셜뉴스] 한국대학교육협의회와 한국전문대학교육협의회는 세종으로, 한국교직원공제회는 전북으로 이전한다. 국가평생교육진흥원 등 3곳은 충북, 한국학중앙연구원 등 3곳은 전남광주, 한국영유아보육·교육진흥원은 충남에 배치된다. 23일 국토부 등에 따르면 이날 발표된 '제2차 공공기관 지방이전 계획'에 교육부 소관·유관기관 10곳이 포함됐다. 정부는 내년 하반 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 57,
+      "score": 83
+    },
+    {
       "id": "33210772b962",
       "title": "교육부 청년자문단, 교육정책 12개 과제 제안",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCVERsM2ZwQmd1bWFyc2haWVlTVG9zb1JLNHBVakp0N0JSQTdnd0xrci0wNWR3VWxRV3plaVZJUUFFeTJxcFNtd1FmbnpFcUFnLWNraERQZzBRdjZjVmdqOF9USUdDdnZiMUpn?oc=5",
@@ -410,8 +423,8 @@
       "policyRelevance": 44,
       "score": 79,
       "originalTitle": "Korea revises university admissions rules to prevent disruptions and unfairness",
-      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입시 제도 개정",
-      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 조선비즈"
+      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정",
+      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 규정 개정 조선비즈"
     },
     {
       "id": "a5fba802398a",
@@ -751,7 +764,7 @@
       "policyRelevance": 44,
       "score": 75,
       "originalTitle": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
-      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나요?",
+      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 잃을 수 있나?",
       "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 학생이 입학 자격을 상실할 수 있나? 에듀케이션 타임스"
     },
     {
@@ -794,19 +807,6 @@
       "score": 73
     },
     {
-      "id": "75bba8392047",
-      "title": "교육부, 4,650억 투입해 대학생 6만명 경력 지원",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YZm5Mb0VObDNlMl82N250UEtHaGRRRUxMcFVBbUxkWTlob1E5QUlyUXNId0ZsT3VWWE1YVmFzZDdTOUlpUElMMnpLOHNCazVfLWd5RnBBcXVxcVRSQjNHa0V5SDhldlVOTHFGdlF30gFwQVVfeXFMTUdOR1cyNFlXWTB2ZC1za3oyd2N2dHB3dUtSN3VzZ1Q3N0J6cEtnN1pyY2ZDY3cwdGQxSndsSF9CVl9IZ0IwLU5kYWV2UzN4OGNSc1piM2l1NzU3aDlEWmRtREwzM0N5Rzh0N1Y2TkJhdA?oc=5",
-      "source": "대학IN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-22T01:45:58.000Z",
-      "description": "교육부, 4,650억 투입해 대학생 6만명 경력 지원 대학IN",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 73
-    },
-    {
       "id": "a878f2032d0e",
       "title": "[파워인터뷰] 박기현 테크빌교육 에듀테크부문 대표 \"공교육 특화 AI…학교·교육청으로 사업 확대\"",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sd1lETzRlN0VZRnI0c205NFl6NHROOXFhMG5fSjdyclpmdHZXSkRaRVpGSEtlUDVISGh0bnlfcnVETG1HVHppRF9hSDY5TWhSUGluc1JGeHdsd3VKZ1ljMWZzR1RRSGpo?oc=5",
@@ -835,7 +835,7 @@
     {
       "id": "fc09a925f713",
       "title": "교육부, 교육 정책에 청년 목소리 담는다… 2030 청년자문단 성과공유",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
       "source": "조선에듀 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-21T18:14:39.000Z",
@@ -1069,8 +1069,8 @@
       "policyRelevance": 53,
       "score": 65,
       "originalTitle": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
-      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 수렴하고 있습니다.",
-      "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn"
+      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다.",
+      "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정을 위해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn"
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1080,7 +1080,7 @@
     "throughDate": "2026-12-23",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-21T15:00:00.000Z",
-    "windowEnd": "2026-12-23T01:32:46.291Z",
+    "windowEnd": "2026-12-23T02:39:18.603Z",
     "itemIds": [
       "767a652038af",
       "457bc99fcca7",
@@ -1099,6 +1099,7 @@
       "41ee73520548",
       "a01bd614bb66",
       "d3246d79e237",
+      "a04074c24506",
       "33210772b962",
       "6d084d09f0af",
       "60e040ff14ea",
@@ -1115,7 +1116,6 @@
       "e1a1bc1762c9",
       "d3ff6e437e11",
       "bdda8742e5d2",
-      "75bba8392047",
       "7e3de9eff075",
       "fc09a925f713",
       "499a42b2a2f1",
@@ -1129,7 +1129,7 @@
       "foreign": 2
     },
     "headline": "오늘 아침 교육뉴스는 입시·사교육·AI·디지털·고등교육 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 39건이 확인됐습니다. 교육부는 「고등교육법 시행령」 일부개정령안 국무회의 통과, 2027학년도 정시 원서접수 안정적 운영 방안 발표와 교육부, 총 1조 1,584억 원 규모 「2027년 학술연구지원사업 종합계획」 발표 등을 공식 발표했습니다. 국내 언론에서는 산업체 경력으로 대학학점 인정… 고등교육법 시행령 개정안 통과와 [분석] 정부의 태양광 확대에 교육교부금 6237억…다른 교육사업은 어쩌나 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 혼란과 불공정 방지를 위해 대학 입시 제도 개정 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·AI·디지털·고등교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 39건이 확인됐습니다. 교육부는 「고등교육법 시행령」 일부개정령안 국무회의 통과, 2027학년도 정시 원서접수 안정적 운영 방안 발표와 교육부, 총 1조 1,584억 원 규모 「2027년 학술연구지원사업 종합계획」 발표 등을 공식 발표했습니다. 국내 언론에서는 산업체 경력으로 대학학점 인정… 고등교육법 시행령 개정안 통과와 [분석] 정부의 태양광 확대에 교육교부금 6237억…다른 교육사업은 어쩌나 등이 주요하게 다뤄졌습니다. 해외에서는 한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·AI·디지털·고등교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "입시·사교육",
@@ -1162,13 +1162,13 @@
         ]
       },
       {
-        "title": "유·초중등",
-        "summary": "대구광역시 달성군, 35개 아동돌봄시설 맞춤형 영어교육 결실…성과발표회 개최 · 경남 AI교육 선도학교 최대 156곳 추진…학교별 교육과정·책임 있는 활용 지원 · [인사] 학교 현장이 체감하는 변화에 초점… 세종시교육청, 지방공무원 436명 인사",
-        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+        "title": "교원·조직",
+        "summary": "군 휴학생 원격수업 내실화·대학 증명서 비용 완화…12대 청년 교육정책 제안 · 대교협 세종·교직원공제회 전북으로 교육부 관련 10곳 이전 [2차 공공기관 이전] · 군 휴학생 원격수업·교원 생활지도 지원 강화…청년들이 제안한 12대 교육정책",
+        "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
         "sources": [
-          "더쎈뉴스",
-          "에듀인사이드",
-          "충청시사신문"
+          "파이낸셜뉴스",
+          "파이낸셜뉴스 on MSN",
+          "피앤피뉴스"
         ]
       }
     ],
