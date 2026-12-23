@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-22T03:23:55.171Z",
+  "generatedAt": "2026-12-23T01:33:15.771Z",
   "retentionDays": 30,
   "days": [
+    "2026-12-23",
     "2026-12-22",
     "2026-12-21",
     "2026-12-20",
@@ -27,10 +28,278 @@
     "2026-11-27",
     "2026-11-26",
     "2026-11-25",
-    "2026-11-24",
-    "2026-11-23"
+    "2026-11-24"
   ],
   "items": [
+    {
+      "id": "b685d32ab4f1",
+      "title": "AI 시대 대학교육·신뢰 재설계… 국회 토론대 오른다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ubWwwNUh5RjFLVmJ0RkRoM1pBeGRUblJFN09lV3d1TDNWVmFLbHZ4V0dxQS1Vd0xRdVNmM2ltT2hyMXhwTXQ5Vlk5aGlnZEZBNklzWUFhQWxtQVRmbUQ2dE13RGN5Zw?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-23T00:48:55.000Z",
+      "description": "AI 시대 대학교육·신뢰 재설계… 국회 토론대 오른다 한국대학신문",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 77,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "bf26843e4635",
+      "title": "[분석] 정부의 태양광 확대에 교육교부금 6237억…다른 교육사업은 어쩌나",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxQ2VxcTJDbzFyTWxXTTVnMTh1YUUtMmVTeHZmbWxWRXM5OXRFUzZtUHVFWHBnbVBsLWZJcjc1dzM0ZFRCUkQ0ZEVCTWJ6c0JFTG00ckdMRmNEdW8?oc=5",
+      "source": "더에듀",
+      "kind": "domestic",
+      "publishedAt": "2026-12-23T00:16:14.000Z",
+      "description": "[분석] 정부의 태양광 확대에 교육교부금 6237억…다른 교육사업은 어쩌나 더에듀",
+      "category": "재정·법령",
+      "feedProvider": "google",
+      "policyRelevance": 77,
+      "score": 92,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "2f8abf2d1931",
+      "title": "교육부, 대입 정시모집 앞두고 원서접수 안정성 강화 방안 마련",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQlppUWZDbkwwbHJ6MFNHRjhBMlBuSFpUTks4SEItZ3B6WUJaMDJFNUxuNVZBay1nczYxMU9xTFVfS2tIZzkzV3pUeDY0Y2FOekhrUHk2bTJkRUZ6ZnVmTjBzN2RfcmpSNVprRXExZFdPTzF2SHN6eGtJLV9mbEc5NXRQYTJiN0F1eTFjMmRDcm1TMDl1UlkwRzBrNG1xenh6ajlxV1Y0NTdvRVZXcE14ZDhfUkVXQUVpejFzSFZYLVJzV0p5X1JVenF4eXdMbUNiVFZ0MUV3bHBSeFdpSEVJbndhdVhaVFI2ZEhLb2liY3NPTFFWOUw0SGV4eTZqZDF5cy00dmZQZkxPS2xxNUNMc0lTRmdUMzg0MzdkVkdOUDEtQWc?oc=5",
+      "source": "데일리안",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T23:55:00.000Z",
+      "description": "교육부, 대입 정시모집 앞두고 원서접수 안정성 강화 방안 마련 데일리안",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 86,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "070c128aa6c3",
+      "title": "“내 수능 점수로 어느 대학 갈까”…EBS서 무료로 합격 예측",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0dzeHFmbVFkNDhXYTg3ekhSWG1SQUZaQU91LWRMOW5mb0p0T3BQN0x5VHdFQmt4TnVZUmpZckQ1M21iNEY1MGgxUms3bUhVZk1NS1VIaW9hajBQUjM3Q3VsaTlkbWFXYUN1azQ5eVJOYzBKTHN2NlFZYVp5X2FtMw?oc=5",
+      "source": "이데일리",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T17:15:03.000Z",
+      "description": "“내 수능 점수로 어느 대학 갈까”…EBS서 무료로 합격 예측 이데일리",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 75,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "ff8c8b33142c",
+      "title": "현안 쌓이는데 수장은 없다…교육부 ‘리더십 공백’ 장기화 우려",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131901",
+      "source": "투데이신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T12:56:00.000Z",
+      "description": "【투데이신문 박효령 기자】교육부 장관 공석이 한 달 넘게 이어지면서 교육정책을 총괄할 컨트롤타워 부재에 대한 우려가 커지고 있다. 대학입시와 학교 안전, 인공지능(AI) 부정행위 대응 등 주요 교육 현안이 산적한 만큼 조속한 후임 인선을 통해 업무 공백을 해소해야 한다는 목소리가 나온다. 다만 연내 후임 장관 후보자가 지명되더라도 실제 임명까지는 상당한 시 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "c98c37062cf0",
+      "title": "김정재 의원, 포스텍 연구중심의대 설립 위한 고등교육법 개정안 발의",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095315",
+      "source": "경북일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T10:21:00.000Z",
+      "description": "포항지역 숙원사업인 연구중심의과대학 설치 기반 마련을 위한 고등교육법 개정안이 국회에 발의됐다.국민의힘 김정재(포항북) 국회의원은 22일 의사과학자 양성을 위한 연구중심의과대학의 설치 근거와 별도 입학정원 결정 제도를 마련하는‘고등교육법 일부개정법률안’을 대표발의했다고 밝혔다.김의원에 ...",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 87,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "184ff7f91409",
+      "title": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOOXpNMVN4Mk1tbXZvLXZfSmk4V1FWeVlnYzdqek9RaDRld1lSNkdGd0E1a3ltZFFEdkRlNnc5Um1panJUNjA4T0huNVRrd1hQaVJweHZ4WFg0WnBzQU1fSlFWVWdqUW8ySlBWZnN0N3NDVWx4RFpvaEh1ZjZHX1MxZ1Mxcl9mMXpPVzliZTNSYU9aaHRLV0tzcEZvSUcwUGdZSncxVFRqOXY2bDM1a0lvcGJrb2FwYkJZZHk4SjNWMDNZeVFmd3M2dGZOeWZfYmp3VExhVjVzY1hZNEE3MlBlUk5malkyQUE1WExkUVhDQ2tvYzlSMmlKUGMtdVY2ZHVqMktENEczTS1BSWRrX0lOWGRpMlg1Z9IBmwJBVV95cUxOcHdybXZhdHgyaVlzR1lKRlcwazhSOHdDOHNfeDdFU1piNy1oSHdvWHhIU2hoV3Y4aE1XWjhSbEZadEZBbU95ZzdnSXJjbndJM0NTLWtXUVluQi1jNUNNYnlSbG1sTUF1ZGFHM1ZDbVZJZXVDajZIaEl1emc2ZWxOV3FDMzAwaGVZREg0dURGQTNlVUJRWGh3VUtsTnlSVkdlSk93UzNCQU4ya3E1ZHpKREd3ZEpKVXZsMThwUWQyS1U4WUYzTGRic1k1aFRRMnd3OGkwQ2RDdHJmZUdZVEJTOV9LYlFuOTBUMVBNQ21lOGU1d0xhYmd1Yk9BRjExUURkemtrQ0QweWozWmdMRWNmUUhNLXFwY2hzZkxr?oc=5",
+      "source": "Education Times",
+      "kind": "foreign",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "description": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records? Education Times",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 44,
+      "score": 75,
+      "originalTitle": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
+      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나요?",
+      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 학생이 입학 자격을 상실할 수 있나? 에듀케이션 타임스",
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "0df45fe8447a",
+      "title": "부모·자녀가 함께 AI 사용 원칙 정한다… 교육부 청년자문단, 12대 정책 제안",
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158734",
+      "source": "베이비뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T09:43:00.000Z",
+      "description": "부모와 자녀가 함께 가정 내 인공지능(AI) 사용 원칙을 정하도록 돕는 '가정 내 AI 윤리교사 프로젝트'가 교육부 청년자문단의 정책 제안으로 나왔다. 학생의 안전한 AI 활용을 지원하고 가정에서부터 AI 윤리교육을 실천할 수 있도록 돕겠다는 취지다. 교육부 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "e90f0e2bd7dc",
+      "title": "대구광역시 달성군, 35개 아동돌봄시설 맞춤형 영어교육 결실…성과발표회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45UzhpUjRCRE9Qa3c5Ym9VZHh4LWVEb1dnVm5qRHVUbklhMTBhUC15VzBXb2MzSENCQ2hMRHdaWHpxY2dFVHlNWkxLbjhZRVJQeThSMVN0ZTB0WklmYnBNTlZQVmlCZUwt?oc=5",
+      "source": "더쎈뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T08:39:36.000Z",
+      "description": "대구광역시 달성군, 35개 아동돌봄시설 맞춤형 영어교육 결실…성과발표회 개최 더쎈뉴스",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 76,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "7eec826ad1f3",
+      "title": "울산 3명, 대한민국 인재상 수상…\"AI·로봇 분야 성과\"",
+      "url": "https://www.fnnews.com/news/202612221602374694",
+      "source": "파이낸셜뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T08:02:00.000Z",
+      "description": "[울산=뉴시스] 사진 왼쪽부터 방재훈 UNIST 학생, 이광해 동부초등학교 교사, 전하영 방어진고등학교 학생. (사진=울산시 제공) [email protected] *재판매 및 DB 금지 [울산=뉴시스] 구미현 기자 = 울산 지역 인재 3명이 학술연구와 교육·로봇공학 분야에서 두각을 나타내며 '2026년 대한민국 인재상' 수상자로 선정됐다. 울산시는 교육부 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 45,
+      "score": 77,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "ccdae40ce69d",
+      "title": "2027정시 경쟁률 '막판 깜깜이 3시간에 발표는 다음날' .. '수요자 친화 포기한 거꾸로 행정' 교육부",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9waUVHSy1jYTlSd09MaXB0YzdZcGpYM0tCazV0LVpDYVRGbFFCVVRhMUo5LTd2QUdkb2tlSGZwbU5NRm9yUWh0TlhUeGhCRW9WOXZkZndsenMwYWR0WktYdlZHYTZlWFo5d2NDVQ?oc=5",
+      "source": "베리타스알파",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T07:37:41.000Z",
+      "description": "2027정시 경쟁률 '막판 깜깜이 3시간에 발표는 다음날' .. '수요자 친화 포기한 거꾸로 행정' 교육부 베리타스알파",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 77,
+      "score": 92,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "d3246d79e237",
+      "title": "[키워드로 본 교육]제도와 현장의 엇박자⋯2026 교육계 흔든 4대 쟁점",
+      "url": "https://www.metroseoul.co.kr/article/20261222500967",
+      "source": "메트로신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T07:35:00.000Z",
+      "description": "2026년 교육계는 제도의 속도와 현장의 체력이 어긋나며 진통을 겪었다. 인공지능(AI) 확산에 따른 평가 공정성 논란부터 대입 개편, 지역 인재 확보 경쟁, 교육재정 갈등, 조기 사교육 규제까지 굵직한 화두가 이어졌다. 기술과 제도는 빠르게 바뀌었지만 이를 현장에 안 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 42,
+      "score": 84,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "bddff49da3d5",
+      "title": "산업체 경력으로 대학학점 인정… 고등교육법 시행령 개정안 통과",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%82%B0%EC%97%85%EC%B2%B4-%EA%B2%BD%EB%A0%A5%EC%9C%BC%EB%A1%9C-%EB%8C%80%ED%95%99%ED%95%99%EC%A0%90-%EC%9D%B8%EC%A0%95-%EA%B3%A0%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95-%EC%8B%9C%ED%96%89%EB%A0%B9-%EA%B0%9C%EC%A0%95%EC%95%88-%ED%86%B5%EA%B3%BC/ar-AA2k5W2Z",
+      "source": "조선에듀 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T07:13:00.000Z",
+      "description": "성인들의 대학 재교육 활성화와 지역인재 양성을 위한 ‘고등교육법 시행령’ 일부개정령안이 국무회의를 통과했다.교육부는 22일 열린 국무회의에서 ‘고등교육법 시행령’ 일부개정령안이 심의·의결되됐다고 밝혔다. 이번 개정령에서는 성인들의 재교육 활 ...",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 96,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "13e9813840fa",
+      "title": "전남·광주지역대학교 총장협의회, 지역 대학 협력과 미래산업 인재 양성 방안 논의",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81YmVMZ1lWdkk0Ri1IQVE1ckFmOEs0MTlPTFlHWU1RRjZyM2tYWkZhbEViemdmbXBVc1VCSllubENQNmFkUlhWZExlN29sU3lFYmtDOXAzTU9CTEFkR1hDTm9aQjZXdVF1MDJxMg?oc=5",
+      "source": "서울뉴스통신",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T06:40:16.000Z",
+      "description": "전남·광주지역대학교 총장협의회, 지역 대학 협력과 미래산업 인재 양성 방안 논의 서울뉴스통신",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 52,
+      "score": 76,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "217461a68dfc",
+      "title": "'교육부 장관 공백' 한 달…서울대 10개부터 수능 AI 부정행위 대책까지, 새 장관 앞 현안 9가지",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmZVljRmtQaVgwZnJGekpqb2ZLdmRfZ0wzMElGb01BSHhpVXBwLWpZRkdJbUFZWWtoRXJfRTZ1X255QTZUX3cwVzhqTmk3SFVlS1l5OWd2X2NMLS1lQmlBcm0zc2J5QQ?oc=5",
+      "source": "교육을 비추다",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T06:13:58.000Z",
+      "description": "'교육부 장관 공백' 한 달…서울대 10개부터 수능 AI 부정행위 대책까지, 새 장관 앞 현안 9가지 교육을 비추다",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 90,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "e1a1bc1762c9",
+      "title": "인천시교육청, 디지털튜터 지원 확대…190개 학교 운영 성과 2027년 사업에 반영",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlTnZEUi1PdWZxWWdJNm9BbU9YQXVfVmZhVDlVM1FyX2NhV0sxS0djTEJHZExFMzhURm5Ca0xxSHI5NHp1dFAwYzZkQ1FleEtONTRvSkw3VEtPVnFGMXR3?oc=5",
+      "source": "자치의정브리핑",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T05:46:33.000Z",
+      "description": "인천시교육청, 디지털튜터 지원 확대…190개 학교 운영 성과 2027년 사업에 반영 자치의정브리핑",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "33210772b962",
+      "title": "교육부 청년자문단, 교육정책 12개 과제 제안",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCVERsM2ZwQmd1bWFyc2haWVlTVG9zb1JLNHBVakp0N0JSQTdnd0xrci0wNWR3VWxRV3plaVZJUUFFeTJxcFNtd1FmbnpFcUFnLWNraERQZzBRdjZjVmdqOF9USUdDdnZiMUpn?oc=5",
+      "source": "라이센스뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T05:40:00.000Z",
+      "description": "교육부 청년자문단, 교육정책 12개 과제 제안 라이센스뉴스",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 82,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "acea3669e085",
+      "title": "경남 AI교육 선도학교 최대 156곳 추진…학교별 교육과정·책임 있는 활용 지원",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVE80UEIwTVJVbFVvRElXSmVRM3N3RHJGd2syY3Y4azYzVWlBc2NRUkdIc0d1ejl5VEpCU0wtWlhZLVdGZDhrb0JOTVJHOHItQnVYQVB4Wnc3OHpZV2dtOVo5V2dTNDc2?oc=5",
+      "source": "에듀인사이드",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T04:51:19.000Z",
+      "description": "경남 AI교육 선도학교 최대 156곳 추진…학교별 교육과정·책임 있는 활용 지원 에듀인사이드",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 76,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "d3ff6e437e11",
+      "title": "하마평 쏟아지더니 ‘뚝’… “교육부 장관 제3의 인물 검토 가능성”",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yTVRfV2RzNmxqdXBUX056NDlRcU50S1p4R1pSdlFUVHJmLXJzSzNGSWE4cU5qUWRxRldxOUdUdEpKeDI0Zjc3V2tYOVpzb3dHZDNwX3dSX2tJU3dHTm1KM25qbEl4UQ?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T04:39:55.000Z",
+      "description": "하마평 쏟아지더니 ‘뚝’… “교육부 장관 제3의 인물 검토 가능성” 한국대학신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 73,
+      "snapshotDate": "2026-12-23"
+    },
     {
       "id": "60e040ff14ea",
       "title": "Korea revises university admissions rules to prevent disruptions and unfairness",
@@ -44,9 +313,9 @@
       "policyRelevance": 44,
       "score": 79,
       "originalTitle": "Korea revises university admissions rules to prevent disruptions and unfairness",
-      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정",
+      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입시 제도 개정",
       "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 조선비즈",
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "bdda8742e5d2",
@@ -60,7 +329,7 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 73,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "6d084d09f0af",
@@ -74,7 +343,21 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 82,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "75bba8392047",
+      "title": "교육부, 4,650억 투입해 대학생 6만명 경력 지원",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YZm5Mb0VObDNlMl82N250UEtHaGRRRUxMcFVBbUxkWTlob1E5QUlyUXNId0ZsT3VWWE1YVmFzZDdTOUlpUElMMnpLOHNCazVfLWd5RnBBcXVxcVRSQjNHa0V5SDhldlVOTHFGdlF30gFwQVVfeXFMTUdOR1cyNFlXWTB2ZC1za3oyd2N2dHB3dUtSN3VzZ1Q3N0J6cEtnN1pyY2ZDY3cwdGQxSndsSF9CVl9IZ0IwLU5kYWV2UzN4OGNSc1piM2l1NzU3aDlEWmRtREwzM0N5Rzh0N1Y2TkJhdA?oc=5",
+      "source": "대학IN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T01:45:58.000Z",
+      "description": "교육부, 4,650억 투입해 대학생 6만명 경력 지원 대학IN",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 73,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "41ee73520548",
@@ -87,8 +370,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 87,
-      "score": 96,
-      "snapshotDate": "2026-12-22"
+      "score": 86,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "8dd2b2870c1b",
@@ -101,8 +384,21 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-22"
+      "score": 76,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "767a652038af",
+      "title": "「고등교육법 시행령」 일부개정령안 국무회의 통과",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108145&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "재정·법령",
+      "policyRelevance": 100,
+      "score": 109,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "457bc99fcca7",
@@ -114,8 +410,8 @@
       "description": "교육부 공식 보도자료",
       "category": "입시·사교육",
       "policyRelevance": 100,
-      "score": 119,
-      "snapshotDate": "2026-12-22"
+      "score": 109,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "c60023a7e499",
@@ -127,8 +423,8 @@
       "description": "교육부 공식 보도자료",
       "category": "기타",
       "policyRelevance": 100,
-      "score": 119,
-      "snapshotDate": "2026-12-22"
+      "score": 109,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "255ead572271",
@@ -140,8 +436,8 @@
       "description": "교육부 공식 보도자료",
       "category": "기타",
       "policyRelevance": 100,
-      "score": 115,
-      "snapshotDate": "2026-12-22"
+      "score": 105,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "447132640ef3",
@@ -153,8 +449,8 @@
       "description": "교육부 공식 보도자료",
       "category": "기타",
       "policyRelevance": 100,
-      "score": 115,
-      "snapshotDate": "2026-12-22"
+      "score": 105,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "e833cad119fd",
@@ -166,8 +462,8 @@
       "description": "교육부 공식 보도자료",
       "category": "기타",
       "policyRelevance": 100,
-      "score": 115,
-      "snapshotDate": "2026-12-22"
+      "score": 105,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "9f59b2a72d7a",
@@ -180,8 +476,36 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 75,
-      "snapshotDate": "2026-12-22"
+      "score": 65,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "a01bd614bb66",
+      "title": "군 휴학생 원격수업 내실화·대학 증명서 비용 완화…12대 청년 교육정책 제안",
+      "url": "https://www.fnnews.com/news/202612220600532544",
+      "source": "파이낸셜뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "description": "(서울=뉴스1) 조수빈 기자 = 교육부 2030청년자문단이 군 휴학생의 원격수업 제도 내실화와 대학 증명서 발급 비용 부담 완화, 비선호지역 근무 교원 지원 등 12개 교육정책을 제안한다. 교육부는 이를 향후 교육정책 수립과 추진 과정에 반영할 계획이다.",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 86,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "c7079ec7791d",
+      "title": "가정 내 AI 윤리교사부터 대학 교육 지원까지… 2030 청년, 교육 정책 제안",
+      "url": "https://news.unn.net/news/articleView.html?idxno=603024",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "description": "[한국대학신문 주지영 기자] 20·30 청년들이 직접 발굴한 교육정책을 공유하는 자리가 마련된다. 교육부는 청년들의 정책 제안을 향후 교육정책 수립·추진 과정에 반영할 방침이다.교육부는 22일 코트야드 바이 메리어트 세종에서 ‘교육부 2030청년자문단 성과공유회’를 개최한다.이번 성과공유회는 2030 청년자문단의 연간 활동 성과를 공유하고 청년들이 발굴한 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 76,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "7e3de9eff075",
@@ -194,8 +518,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-22"
+      "score": 72,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "c7079ec7791d",
@@ -236,8 +560,22 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-22"
+      "score": 76,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "0f52e1c27efa",
+      "title": "부천시, 'AI 문화창작·시민 정책참여' 전국 인정…문화정책 2관왕 달성",
+      "url": "https://www.msn.com/ko-kr/news/news/%EB%B6%80%EC%B2%9C%EC%8B%9C-ai-%EB%AC%B8%ED%99%94%EC%B0%BD%EC%9E%91-%EC%8B%9C%EB%AF%BC-%EC%A0%95%EC%B1%85%EC%B0%B8%EC%97%AC-%EC%A0%84%EA%B5%AD-%EC%9D%B8%EC%A0%95-%EB%AC%B8%ED%99%94%EC%A0%95%EC%B1%85-2%EA%B4%80%EC%99%95-%EB%8B%AC%EC%84%B1/ar-AA2k53Tv",
+      "source": "스포츠동아 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T18:17:43.000Z",
+      "description": "AI영상교육센터부천 문화기술·디지털전환 분야 최우수상, 문화정책협의체 우수상청소년·장애인 등에 AI 영상 제작 기회 제공, 디지털 문화 격차 해소 추진부천시가 AI 기반 문화창작 교육과 시민 주도형 문화정책을 통해 시민의 문화 참여 기회를 넓히고 지역 문화정책의 경쟁력을 인정받아 전국 평가에서 2개 분야 수상의 성과를 거뒀다.부천시는 한국매니페스토실천본부가 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 42,
+      "score": 66,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "fc09a925f713",
@@ -250,8 +588,22 @@
       "category": "기타",
       "feedProvider": "bing",
       "policyRelevance": 55,
-      "score": 82,
-      "snapshotDate": "2026-12-22"
+      "score": 72,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "499a42b2a2f1",
+      "title": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwZGZKMVFLajBKc1FsNzg3a1FKS3BjWWY5RXZrRXo1RWtnM2tsNlFZeS1GRlgtYkExSnRaVjZpOWZWenJ1QnRGTHpUenZUTTVKSXdHbTlIamFHUVVRQW5heTZn?oc=5",
+      "source": "미주중앙일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T15:02:00.000Z",
+      "description": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능 미주중앙일보",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 69,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "d0a5f69ff15f",
@@ -292,8 +644,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-22"
+      "score": 72,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "53e5320c7ef3",
@@ -306,8 +658,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 87,
-      "score": 96,
-      "snapshotDate": "2026-12-22"
+      "score": 86,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "6905ed2842e6",
@@ -348,8 +700,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 87,
-      "snapshotDate": "2026-12-22"
+      "score": 77,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "5b7ed5309e60",
@@ -362,8 +714,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 47,
-      "score": 78,
-      "snapshotDate": "2026-12-22"
+      "score": 68,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "f8d62c1a5f8b",
@@ -380,6 +732,20 @@
       "snapshotDate": "2026-12-22"
     },
     {
+      "id": "dba986d2e4cd",
+      "title": "전남광주교육청, 반도체 인재양성 이끌 교원 전문성 강화",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aMlVUVnZRdHJXSmp5b1lqNDI1ZzN6dm9kTFJVVDlNY1ZYdkkybEdnakd4LUN2REhGWnZfd0xIbDc5ckMwZDFJWDNsWEtndGpqOS10STh1cDM4aEhX?oc=5",
+      "source": "누리일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T07:31:39.000Z",
+      "description": "전남광주교육청, 반도체 인재양성 이끌 교원 전문성 강화 누리일보",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 67,
+      "snapshotDate": "2026-12-23"
+    },
+    {
       "id": "c0f30808f265",
       "title": "전남광주특별시교육청, 교원 교육활동 침해 ‘원스톱’ 지원한다",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlb2l2VkhBRlQ3emJ0VWUta1ZCNzB4MFJ1eExCbVNJUFozNE1nT2dIdnRtRjNJbTdjd3BVb0IzOWJGMUlPZVpTX0ZBS05LX3NHWE1aY0l2Q21DQWE5?oc=5",
@@ -390,8 +756,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2026-12-22"
+      "score": 67,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "447897dd341a",
@@ -418,8 +784,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 87,
-      "snapshotDate": "2026-12-22"
+      "score": 77,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "fa04a7faed65",
@@ -446,8 +812,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-22"
+      "score": 72,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "a8bcadfe3bae",
@@ -460,13 +826,13 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 87,
-      "snapshotDate": "2026-12-22"
+      "score": 77,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "a5fba802398a",
       "title": "제주도교육청, 교육재정 확충 추진단 출범…외부 재원 확보·재정 다변화 추진",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWmF1RmF1dzNWMlZ6TkN2d0wwM0NlSm90QWExN19hUE9XdE1KWlE4c01Ba3ptMldkSHpnWjN0MWpHZTM4STNxWjVzZ1VVYjhKbXp3YVBGNE91eVNoazl2STY0UUs2VjJkOFkw0gFuQVVfeXFMUHJoUzA3bjg1Z0VuYlZ2Y1ZVTGY2bGVhVmpwN3YyR3N5c3EzUkZkTGZtY3NEaFJkQnVXdTIwVkdCcnRta2VtSWk5T3g1VXpBZUJJUzlMNnQ4SFRkcGttSzBFV1VvREdTcHNKSXJhRVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05VEtYel9ESVFOdE0tb0Z0SXR2LVRvUkNLbGtDT28yWTNUaVRaRzhFMXNiY2t5aUtzbEM1T0hLZXBnVUFjVDdNcVRDLVpnOHQ5dW1XWFZXLU83djl6MzFlUUpIVFVDT3FhSlHSAW5BVV95cUxQcmhTMDduODVnRW5iVnZjVlVMZjZsZWFWanA3djJHc3lzcTNSRmRMZm1jc0RoUmRCdVd1MjBWR0JydG1rZW1JaTlPeDVVekFlQklTOUw2dDhIVGRwa21LMEVXVW9ER1Nwc0pJcmFFUQ?oc=5",
       "source": "제주뉴스",
       "kind": "domestic",
       "publishedAt": "2026-12-21T06:11:48.000Z",
@@ -474,8 +840,8 @@
       "category": "재정·법령",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 88,
-      "snapshotDate": "2026-12-22"
+      "score": 78,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "b3eb0bbaa48e",
@@ -502,8 +868,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-22"
+      "score": 76,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "b9544f1f137b",
@@ -516,8 +882,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 90,
-      "snapshotDate": "2026-12-22"
+      "score": 80,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "0723955c31cc",
@@ -530,8 +896,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2026-12-22"
+      "score": 76,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "8e82d4117d17",
@@ -559,7 +925,7 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 70,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "32a5cfbfd251",
@@ -573,7 +939,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "55e4f5eb60f1",
@@ -587,7 +953,7 @@
       "feedProvider": "google",
       "policyRelevance": 87,
       "score": 86,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "a24d282afb2f",
@@ -603,8 +969,22 @@
       "score": 65,
       "originalTitle": "Korea plans to close school violence loopholes in university admissions",
       "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점을 보완할 계획",
-      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 Chosunbiz",
-      "snapshotDate": "2026-12-22"
+      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점을 보완할 계획이다. 조선비즈",
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "a878f2032d0e",
+      "title": "[파워인터뷰] 박기현 테크빌교육 에듀테크부문 대표 \"공교육 특화 AI…학교·교육청으로 사업 확대\"",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sd1lETzRlN0VZRnI0c205NFl6NHROOXFhMG5fSjdyclpmdHZXSkRaRVpGSEtlUDVISGh0bnlfcnVETG1HVHppRF9hSDY5TWhSUGluc1JGeHdsd3VKZ1ljMWZzR1RRSGpo?oc=5",
+      "source": "팍스경제TV",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T01:45:55.000Z",
+      "description": "[파워인터뷰] 박기현 테크빌교육 에듀테크부문 대표 \"공교육 특화 AI…학교·교육청으로 사업 확대\" 팍스경제TV",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 57,
+      "score": 73,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "5df79ee7b73d",
@@ -618,7 +998,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "3f6fe599e225",
@@ -632,7 +1012,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "7ad62fbabc5c",
@@ -646,7 +1026,7 @@
       "feedProvider": "bing",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "27eedbb591bd",
@@ -660,7 +1040,7 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 71,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "4771d4155ded",
@@ -674,7 +1054,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 72,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "3c614e906930",
@@ -687,7 +1067,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "15631fdafb35",
@@ -700,7 +1080,7 @@
       "category": "고등교육",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "fec2a7912e3f",
@@ -713,7 +1093,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 105,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "3135bb48282d",
@@ -727,7 +1107,35 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "a2ed1ef7e7ab",
+      "title": "사탐런 불붙이는 통합수능?...주요 대학들 \"성적 높은 1개 과목만\"",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNWkFFRzZDcDhXdU9SOThpZGZubXFVVnlud3VWUVBueWpxX2pXSl8xNW90Nko0NlRwNUdOa1FEdFowM2cxdGNtQV9jNmhxQTI0d1RrLTI3QUJfZnl4Vi05LW1oTDNDTzlsN3fSAW9BVV95cUxNY3hOcUx3NGN2WFladzl1UXNHQnFuZVFDR1A0MEdnbG8zRlg5bW0wRDhwSGRRdkVIdlB1NzJvdjM3eC0xX0pNUTgyWlBUSExyT0lGUUljQkJjeC0wMFpINXJHNlhNeFVYTFlhRGVWdms?oc=5",
+      "source": "머니투데이",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T23:50:12.000Z",
+      "description": "사탐런 불붙이는 통합수능?...주요 대학들 \"성적 높은 1개 과목만\" 머니투데이",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 65,
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "f1864a3d0500",
+      "title": "경북교육청, 지방교육재정 운용 성과 입증... 2년 연속 우수기관 선정",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B2%BD%EB%B6%81%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%A7%80%EB%B0%A9%EA%B5%90%EC%9C%A1%EC%9E%AC%EC%A0%95-%EC%9A%B4%EC%9A%A9-%EC%84%B1%EA%B3%BC-%EC%9E%85%EC%A6%9D-2%EB%85%84-%EC%97%B0%EC%86%8D-%EC%9A%B0%EC%88%98%EA%B8%B0%EA%B4%80-%EC%84%A0%EC%A0%95/ar-AA2k1idX",
+      "source": "프라임경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T18:02:51.000Z",
+      "description": "[프라임경제] 경북교육청이 한정된 교육예산을 효율적으로 관리하고 집행한 성과를 인정받아 교육부 지방교육재정 평가에서 2년 연속 우수기관으로 선정됐다.이에 따라 내년도 교육사업에 활용할 수 있는 ...",
+      "category": "재정·법령",
+      "feedProvider": "bing",
+      "policyRelevance": 65,
+      "score": 76,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "0fda090f43a4",
@@ -741,7 +1149,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "b8f389e6945c",
@@ -754,11 +1162,11 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 53,
-      "score": 75,
+      "score": 65,
       "originalTitle": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
-      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다.",
+      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 수렴하고 있습니다.",
       "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn",
-      "snapshotDate": "2026-12-21"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "e445ede68292",
@@ -786,7 +1194,7 @@
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "cdabca7cd81a",
@@ -800,7 +1208,7 @@
       "feedProvider": "bing",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "5b20b2c871bf",
@@ -814,7 +1222,21 @@
       "feedProvider": "bing",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
+    },
+    {
+      "id": "c9916c172f0a",
+      "title": "제주대, 양덕순 총장 취임 후 첫 행정조직 개편...‘대학 경쟁력 강화’ 체질 개선 단행",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SGQzaUt3MnJReTFtM1E0UkFnc3A2dkIyMzZneDR4RDZ1cFRsUllWQWdvcWpoOU1hWFJtdk16LVdDenIycmZIM0pWTFZzV0JkM09aNXU1ZDgzUkxoa2V0Ym1WWXZYX05XMWVuTw?oc=5",
+      "source": "일간제주",
+      "kind": "domestic",
+      "publishedAt": "2026-12-20T11:29:15.000Z",
+      "description": "제주대, 양덕순 총장 취임 후 첫 행정조직 개편...‘대학 경쟁력 강화’ 체질 개선 단행 일간제주",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 65,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "2a147e35a8df",
@@ -828,7 +1250,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "324bbdea3574",
@@ -842,7 +1264,7 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 90,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "bf386419aba3",
@@ -856,7 +1278,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 76,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "18656a9d7188",
@@ -869,8 +1291,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 75,
-      "snapshotDate": "2026-12-21"
+      "score": 65,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "2051cc0b18c6",
@@ -912,7 +1334,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 80,
-      "snapshotDate": "2026-12-22"
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "d6c7005aec96",
@@ -952,8 +1374,8 @@
       "description": "교육부 공식 보도자료",
       "category": "유·초중등",
       "policyRelevance": 100,
-      "score": 105,
-      "snapshotDate": "2026-12-22"
+      "score": 95,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "f128c014e4bb",
@@ -7993,425 +8415,6 @@
       "policyRelevance": 52,
       "score": 56,
       "snapshotDate": "2026-12-06"
-    },
-    {
-      "id": "3908a5e025e0",
-      "title": "교육부, AI 시대 미래인재 교육 방향 논의…3일 국제포럼 개최",
-      "url": "https://www.mt.co.kr/policy/2026/12/02/2026120214350095724",
-      "source": "머니투데이",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T06:40:00.000Z",
-      "description": "오는 3일 열리는 이번 포럼은 'AI 시대, 인재를 다시 그리다: 학습과 일의 변화하는 세계 속 교육의 새로운 역할'을 주제로 열린다. AI가 학습과 일의 방식을 빠르게 바꾸는 상황에서 미래 사회가 요구하는 핵심 역량과 교육의 역할을 논의하고 각국의 정책 경험을 공유해 교육 분야 국제 협력 확대 방안을 모색한다.",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 77,
-      "score": 82,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "64d398fad910",
-      "title": "‘수능 부정행위 시 10년간 응시 제한’ 법안 국회 교육위 통과",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zVnpuaUVoMkpubVkyaDREWlJqXzg2S2szQTJ5U0M5VkFzdWxFZEZrOFY4X0J0MkxSZjVZZDRsSVAzU1p6TTdDelBDVVY1OU5KeXFmWVhlQUdqeFB0LTkzNThWMEtxLVdWdW5RYXNJOG5uR3c2SlFnOA?oc=5",
-      "source": "부산일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T06:16:28.000Z",
-      "description": "‘수능 부정행위 시 10년간 응시 제한’ 법안 국회 교육위 통과 부산일보",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 70,
-      "snapshotDate": "2026-12-06"
-    },
-    {
-      "id": "7e2b83829e5e",
-      "title": "“장애인 평생교육, 선택 아닌 권리”…권영선 의정부시의원, 제도적 기반 마련 촉구",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SS2FZS2F4UHUwZWRDSEdxdWh3WlBjdEdUN0hIdnZGRGVRU015YzlGTlh2Q1N4SkZybTZLUUtfZjdUTmc5LURSUVFCOHZzc19adzR5UXVDX3ZRSjJEdjNhVGQ2dG9ya3NQLVVUMkZNSQ?oc=5",
-      "source": "일요서울i",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T05:03:23.000Z",
-      "description": "“장애인 평생교육, 선택 아닌 권리”…권영선 의정부시의원, 제도적 기반 마련 촉구 일요서울i",
-      "category": "지역·평생교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-06"
-    },
-    {
-      "id": "951bc2539db9",
-      "title": "교육정책에 2030 목소리 담는다…교육부, 청년자문단 17명 모집",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRE04YnFoQ1NNcFdVUHlmRXhyZXU0NDVpcWZrVVRlclpVR3JGWkI3MlJoeFV3Q1RLZmpwM19Xa1NmTUh3WHhEc2d0VUR4NEg2b0lkR3lndER2QQ?oc=5",
-      "source": "뉴스1",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T05:03:12.000Z",
-      "description": "교육정책에 2030 목소리 담는다…교육부, 청년자문단 17명 모집 뉴스1",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-06"
-    },
-    {
-      "id": "f186be660458",
-      "title": "교육부 2030청년자문단 17명 모집…AI 미래교육 등 4개 분야",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VZFhydmxnYmJQMFA1a01DbExvZWJTVXZkdjZ5TjVPT0hfeXJDUFEtTzlFeGI1clUyYUtuZXVIeV94d3BKQkNwaGhoUnlQTEE?oc=5",
-      "source": "https://www.didimkorea.net/",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T03:16:31.000Z",
-      "description": "교육부 2030청년자문단 17명 모집…AI 미래교육 등 4개 분야 https://www.didimkorea.net/",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 51,
-      "score": 60,
-      "snapshotDate": "2026-12-06"
-    },
-    {
-      "id": "369dbbd101f5",
-      "title": "성심당 빵 보관 문제 풀어준 지역대학…앵커, ‘지역 해결사’로 뛴다",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UaVM1dGVaRlAwTHNkOEk5cENhQnFkZ2xKT1MtUGpZallTT0g4RFRVamE5S0Q1LWdHTnR2MHBZMFlkZXRnNklQRUJYX3h4ZG9zUmhPLVRRcGZhdTFsLXJjNmE0Tk9BdGs?oc=5",
-      "source": "교수신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T03:00:00.000Z",
-      "description": "성심당 빵 보관 문제 풀어준 지역대학…앵커, ‘지역 해결사’로 뛴다 교수신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 71,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "1c960c86ce29",
-      "title": "삼척시 교육혁신 시동…학교 통합·미래캠퍼스 조성",
-      "url": "https://www.kado.net/news/articleView.html?idxno=2088819",
-      "source": "강원도민일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T02:21:00.000Z",
-      "description": "삼척시가 지난달 교육부 ‘2027년 교육혁신선도지역’ 선정에 이어 교육발전특구 시범지역 사업과 연계한 맞춤형 교육시스템 구축을 위해 ‘삼척형 K-12 교육체계 완성을 위한 공청회’를 개최해 교육계와 시민들의 관심을 모았다. 시는 2일 강원대 삼척캠퍼스 제5공학관 대강당에서 박상수 삼척시장, 김원학 시의장, 최기원 삼척교육장을 비롯한 사회단체장 등이 참석한 ...",
-      "category": "유·초중등",
-      "feedProvider": "bing",
-      "policyRelevance": 47,
-      "score": 64,
-      "snapshotDate": "2026-12-04"
-    },
-    {
-      "id": "a112a4005e47",
-      "title": "양산서 진학 어울림 연 경남교육청…학생·학부모 200명 참석",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZM1BwbGNLU2VzUmdHYlVWMjRGc0xrNGZKRnVMSGJlUVZZbkZ2SUtLcDVXeDRBWjFsTkRyZ010aGlXMEVxYUhXdGVmRGFPTHZ5OXhubFlyaFVEdnZTSEl0Q29DUEF4SEo0SFBLMtIBbEFVX3lxTE9ZM1BwbGNLU2VzUmdHYlVWMjRGc0xrNGZKRnVMSGJlUVZZbkZ2SUtLcDVXeDRBWjFsTkRyZ010aGlXMEVxYUhXdGVmRGFPTHZ5OXhubFlyaFVEdnZTSEl0Q29DUEF4SEo0SFBLMg?oc=5",
-      "source": "직썰",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T01:40:36.000Z",
-      "description": "양산서 진학 어울림 연 경남교육청…학생·학부모 200명 참석 직썰",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 63,
-      "snapshotDate": "2026-12-04"
-    },
-    {
-      "id": "44ea5c02360d",
-      "title": "전북교육청, 독서교육 정책·우수사례 전국에 소개",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tZF9rVGxoSWFoYk51bWxkd1Z3dVM5OVM5SWVRcGJGRThHZTVDQWpTU1VMa2FsRUwwdC1pUVFEWG9GSjBoRFRzUjdHM2JhS2Y3MWlFZW5EYWJfWW1GRVVINnRPd1ZmbXda?oc=5",
-      "source": "투데이안",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T01:36:39.000Z",
-      "description": "전북교육청, 독서교육 정책·우수사례 전국에 소개 투데이안",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "7b57bf1f827c",
-      "title": "의정부 장애인 평생교육 예산 0.1% 미만, 대비 과제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVno3VWlLS1NXLU01Z2tjcnRSeFdVVXRoYXI2RXhfc1FtTkpsTXJlNGhZT0RDTjIzazhEVzJ3Vk5GUmhkRjhfYnREbEVlb3hmUVJSNkY5N3lyd2hpUnJsQXA1cnY?oc=5",
-      "source": "서울경제TV",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T01:33:36.000Z",
-      "description": "의정부 장애인 평생교육 예산 0.1% 미만, 대비 과제 서울경제TV",
-      "category": "재정·법령",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "425e0ab6571f",
-      "title": "1만 3333명이 답했다…공교육과 사교육, 시간·공간 점유 경쟁 넘어 해법 모색",
-      "url": "https://www.msn.com/ko-kr/news/other/1%EB%A7%8C-3333%EB%AA%85%EC%9D%B4-%EB%8B%B5%ED%96%88%EB%8B%A4-%EA%B3%B5%EA%B5%90%EC%9C%A1%EA%B3%BC-%EC%82%AC%EA%B5%90%EC%9C%A1-%EC%8B%9C%EA%B0%84-%EA%B3%B5%EA%B0%84-%EC%A0%90%EC%9C%A0-%EA%B2%BD%EC%9F%81-%EB%84%98%EC%96%B4-%ED%95%B4%EB%B2%95-%EB%AA%A8%EC%83%89/ar-AA2iGPtD",
-      "source": "아주경제 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-02T01:15:04.000Z",
-      "description": "서울시교육청이 학생·학부모·교원 1만 3333명의 목소리를 담은 대규모 인식조사를 바탕으로 사교육 문제의 구조적 해법 모색에 나섰다. 정근식 서울시교육감은 공교육과 사교육이 학생의 시간과 공간을 점유하는 관계를 짚으며, 선행교육 등을 둘러싼 교육 주체 간 인식 차이와 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 71,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "9cb535e76576",
-      "title": "인공지능 시대, 인재를 다시 그리다 2026글로벌인공지능인재양성및교육토론회개최",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107951&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-02T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "AI·디지털",
-      "policyRelevance": 100,
-      "score": 95,
-      "snapshotDate": "2026-12-07"
-    },
-    {
-      "id": "640b9372a458",
-      "title": "지역이 만든 앵커 우수모델 공유, 초광역 협력으로 확산한다",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107949&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-02T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "지역·평생교육",
-      "policyRelevance": 100,
-      "score": 95,
-      "snapshotDate": "2026-12-07"
-    },
-    {
-      "id": "56e1732e4b90",
-      "title": "교육부·농림축산식품부, 농어촌유학 활성화 토론회(포럼) 공동 개최",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107948&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-02T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "기타",
-      "policyRelevance": 100,
-      "score": 95,
-      "snapshotDate": "2026-12-06"
-    },
-    {
-      "id": "88def0f4a55e",
-      "title": "세계시민교육의 미래, 학교 현장의 경험에서 찾는다",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107941&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-02T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "유·초중등",
-      "policyRelevance": 100,
-      "score": 95,
-      "snapshotDate": "2026-12-06"
-    },
-    {
-      "id": "87259459dc17",
-      "title": "AI·영화·지역사회 연계한 세계시민교육…교육부, 학교 현장 연구 성과 공유",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wakZFSHFpa3lUTW93Nk9NUGc3NkhrRkdLMnAybjF0WTlOS0VhUDV2bnNwbjZQdnFwMzBDZGRGcktjNTdxS2JBTmFCRC1iNEQzR1dpdG1n?oc=5",
-      "source": "피앤피뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T22:58:08.000Z",
-      "description": "AI·영화·지역사회 연계한 세계시민교육…교육부, 학교 현장 연구 성과 공유 피앤피뉴스",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 67,
-      "snapshotDate": "2026-12-04"
-    },
-    {
-      "id": "da7d57fd6eed",
-      "title": "교육부, 세계시민교육 수업 실천 사례 공유…전국 선도교사 90여 명 참여",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%84%B8%EA%B3%84%EC%8B%9C%EB%AF%BC%EA%B5%90%EC%9C%A1-%EC%88%98%EC%97%85-%EC%8B%A4%EC%B2%9C-%EC%82%AC%EB%A1%80-%EA%B3%B5%EC%9C%A0-%EC%A0%84%EA%B5%AD-%EC%84%A0%EB%8F%84%EA%B5%90%EC%82%AC-90%EC%97%AC-%EB%AA%85-%EC%B0%B8%EC%97%AC/ar-AA2iGFTp",
-      "source": "조선에듀 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T21:49:30.000Z",
-      "description": "교육부가 전국 교사들이 개발한 세계시민교육 수업 자료와 학교 현장 적용 사례를 공유하는 자리를 마련한다. 인공지능(AI)을 활용한 수업부터 지역 기반 교육과정 개발까지 다양한 연구 성과를 살펴보고, 2030년 이후 국제 교육 의제에 반영할 정책 과제 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 71,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "db3d5f5d8e3a",
-      "title": "Ministry of Education to Share Outstanding Region-Led Talent Development Models",
-      "url": "https://www.asiae.co.kr/en/article/2026120213180574957",
-      "source": "Asia Economy",
-      "kind": "foreign",
-      "publishedAt": "2026-12-01T20:18:00.000Z",
-      "description": "The Ministry of Education will share outstanding models of “region-led talent development,” in which local high schools, universities, businesses and ...",
-      "category": "기타",
-      "score": 30,
-      "originalTitle": "Ministry of Education to Share Outstanding Region-Led Talent Development Models",
-      "titleKo": "교육부, 우수한 지역 주도형 인재 육성 모델 공유 예정",
-      "summaryKo": "교육부는 지역 고등학교, 대학교, 기업 등이 참여하는 '지역 주도 인재 육성'의 모범 사례를 공유하고, ...",
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "a3db4f61d1b5",
-      "title": "의정부시의회 권영선 의원, “장애인 평생교육, 시혜 아닌 권리로 보장해야” 5분 자유발언",
-      "url": "http://www.jonghapnews.com/news/articleView.html?idxno=497495",
-      "source": "경인종합일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T19:50:00.000Z",
-      "description": "[의정부= 임재신 기자] 의정부시의회 권영선 의원(더불어민주당·장암동·신곡1·2동·자금동)이 장애인의 평생학습권 보장을 위한 의정부시의 선제적인 정책 대응을 촉구했다. 권영선 의원은 12월 1일 열린 의정부시의회 제349회 제2차 정례회 제1차 본회의에서 ‘장애인의 배움이 권리가 되는 도시 의정부를 위하여’를 주제로 5분 자유발언을 하 ...",
-      "category": "지역·평생교육",
-      "feedProvider": "bing",
-      "policyRelevance": 65,
-      "score": 82,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "db921b5a91b4",
-      "title": "제주대 특수교육과 신설 본격 논의…제주도교육청·제주대, 실무 전담팀 구성 추진",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbEVSS2ZRQ2ZJWE9BRWMwMHM0UTB4c3hKUUlQaXpHcWxMVGtBUjE0S2xlM3lSeFZxT0xiTGN0YU5Fb19VT1JZdGhuV3JweWRxNXZiU05ubERYRjNkUGZvX3VIbVV4Vk1HenBQZA?oc=5",
-      "source": "뉴스N제주",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T16:06:00.000Z",
-      "description": "제주대 특수교육과 신설 본격 논의…제주도교육청·제주대, 실무 전담팀 구성 추진 뉴스N제주",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 64,
-      "snapshotDate": "2026-12-04"
-    },
-    {
-      "id": "632cc40f3773",
-      "title": "South Korea rocked by AI exam cheating",
-      "url": "https://www.yahoo.com/news/world/articles/south-korea-rocked-ai-exam-233934733.html",
-      "source": "Yahoo",
-      "kind": "foreign",
-      "publishedAt": "2026-12-01T15:39:00.000Z",
-      "description": "South Korea has been \"gripped by fears\" of AI-enabled exam cheating, said The Guardian. Education officials have taken extraordinary measures to maintain the integrity of a crucial university entrance ...",
-      "category": "입시·사교육",
-      "score": 30,
-      "originalTitle": "South Korea rocked by AI exam cheating",
-      "titleKo": "AI 시험 부정행위로 발칵 뒤집힌 한국",
-      "summaryKo": "가디언은 한국이 AI를 활용한 시험 부정행위에 대한 \"우려에 휩싸여 있다\"고 전했다. 교육 당국은 중요한 대학 입학 시험의 공정성을 유지하기 위해 특별한 조치를 취했습니다...",
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "877d887f78ff",
-      "title": "제주대-도교육청, 정책·인재 양성 공동 협력 논의",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51OTU2Unh2RnJWS1pYbk9FbUxEYm9xNHdZTllzaFBIeHlFVnozd1hFQmRmaE5SelhJb2NoWW92OVdnbkg2blF5Z3ppRQ?oc=5",
-      "source": "아이뉴스24",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T13:28:26.000Z",
-      "description": "제주대-도교육청, 정책·인재 양성 공동 협력 논의 아이뉴스24",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "4f1e85e29cf8",
-      "title": "경남교육청, 2026년 다문화교육 정책학교 성과 나눔의 장",
-      "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=650717",
-      "source": "경남일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T12:48:00.000Z",
-      "description": "경상남도교육청 (교육감 권순기)은 30일 그랜드 머큐어 앰배서더 창원에서 도내 다문화교육 연구학교와 선도학교, 한국어학급 운영 학교의 관리자와 업무 담당자, 교원, 교육전문직원 등 300여 명이 참석한 가운데 ‘2026년 다문화교육 정책학교 성과 공유회’를 개최했다.",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 71,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "0a52d96a8973",
-      "title": "권순기 지방교육재정 특별위원장, 지방교육재정교부금 개편안 7대 문제점 제기",
-      "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=650718",
-      "source": "경남일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T12:48:00.000Z",
-      "description": "권순기 대한민국교육감협의회 지방교육재정 특별위원장 (경상남도교육감)은 정부의 지방교육재정교부금법 개편안에 대해 절차적 정당성 부족과 위헌 소지, 교육현장 여건 미반영 등 주요 문제점을 지적하며 전면 재검토를 촉구했다.",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 77,
-      "score": 86,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "8800e5aaa9b5",
-      "title": "South Korea's military academy merger faces opposition",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/01/military-academies-defense-reform-public-opinion/4061796169888/",
-      "source": "UPI",
-      "kind": "foreign",
-      "publishedAt": "2026-12-01T11:12:00.000Z",
-      "description": "South Korea's military academy merger faces opposition as a new task force launches, with critics questioning education plans and survey validity.",
-      "category": "기타",
-      "score": 30,
-      "originalTitle": "South Korea's military academy merger faces opposition",
-      "titleKo": "한국 육군사관학교 통합에 반발 목소리",
-      "summaryKo": "대한민국 육군사관학교의 통합이 새로운 태스크포스 출범과 함께 반발에 직면하고 있으며, 비판론자들은 교육 계획과 설문조사의 타당성에 의문을 제기하고 있다.",
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "77e586601432",
-      "title": "[현안] 의정부시의회 권영선 의원, '장애인평생교육법' 시행 앞두고 집행부 선제적 대응 촉구",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUV0hXVTlUQW10WThSbDFVYVNaMUxDdEE3UVFIcm1lZmZnSG9HUUYwSHhBYlJSVmYyMWU4dWJYZ0EzbFJmV2dqWnUxVl96eXB3MW9BMDJpdWJ5V05jVTV3aG5XcnE2SUJQN0VFaFdKWXE?oc=5",
-      "source": "더 데일리가드",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T10:45:00.000Z",
-      "description": "[현안] 의정부시의회 권영선 의원, '장애인평생교육법' 시행 앞두고 집행부 선제적 대응 촉구 더 데일리가드",
-      "category": "지역·평생교육",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 68,
-      "snapshotDate": "2026-12-03"
-    },
-    {
-      "id": "cca3e172824c",
-      "title": "교육부 2030 자문단, 청년의 목소리를 담은 분과별 정책 과제 제안",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KdTQzcnEwQ3JiVERQcFMzcHM3eUtwTFlrTk9zczEzQnBFX041Zk9JdXRsbFhuZWRUQW5vN3MwRnhSS0VGcUgtSHpDQzlUb3VELVFaRFdmUVIxcmpiVUtnMlRzcVlVb2x0QVNRLWJqQ2VMaEJoV2JpYW1hbw?oc=5",
-      "source": "서울Pn",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T08:18:52.000Z",
-      "description": "교육부 2030 자문단, 청년의 목소리를 담은 분과별 정책 과제 제안 서울Pn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "d039555050cc",
-      "title": "권순기 경남교육감 “지방교육재정 개편안 전면 재검토해야”",
-      "url": "https://www.pennmike.com/news/articleView.html?idxno=133168",
-      "source": "펜앤드마이크",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T08:08:00.000Z",
-      "description": "권순기 대한민국교육감협의회 지방교육재정 특별위원장(경상남도교육감)이 정부의 지방교육재정교부금법 개편안에 대해 절차적 정당성 부족과 위헌 소지 그리고 교육현장의 현실을 외면한 재정 배분 방식 등을 지적하며 전면 재검토를 촉구했다.권 위원장은 30일 배포한 자료를 통해 교육감협의회와 40 ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 77,
-      "score": 76,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "870f7aa829b8",
-      "title": "권순기 경남교육감, 교부금 개편안 '7대 문제점' 제기",
-      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722216",
-      "source": "뉴스프리존",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T07:13:00.000Z",
-      "description": "정부의 지방교육재정교부금법 개편안을 둘러싸고 교육계의 반발이 커지고 있다. 권순기 대한민국교육감협의회 지방교육재정 특별위원장(경남도교육감)이 개편안의 절차적 정당성 부족과 위헌 소지, 교육현장 현실 미반영 등 7대 문제점을 제기하며 전면 재검토를 촉구했다.권 위원장은 지난달 30일 ' ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 77,
-      "score": 76,
-      "snapshotDate": "2026-12-05"
-    },
-    {
-      "id": "fd1c32a9ed47",
-      "title": "제주대-도교육청, 정책 공동 대응-인재 양성 협력 논의",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQU2RJdnR0blpPb3JEY3NqT0U0TVNEQkRjSTZlU25HalYtU3FJTEdxak9VTmd4TktEbFV4V0Z5dW9OSG9OQzlzYzJUTjMxM3ZBTjZHR1E4a09fVnoybDBUdDFybmgyMS1fU1ZlbGlB?oc=5",
-      "source": "지금제주",
-      "kind": "domestic",
-      "publishedAt": "2026-12-01T07:04:00.000Z",
-      "description": "제주대-도교육청, 정책 공동 대응-인재 양성 협력 논의 지금제주",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2026-12-03"
     }
   ]
 }
