@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-24T01:39:16.015Z",
-  "generatedAtKST": "2026-12-24T10:39:13.401+09:00",
+  "generatedAt": "2026-12-24T02:48:55.410Z",
+  "generatedAtKST": "2026-12-24T11:48:51.688+09:00",
   "date": "2026-12-24",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 18,
-    "domesticGoogle": 203,
-    "foreignBing": 9,
-    "foreignGoogle": 260,
-    "carried": 153,
-    "rawUnique": 456,
-    "policyRejected": 344,
+    "domesticBing": 14,
+    "domesticGoogle": 199,
+    "foreignBing": 7,
+    "foreignGoogle": 267,
+    "carried": 233,
+    "rawUnique": 463,
+    "policyRejected": 348,
     "policyKept": 80
   },
   "briefing": [
@@ -125,6 +125,19 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 105
+    },
+    {
+      "id": "4d3c6f545920",
+      "title": "교육부 장관 공백 한달... 본부 고위직 이탈 움직임",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%9E%A5%EA%B4%80-%EA%B3%B5%EB%B0%B1-%ED%95%9C%EB%8B%AC-%EB%B3%B8%EB%B6%80-%EA%B3%A0%EC%9C%84%EC%A7%81-%EC%9D%B4%ED%83%88-%EC%9B%80%EC%A7%81%EC%9E%84/ar-AA2kbd0a",
+      "source": "이투데이 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-23T08:44:00.000Z",
+      "description": "1월 정기인사 과장급 이상 유보 가능성도 대입 개편·AI 부정행위 대책 등 현안 산적 교육부 장관 공백이 한 달 넘게 이어지는 가운데 주요 정책 부서를 중심으로 고위공무원들의 본부 이탈 움직임이 감지되고 있다. 대학수학능력시험(수능) AI 부정행위 후속 대책과 2028학년도 대입 개편 등 굵직한 현안이 맞물리면서 업무 부담이 가중된 영향으로 풀이된다. 다만 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 103
     },
     {
       "id": "3c614e906930",
@@ -605,6 +618,19 @@
       "score": 75
     },
     {
+      "id": "b71f7ebe2d30",
+      "title": "경북교육청, IB 5교 인증...‘경북 IB 2.0’ 도약",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126874",
+      "source": "BBS NEWS",
+      "kind": "domestic",
+      "publishedAt": "2026-12-23T11:34:00.000Z",
+      "description": "국제 바칼로레아(IB) 교육 기반을 초·중·고로 넓힌 경북교육청이 내년에는 인공지능 평가와 결합한 수업 혁신에 나섭니다. 경북도교육청은 IB 월드스쿨 5교 인증 성과를 바탕으로 ‘경북 IB 2.0’을 추진한다고 오늘(23일) 밝혔습니다.구미원당초와 안동부설초, 풍산고, 동산여중, 구미 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 47,
+      "score": 74
+    },
+    {
       "id": "d3246d79e237",
       "title": "[키워드로 본 교육]제도와 현장의 엇박자⋯2026 교육계 흔든 4대 쟁점",
       "url": "https://www.metroseoul.co.kr/article/20261222500967",
@@ -616,32 +642,6 @@
       "feedProvider": "bing",
       "policyRelevance": 42,
       "score": 74
-    },
-    {
-      "id": "956f0b1452f8",
-      "title": "교육부 장관, 이제 평교사에게 맡겨보자",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JOWdyNmFlNUg0cGhtaHdFSzdGY1RvQktCYU5RN05NVUpjLXp6YncwU0xmYkduQU53QVRmbzQ0NlVKYVU0NFVNckZFSVFCNEpXUUpHMjd0X04xQ2tOMWNja0lhR04?oc=5",
-      "source": "일요시사",
-      "kind": "domestic",
-      "publishedAt": "2026-12-23T02:00:12.000Z",
-      "description": "교육부 장관, 이제 평교사에게 맡겨보자 일요시사",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 73
-    },
-    {
-      "id": "71dc769d0358",
-      "title": "세종교육청, 외부인 출입 등 학교 안전관리 강화",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B8%EC%A2%85%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%99%B8%EB%B6%80%EC%9D%B8-%EC%B6%9C%EC%9E%85-%EB%93%B1-%ED%95%99%EA%B5%90-%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC-%EA%B0%95%ED%99%94/ar-AA2kbu1I",
-      "source": "뉴스핌 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-23T01:46:37.000Z",
-      "description": "[세종=뉴스핌] 오영균 기자 = 세종시교육청이 겨울방학을 앞두고 외부인 출입 관리 등 학교 안전관리 체계 정비에 나섰다. 세종교육청은 23일 교육청교육원 대강당에서 지역 유치원과 초중고, 특수·각종학교 교(원)장이 참석한 가운데 전체 교(원)장 회의를 개최했다고 밝혔다. 이날 회의에서는 방학 중 학생 안전교육과 자살 ...",
-      "category": "유·초중등",
-      "feedProvider": "bing",
-      "policyRelevance": 45,
-      "score": 73
     },
     {
       "id": "a04074c24506",
@@ -664,19 +664,6 @@
       "kind": "domestic",
       "publishedAt": "2026-12-21T03:00:00.000Z",
       "description": "대학생 2만명 AI 기본교육 수강…교육부 내년 지원 대학 40곳으로 확대 뉴스핌",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 57,
-      "score": 73
-    },
-    {
-      "id": "a878f2032d0e",
-      "title": "[파워인터뷰] 박기현 테크빌교육 에듀테크부문 대표 \"공교육 특화 AI…학교·교육청으로 사업 확대\"",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sd1lETzRlN0VZRnI0c205NFl6NHROOXFhMG5fSjdyclpmdHZXSkRaRVpGSEtlUDVISGh0bnlfcnVETG1HVHppRF9hSDY5TWhSUGluc1JGeHdsd3VKZ1ljMWZzR1RRSGpo?oc=5",
-      "source": "팍스경제TV",
-      "kind": "domestic",
-      "publishedAt": "2026-12-21T01:45:55.000Z",
-      "description": "[파워인터뷰] 박기현 테크빌교육 에듀테크부문 대표 \"공교육 특화 AI…학교·교육청으로 사업 확대\" 팍스경제TV",
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 57,
@@ -711,7 +698,7 @@
     {
       "id": "fc09a925f713",
       "title": "교육부, 교육 정책에 청년 목소리 담는다… 2030 청년자문단 성과공유",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
       "source": "조선에듀 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-21T18:14:39.000Z",
@@ -825,8 +812,8 @@
       "policyRelevance": 44,
       "score": 69,
       "originalTitle": "Korea revises university admissions rules to prevent disruptions and unfairness",
-      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 규정 개정",
-      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 규정 개정 조선비즈"
+      "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정",
+      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 조선비즈"
     },
     {
       "id": "3202b5b7bed6",
@@ -852,6 +839,19 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 47,
+      "score": 68
+    },
+    {
+      "id": "43a6c178ca8e",
+      "title": "전남광주 학생들 ‘지역혐오 예방’ 정책 제안, 전국 무대서 빛났다 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53TW10TEtuMkNnX2QxZDZwWXdWZE01RDNFWkRVZ0hPNXctQzRFQmw4aU9LTUZrcm03OGlNVDE2TjN0SUp4cDQ2UFlocXpxSWY5YUxXbzlLZVBjUVBHM3l5N0p4Mm9DV29XOEJWQUlwc0hTdHZnSFJQZ3F3?oc=5",
+      "source": "www.koreajournal.co.kr",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T04:41:00.000Z",
+      "description": "전남광주 학생들 ‘지역혐오 예방’ 정책 제안, 전국 무대서 빛났다 > 뉴스 www.koreajournal.co.kr",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 56,
       "score": 68
     },
     {
@@ -1070,10 +1070,11 @@
     "throughDate": "2026-12-24",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-22T15:00:00.000Z",
-    "windowEnd": "2026-12-24T01:39:16.015Z",
+    "windowEnd": "2026-12-24T02:48:55.410Z",
     "itemIds": [
       "edcf13e9c6a4",
       "258910cc0213",
+      "4d3c6f545920",
       "bcfc96433334",
       "1c4a49ea114c",
       "b61c55d104b0",
@@ -1083,8 +1084,7 @@
       "6d68aded3cce",
       "2f8abf2d1931",
       "8c5f3c78210c",
-      "956f0b1452f8",
-      "71dc769d0358",
+      "b71f7ebe2d30",
       "a04074c24506",
       "d815524a806e",
       "b685d32ab4f1"
@@ -1095,37 +1095,37 @@
       "domestic": 14,
       "foreign": 0
     },
-    "headline": "오늘 아침 교육뉴스는 교원·조직·입시·사교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 16건이 확인됐습니다. 교육부는 [보도참고자료] 2027학년도 대학(대학원) 등록금 인상률 산정방법 공고와 언어의 장벽을 넘어, 세계와 미래를 잇다 ‘제3차 특수외국어 교육 진흥 기본계획’ 발표 등을 공식 발표했습니다. 국내 언론에서는 디지털리터러시협회, AI 시대 교육·평가 전환 국회 토론회 개최와 내년 대학 등록금 인상 한도 2.84%…최근 5년 중 최저 등이 주요하게 다뤄졌습니다. 전체적으로는 교원·조직·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "headline": "오늘 아침 교육뉴스는 입시·사교육·AI·디지털·교원·조직 이슈를 중심으로 형성됐습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 16건이 확인됐습니다. 교육부는 [보도참고자료] 2027학년도 대학(대학원) 등록금 인상률 산정방법 공고와 언어의 장벽을 넘어, 세계와 미래를 잇다 ‘제3차 특수외국어 교육 진흥 기본계획’ 발표 등을 공식 발표했습니다. 국내 언론에서는 교육부 장관 공백 한달... 본부 고위직 이탈 움직임와 디지털리터러시협회, AI 시대 교육·평가 전환 국회 토론회 개최 등이 주요하게 다뤄졌습니다. 전체적으로는 입시·사교육·AI·디지털·교원·조직 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
-        "title": "교원·조직",
-        "summary": "옹진군 교육혁신 선도지역 운영계획 논의…18명 전담팀 협의회 · 전남광주특별시교육청 ‘교원 마음쉼 프로그램’ 성료 · 교육부 장관, 이제 평교사에게 맡겨보자",
-        "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
-        "sources": [
-          "한국사회복지저널",
-          "누리일보",
-          "일요시사"
-        ]
-      },
-      {
         "title": "입시·사교육",
-        "summary": "[보도참고자료] 2027학년도 대학(대학원) 등록금 인상률 산정방법 공고 · 내년 대학 등록금 인상 한도 2.84%…최근 5년 중 최저 · 교육부, 대입 정시모집 앞두고 원서접수 안정성 강화 방안 마련",
+        "summary": "[보도참고자료] 2027학년도 대학(대학원) 등록금 인상률 산정방법 공고 · 교육부 장관 공백 한달... 본부 고위직 이탈 움직임 · 내년 대학 등록금 인상 한도 2.84%…최근 5년 중 최저",
         "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
         "sources": [
           "교육부",
-          "파이낸셜뉴스",
-          "데일리안"
+          "이투데이 on MSN",
+          "파이낸셜뉴스"
         ]
       },
       {
         "title": "AI·디지털",
-        "summary": "디지털리터러시협회, AI 시대 교육·평가 전환 국회 토론회 개최 · AI 시대 대학 교육, 운영체계 전반 바꿔야…\"교수 역할·교육 방식도 대전환 필요\" · AI 시대 대학교육·신뢰 재설계… 국회 토론대 오른다",
+        "summary": "디지털리터러시협회, AI 시대 교육·평가 전환 국회 토론회 개최 · AI 시대 대학 교육, 운영체계 전반 바꿔야…\"교수 역할·교육 방식도 대전환 필요\" · 경북교육청, IB 5교 인증...‘경북 IB 2.0’ 도약",
         "why": "AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
         "sources": [
           "내외경제TV",
           "아주경제 on MSN",
-          "한국대학신문"
+          "BBS NEWS"
+        ]
+      },
+      {
+        "title": "교원·조직",
+        "summary": "옹진군 교육혁신 선도지역 운영계획 논의…18명 전담팀 협의회 · 전남광주특별시교육청 ‘교원 마음쉼 프로그램’ 성료 · 대교협 세종·교직원공제회 전북으로 교육부 관련 10곳 이전 [2차 공공기관 이전]",
+        "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
+        "sources": [
+          "한국사회복지저널",
+          "누리일보",
+          "파이낸셜뉴스 on MSN"
         ]
       },
       {
@@ -1138,9 +1138,9 @@
       }
     ],
     "watchpoints": [
-      "교원·조직: 교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
       "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
-      "AI·디지털: AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다."
+      "AI·디지털: AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
+      "교원·조직: 교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다."
     ]
   }
 }
