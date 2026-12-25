@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:35:36.583Z",
+  "generatedAt": "2026-12-25T02:40:26.019Z",
   "retentionDays": 30,
   "days": [
     "2026-12-25",
@@ -57,6 +57,23 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 82,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "id": "2e7dfe15a81a",
+      "title": "Kyrgyzstan’s school education reform criticized in parliament",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMENSYURlT1A2ZVdaRk9yT1ZrUDF1Vkh0bmpNS3NWYkNfTmQ3LXlsYWxkVHVIRy1UelVSdTU4ekVXNjZrVHhMeVVNVGpJTzRtN2VpRmNndlE2cTRNa3ZHQk1OUG0tc19JNUI5T3lVaEJiaUNtMWpZWVhLMkdkbUl3QXktNFZQZTZIazU5SHM5a09DTndyNmN1c182NUxjMEN0LUVvaDBMa0dlUzFVZWJ1YXZGSV85QUcwNzdYOE54NDM?oc=5",
+      "source": "open.kg",
+      "kind": "foreign",
+      "publishedAt": "2026-12-24T02:34:56.000Z",
+      "description": "Kyrgyzstan’s school education reform criticized in parliament open.kg",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 53,
+      "score": 65,
+      "originalTitle": "Kyrgyzstan’s school education reform criticized in parliament",
+      "titleKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다",
+      "summaryKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다 open.kg",
       "snapshotDate": "2026-12-25"
     },
     {
@@ -448,8 +465,8 @@
       "policyRelevance": 44,
       "score": 65,
       "originalTitle": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
-      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나?",
-      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나? Education Times",
+      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 잃을 수 있나?",
+      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 잃을 수 있나? Education Times",
       "snapshotDate": "2026-12-25"
     },
     {
@@ -690,21 +707,7 @@
       "category": "유·초중등",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 77,
-      "snapshotDate": "2026-12-25"
-    },
-    {
-      "id": "75bba8392047",
-      "title": "교육부, 4,650억 투입해 대학생 6만명 경력 지원",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yMDJfQ2FFcnVvMl9wdS1uZm14RDVJRExQVlNVb1hyN0FoaER3bFhOMzJFbXI1ek9LUnhwWk40dFp5SjhObXFQVUZ4c0plTHdENkJJNzc2blFBOVIxbl9GUjlpSzI0MFlfRjJmeNIBcEFVX3lxTE1HTkdXMjRZV1kwdmQtc2t6MndjdnRwd3VLUjd1c2dUNzdCenBLZzdacmNmQ2N3MHRkMUp3bEhfQlZfSGdCMC1OZGFldlMzeDhjUnNaYjNpdTc1N2g5RFpkbURMMzNDeUc4dDdWNk5CYXQ?oc=5",
-      "source": "대학IN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-22T01:45:58.000Z",
-      "description": "교육부, 4,650억 투입해 대학생 6만명 경력 지원 대학IN",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 63,
+      "score": 67,
       "snapshotDate": "2026-12-25"
     },
     {
@@ -718,7 +721,7 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 77,
+      "score": 67,
       "snapshotDate": "2026-12-25"
     },
     {
@@ -926,6 +929,20 @@
       "snapshotDate": "2026-12-22"
     },
     {
+      "id": "499a42b2a2f1",
+      "title": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwZGZKMVFLajBKc1FsNzg3a1FKS3BjWWY5RXZrRXo1RWtnM2tsNlFZeS1GRlgtYkExSnRaVjZpOWZWenJ1QnRGTHpUenZUTTVKSXdHbTlIamFHUVVRQW5heTZn?oc=5",
+      "source": "미주중앙일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T20:30:00.000Z",
+      "description": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능 미주중앙일보",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 59,
+      "snapshotDate": "2026-12-25"
+    },
+    {
       "id": "1d4670a393d9",
       "title": "교육부 장관 공백 한 달…새 대입 앞두고 길어지는 '대행 체제'",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTXhYa2lTWHl3TXJESTRsY2w4WTk1RWtHN2hscmJtSl9TR1NtODE1OEhjbFBaVUY5Qk1ybkV1bnBGVUZkVkdoMEJsNDB2c25iLWROSkhEdTcyUQ?oc=5",
@@ -956,7 +973,7 @@
     {
       "id": "fc09a925f713",
       "title": "교육부, 교육 정책에 청년 목소리 담는다… 2030 청년자문단 성과공유",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
       "source": "조선에듀 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-21T18:14:39.000Z",
@@ -970,7 +987,7 @@
     {
       "id": "fc09a925f713",
       "title": "교육부, 교육 정책에 청년 목소리 담는다… 2030 청년자문단 성과공유",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
       "source": "조선에듀 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-21T18:14:39.000Z",
@@ -979,21 +996,7 @@
       "feedProvider": "bing",
       "policyRelevance": 55,
       "score": 72,
-      "snapshotDate": "2026-12-23"
-    },
-    {
-      "id": "499a42b2a2f1",
-      "title": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwZGZKMVFLajBKc1FsNzg3a1FKS3BjWWY5RXZrRXo1RWtnM2tsNlFZeS1GRlgtYkExSnRaVjZpOWZWenJ1QnRGTHpUenZUTTVKSXdHbTlIamFHUVVRQW5heTZn?oc=5",
-      "source": "미주중앙일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-21T15:02:00.000Z",
-      "description": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능 미주중앙일보",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 59,
-      "snapshotDate": "2026-12-25"
+      "snapshotDate": "2026-12-24"
     },
     {
       "id": "d0a5f69ff15f",
@@ -1062,8 +1065,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 47,
-      "score": 68,
-      "snapshotDate": "2026-12-24"
+      "score": 58,
+      "snapshotDate": "2026-12-25"
     },
     {
       "id": "6905ed2842e6",
@@ -1443,8 +1446,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 57,
-      "score": 63,
-      "snapshotDate": "2026-12-25"
+      "score": 73,
+      "snapshotDate": "2026-12-23"
     },
     {
       "id": "5df79ee7b73d",

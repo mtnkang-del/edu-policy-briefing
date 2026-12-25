@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-25T01:31:15.198Z",
-  "generatedAtKST": "2026-12-25T10:31:12.022+09:00",
+  "generatedAt": "2026-12-25T02:40:02.725Z",
+  "generatedAtKST": "2026-12-25T11:39:59.945+09:00",
   "date": "2026-12-25",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 16,
-    "domesticGoogle": 189,
+    "domesticBing": 15,
+    "domesticGoogle": 210,
     "foreignBing": 7,
-    "foreignGoogle": 193,
-    "carried": 166,
-    "rawUnique": 394,
-    "policyRejected": 294,
+    "foreignGoogle": 290,
+    "carried": 242,
+    "rawUnique": 466,
+    "policyRejected": 366,
     "policyKept": 80
   },
   "briefing": [
@@ -26,8 +26,8 @@
   "stats": {
     "total": 80,
     "official": 10,
-    "domestic": 68,
-    "foreign": 2
+    "domestic": 67,
+    "foreign": 3
   },
   "items": [
     {
@@ -329,32 +329,6 @@
       "description": "포항지역 숙원사업인 연구중심의과대학 설치 기반 마련을 위한 고등교육법 개정안이 국회에 발의됐다.국민의힘 김정재(포항북) 국회의원은 22일 의사과학자 양성을 위한 연구중심의과대학의 설치 근거와 별도 입학정원 결정 제도를 마련하는‘고등교육법 일부개정법률안’을 대표발의했다고 밝혔다.김의원에 ...",
       "category": "고등교육",
       "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 77
-    },
-    {
-      "id": "04bd34279f45",
-      "title": "[교육소식]대구 고교생들 교육부장관상 잇따라 수상 등",
-      "url": "https://www.newsis.com/view/NISX20261222_0003918928",
-      "source": "뉴시스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-22T02:13:00.000Z",
-      "description": "[대구=뉴시스] 박준 기자 = 대구시교육청은 지역 고등학교연합 학생회 학생들이 제1회 전국학생참여포럼과 제1회 대한민국청소년국회에서 각각 교육부장관상을 받았다고 22일 밝혔다.전국학생참여포럼에서는 김현우(대륜고 2학년)·노지호(경북대사대부고 2학년) 학생이 공동 제안한 정책제안서 '시간표에 나를 더하는 60분, 학생 기획형 몸건강-마음건강 충전'이 전국 우 ...",
-      "category": "유·초중등",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 77
-    },
-    {
-      "id": "4e1202ae6bd0",
-      "title": "오석진 대전교육감 “교육정책 출발점은 학교 현장…학생 중심 교육 대전환”",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5NOGVmZlNPYTlpRFNSY3pac0pmdDZ3TlAxa1RFQnNoaGUwNmVULVFSdXFSYW8zOWpNU2V6bVFpZHlnX1Vl?oc=5",
-      "source": "뉴스파고",
-      "kind": "domestic",
-      "publishedAt": "2026-12-22T01:40:00.000Z",
-      "description": "오석진 대전교육감 “교육정책 출발점은 학교 현장…학생 중심 교육 대전환” 뉴스파고",
-      "category": "교원·조직",
-      "feedProvider": "google",
       "policyRelevance": 75,
       "score": 77
     },
@@ -661,6 +635,32 @@
       "score": 67
     },
     {
+      "id": "04bd34279f45",
+      "title": "[교육소식]대구 고교생들 교육부장관상 잇따라 수상 등",
+      "url": "https://www.newsis.com/view/NISX20261222_0003918928",
+      "source": "뉴시스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T02:13:00.000Z",
+      "description": "[대구=뉴시스] 박준 기자 = 대구시교육청은 지역 고등학교연합 학생회 학생들이 제1회 전국학생참여포럼과 제1회 대한민국청소년국회에서 각각 교육부장관상을 받았다고 22일 밝혔다.전국학생참여포럼에서는 김현우(대륜고 2학년)·노지호(경북대사대부고 2학년) 학생이 공동 제안한 정책제안서 '시간표에 나를 더하는 60분, 학생 기획형 몸건강-마음건강 충전'이 전국 우 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 67
+    },
+    {
+      "id": "4e1202ae6bd0",
+      "title": "오석진 대전교육감 “교육정책 출발점은 학교 현장…학생 중심 교육 대전환”",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5NOGVmZlNPYTlpRFNSY3pac0pmdDZ3TlAxa1RFQnNoaGUwNmVULVFSdXFSYW8zOWpNU2V6bVFpZHlnX1Vl?oc=5",
+      "source": "뉴스파고",
+      "kind": "domestic",
+      "publishedAt": "2026-12-22T01:40:00.000Z",
+      "description": "오석진 대전교육감 “교육정책 출발점은 학교 현장…학생 중심 교육 대전환” 뉴스파고",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 67
+    },
+    {
       "id": "a332317eb7a1",
       "title": "전남광주 학생들, 지역혐오 예방 정책·법률안으로 교육부장관상·국회의장상 수상",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE00UkxoZnc4a1pKVGNOLU9reHp3dkxHSHVnVnkxOGxtUGNIRFhiTjZXVFNhRkZ0VU5fTXJuMnpYTmlRWi1EdTluNg?oc=5",
@@ -843,6 +843,22 @@
       "score": 65
     },
     {
+      "id": "2e7dfe15a81a",
+      "title": "Kyrgyzstan’s school education reform criticized in parliament",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMENSYURlT1A2ZVdaRk9yT1ZrUDF1Vkh0bmpNS3NWYkNfTmQ3LXlsYWxkVHVIRy1UelVSdTU4ekVXNjZrVHhMeVVNVGpJTzRtN2VpRmNndlE2cTRNa3ZHQk1OUG0tc19JNUI5T3lVaEJiaUNtMWpZWVhLMkdkbUl3QXktNFZQZTZIazU5SHM5a09DTndyNmN1c182NUxjMEN0LUVvaDBMa0dlUzFVZWJ1YXZGSV85QUcwNzdYOE54NDM?oc=5",
+      "source": "open.kg",
+      "kind": "foreign",
+      "publishedAt": "2026-12-24T02:34:56.000Z",
+      "description": "Kyrgyzstan’s school education reform criticized in parliament open.kg",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 53,
+      "score": 65,
+      "originalTitle": "Kyrgyzstan’s school education reform criticized in parliament",
+      "titleKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다",
+      "summaryKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다 open.kg"
+    },
+    {
       "id": "184ff7f91409",
       "title": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOOXpNMVN4Mk1tbXZvLXZfSmk4V1FWeVlnYzdqek9RaDRld1lSNkdGd0E1a3ltZFFEdkRlNnc5Um1panJUNjA4T0huNVRrd1hQaVJweHZ4WFg0WnBzQU1fSlFWVWdqUW8ySlBWZnN0N3NDVWx4RFpvaEh1ZjZHX1MxZ1Mxcl9mMXpPVzliZTNSYU9aaHRLV0tzcEZvSUcwUGdZSncxVFRqOXY2bDM1a0lvcGJrb2FwYkJZZHk4SjNWMDNZeVFmd3M2dGZOeWZfYmp3VExhVjVzY1hZNEE3MlBlUk5malkyQUE1WExkUVhDQ2tvYzlSMmlKUGMtdVY2ZHVqMktENEczTS1BSWRrX0lOWGRpMlg1Z9IBmwJBVV95cUxOcHdybXZhdHgyaVlzR1lKRlcwazhSOHdDOHNfeDdFU1piNy1oSHdvWHhIU2hoV3Y4aE1XWjhSbEZadEZBbU95ZzdnSXJjbndJM0NTLWtXUVluQi1jNUNNYnlSbG1sTUF1ZGFHM1ZDbVZJZXVDajZIaEl1emc2ZWxOV3FDMzAwaGVZREg0dURGQTNlVUJRWGh3VUtsTnlSVkdlSk93UzNCQU4ya3E1ZHpKREd3ZEpKVXZsMThwUWQyS1U4WUYzTGRic1k1aFRRMnd3OGkwQ2RDdHJmZUdZVEJTOV9LYlFuOTBUMVBNQ21lOGU1d0xhYmd1Yk9BRjExUURkemtrQ0QweWozWmdMRWNmUUhNLXFwY2hzZkxr?oc=5",
@@ -855,8 +871,8 @@
       "policyRelevance": 44,
       "score": 65,
       "originalTitle": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
-      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나?",
-      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나? Education Times"
+      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 잃을 수 있나?",
+      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 잃을 수 있나? Education Times"
     },
     {
       "id": "b71f7ebe2d30",
@@ -924,19 +940,6 @@
       "score": 63
     },
     {
-      "id": "75bba8392047",
-      "title": "교육부, 4,650억 투입해 대학생 6만명 경력 지원",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yMDJfQ2FFcnVvMl9wdS1uZm14RDVJRExQVlNVb1hyN0FoaER3bFhOMzJFbXI1ek9LUnhwWk40dFp5SjhObXFQVUZ4c0plTHdENkJJNzc2blFBOVIxbl9GUjlpSzI0MFlfRjJmeNIBcEFVX3lxTE1HTkdXMjRZV1kwdmQtc2t6MndjdnRwd3VLUjd1c2dUNzdCenBLZzdacmNmQ2N3MHRkMUp3bEhfQlZfSGdCMC1OZGFldlMzeDhjUnNaYjNpdTc1N2g5RFpkbURMMzNDeUc4dDdWNk5CYXQ?oc=5",
-      "source": "대학IN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-22T01:45:58.000Z",
-      "description": "교육부, 4,650억 투입해 대학생 6만명 경력 지원 대학IN",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 63
-    },
-    {
       "id": "7d1b09430c87",
       "title": "대학생 2만명 AI 기본교육 수강…교육부 내년 지원 대학 40곳으로 확대",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByOVBYZ2NiMFJSZzJDemhXZHdKM0s5SWxycVdCeHp3S2dpcmhMME1EOTZvbHZuT3JVMnF1bzc3c1VDOXdIbzdyY1I4cHROSURoNEw0VGhTRTBOaDgy?oc=5",
@@ -944,19 +947,6 @@
       "kind": "domestic",
       "publishedAt": "2026-12-21T03:00:00.000Z",
       "description": "대학생 2만명 AI 기본교육 수강…교육부 내년 지원 대학 40곳으로 확대 뉴스핌",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 57,
-      "score": 63
-    },
-    {
-      "id": "a878f2032d0e",
-      "title": "[파워인터뷰] 박기현 테크빌교육 에듀테크부문 대표 \"공교육 특화 AI…학교·교육청으로 사업 확대\"",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sd1lETzRlN0VZRnI0c205NFl6NHROOXFhMG5fSjdyclpmdHZXSkRaRVpGSEtlUDVISGh0bnlfcnVETG1HVHppRF9hSDY5TWhSUGluc1JGeHdsd3VKZ1ljMWZzR1RRSGpo?oc=5",
-      "source": "팍스경제TV",
-      "kind": "domestic",
-      "publishedAt": "2026-12-21T01:45:55.000Z",
-      "description": "[파워인터뷰] 박기현 테크빌교육 에듀테크부문 대표 \"공교육 특화 AI…학교·교육청으로 사업 확대\" 팍스경제TV",
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 57,
@@ -978,7 +968,7 @@
     {
       "id": "fc09a925f713",
       "title": "교육부, 교육 정책에 청년 목소리 담는다… 2030 청년자문단 성과공유",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EC%9C%A1-%EC%A0%95%EC%B1%85%EC%97%90-%EC%B2%AD%EB%85%84-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%8B%B4%EB%8A%94%EB%8B%A4-2030-%EC%B2%AD%EB%85%84%EC%9E%90%EB%AC%B8%EB%8B%A8-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0/ar-AA2k5Nc2",
       "source": "조선에듀 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-21T18:14:39.000Z",
@@ -1059,12 +1049,25 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwZGZKMVFLajBKc1FsNzg3a1FKS3BjWWY5RXZrRXo1RWtnM2tsNlFZeS1GRlgtYkExSnRaVjZpOWZWenJ1QnRGTHpUenZUTTVKSXdHbTlIamFHUVVRQW5heTZn?oc=5",
       "source": "미주중앙일보",
       "kind": "domestic",
-      "publishedAt": "2026-12-21T15:02:00.000Z",
+      "publishedAt": "2026-12-21T20:30:00.000Z",
       "description": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능 미주중앙일보",
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 59
+    },
+    {
+      "id": "3202b5b7bed6",
+      "title": "역사학·동화 창작에도 AI 활용…교육부, 비공학계열 인공지능 교육 확대",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uUG5FcmNNV0dEZHJYbXFSOGFmT193LVJyaXdvZWJjN3VwYmhFSTRyMEV5VnNKdzgtSzJmUGxYZzJvekgzLUlfNGYtbkRoRzZPX190Z1Jjcng1eGtwZ0E?oc=5",
+      "source": "피앤피뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-21T10:03:53.000Z",
+      "description": "역사학·동화 창작에도 AI 활용…교육부, 비공학계열 인공지능 교육 확대 피앤피뉴스",
+      "category": "AI·디지털",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 58
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1074,7 +1077,7 @@
     "throughDate": "2026-12-25",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-23T15:00:00.000Z",
-    "windowEnd": "2026-12-25T01:31:15.198Z",
+    "windowEnd": "2026-12-25T02:40:02.725Z",
     "itemIds": [
       "edcf13e9c6a4",
       "615fbdcf3109",
@@ -1082,16 +1085,17 @@
       "298a92f84aff",
       "88599397383a",
       "72bf955d7547",
+      "2e7dfe15a81a",
       "d815524a806e"
     ],
     "stats": {
-      "total": 7,
+      "total": 8,
       "official": 1,
       "domestic": 6,
-      "foreign": 0
+      "foreign": 1
     },
     "headline": "오늘 아침 교육뉴스는 고등교육·AI·디지털·입시·사교육 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 7건이 확인됐습니다. 교육부는 [보도참고자료] 2027학년도 대학(대학원) 등록금 인상률 산정방법 공고 등을 공식 발표했습니다. 국내 언론에서는 교육부, 2027학년도 등록금 인상 한도 2.84% 확정와 한국 교육부, 몽골어·몽골 문화 교육 확대 등이 주요하게 다뤄졌습니다. 전체적으로는 고등교육·AI·디지털·입시·사교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 8건이 확인됐습니다. 교육부는 [보도참고자료] 2027학년도 대학(대학원) 등록금 인상률 산정방법 공고 등을 공식 발표했습니다. 국내 언론에서는 교육부, 2027학년도 등록금 인상 한도 2.84% 확정와 한국 교육부, 몽골어·몽골 문화 교육 확대 등이 주요하게 다뤄졌습니다. 해외에서는 키르기스스탄의 학교 교육 개혁이 의회에서 비판받다 관련 보도가 확인됐습니다. 전체적으로는 고등교육·AI·디지털·입시·사교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "고등교육",
@@ -1118,6 +1122,14 @@
         "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
         "sources": [
           "교육부"
+        ]
+      },
+      {
+        "title": "유·초중등",
+        "summary": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다",
+        "why": "학교 현장 적용과 학생·학부모 영향이 큰 영역으로 시행 과정과 현장 수용성을 함께 볼 필요가 있습니다.",
+        "sources": [
+          "open.kg"
         ]
       }
     ],
