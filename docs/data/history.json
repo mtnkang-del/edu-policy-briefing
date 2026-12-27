@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:58:50.947Z",
+  "generatedAt": "2026-12-27T01:43:55.672Z",
   "retentionDays": 30,
   "days": [
     "2026-12-27",
@@ -44,8 +44,8 @@
       "policyRelevance": 44,
       "score": 75,
       "originalTitle": "North Korea's 'Education Reform' Splits High Schools Into Liberal Arts and Science, Adds University Credit System",
-      "titleKo": "북한의 '교육 개혁'으로 고등학교가 인문계와 이공계로 나뉘고 대학 학점제가 도입된다",
-      "summaryKo": "북한의 '교육 개혁'으로 고등학교가 인문계와 이과로 나뉘고 대학 학점제가 도입된다 뉴스1",
+      "titleKo": "북한의 '교육 개혁'으로 고등학교가 인문계와 이과로 나뉘고 대학 학점제가 도입된다",
+      "summaryKo": "북한의 '교육개혁'으로 고등학교가 인문계와 이공계로 나뉘고 대학 학점제가 도입된다 뉴스1",
       "snapshotDate": "2026-12-27"
     },
     {
@@ -265,6 +265,20 @@
       "snapshotDate": "2026-12-27"
     },
     {
+      "id": "09ffcb0b2dff",
+      "title": "인천가톨릭대 신일기 교수 '인천창업학교 총괄기획가' 위촉.. 인천시교육청 피지컬AI 교육혁신 이끈다",
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644995",
+      "source": "베리타스알파",
+      "kind": "domestic",
+      "publishedAt": "2026-12-24T09:25:00.000Z",
+      "description": "[베리타스알파=김하연 기자] 인천가톨릭대는 앵커(RISE)사업추진단 부단장이자 산업단지 문화재생센터장인 신일기 교수가 24일 인천시교육청(교육감 도성훈)으로부터 '인천창업학교 총괄기획가'로 위촉됐다고 밝혔다.이번 위촉은 인천 읽걷쓰AI 창의교육 공간 조성과 피지컬AI 교육혁신 사업을 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 47,
+      "score": 68,
+      "snapshotDate": "2026-12-27"
+    },
+    {
       "id": "8408a8e5870d",
       "title": "교육부 직제 개정안에 장애인 교원은 없다",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50ZTZINFR1ZlFSNmJJdE52WUVMZThVNkNTSHBScGpnVDByUzlWZWZpLVBPeURSWWZNa0J5QTV5LUZfWXBTRHVjMzVkUVRidG5hY3N3eV9hd2M3Wlhyb3dCdkZvVm9nZXA1elBhYTV30gFyQVVfeXFMT3FHR3BPejFUZTJ2MVpZUU9vUHRUVW8tRHl3X3F3NUQyWklPTHBxS1Y1T214UF93alFsNXhaT19KQ0VwMVBjanROemg4OUZHZlNvSlQzTlFqSG9tTk9YYUk5VU04Q3haX1NqX2lIZnVGeUxR?oc=5",
@@ -347,7 +361,7 @@
       "policyRelevance": 53,
       "score": 65,
       "originalTitle": "Kyrgyzstan’s school education reform criticized in parliament",
-      "titleKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다",
+      "titleKo": "키르기스스탄의 학교 교육 개혁, 의회에서 비판받아",
       "summaryKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다 open.kg",
       "snapshotDate": "2026-12-27"
     },
@@ -376,7 +390,7 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 57,
-      "score": 73,
+      "score": 63,
       "snapshotDate": "2026-12-27"
     },
     {
@@ -390,7 +404,7 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 61,
+      "score": 51,
       "snapshotDate": "2026-12-27"
     },
     {
@@ -404,7 +418,7 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 61,
+      "score": 51,
       "snapshotDate": "2026-12-27"
     },
     {
@@ -559,6 +573,20 @@
       "feedProvider": "bing",
       "policyRelevance": 57,
       "score": 63,
+      "snapshotDate": "2026-12-27"
+    },
+    {
+      "id": "b65a675ed781",
+      "title": "경북교육청, 전교조경북지부와 2026년 하반기 정책협의회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93N1Q4SzlRbmpTdEVpMmRKVVNEdFhYRTBSel90LVZndXk3czdDQjRWOF81cU5CdVVIRy1PTjRFNmNBTzRoaTkweWVPYUdXU21INkRkcTdoSVRRcUow?oc=5",
+      "source": "누리일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-23T10:30:16.000Z",
+      "description": "경북교육청, 전교조경북지부와 2026년 하반기 정책협의회 개최 누리일보",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 77,
+      "score": 68,
       "snapshotDate": "2026-12-27"
     },
     {
@@ -741,7 +769,7 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 57,
-      "snapshotDate": "2026-12-27"
+      "snapshotDate": "2026-12-26"
     },
     {
       "id": "beda7284f94b",
@@ -755,7 +783,7 @@
       "feedProvider": "google",
       "policyRelevance": 45,
       "score": 53,
-      "snapshotDate": "2026-12-27"
+      "snapshotDate": "2026-12-26"
     },
     {
       "id": "b685d32ab4f1",
@@ -923,8 +951,8 @@
       "policyRelevance": 44,
       "score": 55,
       "originalTitle": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
-      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나?",
-      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 학생이 입학 자격을 상실할 수 있나? Education Times",
+      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 잃을 수 있나?",
+      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나? 에듀케이션 타임스",
       "snapshotDate": "2026-12-27"
     },
     {
@@ -1152,7 +1180,7 @@
       "score": 59,
       "originalTitle": "Korea revises university admissions rules to prevent disruptions and unfairness",
       "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정",
-      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 규정 개정 조선비즈",
+      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 조선비즈",
       "snapshotDate": "2026-12-27"
     },
     {
@@ -1919,8 +1947,8 @@
       "policyRelevance": 44,
       "score": 55,
       "originalTitle": "Korea plans to close school violence loopholes in university admissions",
-      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점을 보완할 계획",
-      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 - 조선비즈",
+      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획",
+      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 Chosunbiz",
       "snapshotDate": "2026-12-27"
     },
     {
@@ -2156,7 +2184,7 @@
       "policyRelevance": 53,
       "score": 55,
       "originalTitle": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
-      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사 및 전문가의 의견을 구하고 있습니다.",
+      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다.",
       "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정을 위해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn",
       "snapshotDate": "2026-12-27"
     },
@@ -8399,34 +8427,6 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 66,
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "e17dfafe542f",
-      "title": "교육부×EBS '아이돌이 들려주는 수능 한국사' 하츠투하츠 편, 6월 22일 새 문제 공개",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yT2ZuU3BRZjVkVnRSLWI0UEFnSjc0LVp3b2h0YWNua1hVVXhydnEzbm1TX01ST1RfenY1RV9fZ3E0MDQ4NXdXYU1mQVVyQjlaYWdfRkJ1N1I4RGlKWUhHOVFXbnR2WUJ5NlpWdQ?oc=5",
-      "source": "베리타스알파",
-      "kind": "domestic",
-      "publishedAt": "2026-12-04T08:06:00.000Z",
-      "description": "교육부×EBS '아이돌이 들려주는 수능 한국사' 하츠투하츠 편, 6월 22일 새 문제 공개 베리타스알파",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "d47b53ffd13b",
-      "title": "[단독][2027정시] 덕성여대 약대 과탐 가산점 논란? .. 수능 끝나고 공개한 '깜깜이 가산점'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwVHB1c21fb2llbS00eWZiLUpjcTVSVzdUR0Z5UEx6NVZOSUU5d1FYRmdHajBjTW5udEVoZG5Tc1dKTVZ1Qy1wZEJsX3l0VFgzOWYzSFl6N1pFWEZGSFFwN0hicEpRZHBEWGpwbw?oc=5",
-      "source": "베리타스알파",
-      "kind": "domestic",
-      "publishedAt": "2026-12-04T08:06:00.000Z",
-      "description": "[단독][2027정시] 덕성여대 약대 과탐 가산점 논란? .. 수능 끝나고 공개한 '깜깜이 가산점' 베리타스알파",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 42,
-      "score": 56,
       "snapshotDate": "2026-12-08"
     }
   ]

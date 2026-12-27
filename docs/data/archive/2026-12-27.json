@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-27T00:58:34.761Z",
-  "generatedAtKST": "2026-12-27T09:58:31.596+09:00",
+  "generatedAt": "2026-12-27T01:43:40.004Z",
+  "generatedAtKST": "2026-12-27T10:43:38.016+09:00",
   "date": "2026-12-27",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 5,
-    "domesticGoogle": 189,
-    "foreignBing": 6,
-    "foreignGoogle": 250,
-    "carried": 84,
-    "rawUnique": 401,
-    "policyRejected": 338,
+    "domesticBing": 11,
+    "domesticGoogle": 192,
+    "foreignBing": 4,
+    "foreignGoogle": 255,
+    "carried": 132,
+    "rawUnique": 407,
+    "policyRejected": 344,
     "policyKept": 63
   },
   "briefing": [
@@ -267,8 +267,8 @@
       "policyRelevance": 44,
       "score": 75,
       "originalTitle": "North Korea's 'Education Reform' Splits High Schools Into Liberal Arts and Science, Adds University Credit System",
-      "titleKo": "북한의 '교육 개혁'으로 고등학교가 인문계와 이공계로 나뉘고 대학 학점제가 도입된다",
-      "summaryKo": "북한의 '교육 개혁'으로 고등학교가 인문계와 이과로 나뉘고 대학 학점제가 도입된다 뉴스1"
+      "titleKo": "북한의 '교육 개혁'으로 고등학교가 인문계와 이과로 나뉘고 대학 학점제가 도입된다",
+      "summaryKo": "북한의 '교육개혁'으로 고등학교가 인문계와 이공계로 나뉘고 대학 학점제가 도입된다 뉴스1"
     },
     {
       "id": "1316db45a912",
@@ -307,19 +307,6 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 73
-    },
-    {
-      "id": "093c5ebf73f3",
-      "title": "금계중학교, ‘2026년 융합형 연구과제 성과발표회’ 교육부장관상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrZUZiSVppOWpRTmhybzNZUnd3ZUk3aXdHMFF5UVhvcEpfMUlsT2hGLS0yN2d5Q0hWcTNfeV81NXdpVzJGb1RhNVRITGFoV2hE?oc=5",
-      "source": "뉴스미터",
-      "kind": "domestic",
-      "publishedAt": "2026-12-24T01:38:15.000Z",
-      "description": "금계중학교, ‘2026년 융합형 연구과제 성과발표회’ 교육부장관상 수상 뉴스미터",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 57,
       "score": 73
     },
     {
@@ -388,6 +375,19 @@
       "score": 70
     },
     {
+      "id": "09ffcb0b2dff",
+      "title": "인천가톨릭대 신일기 교수 '인천창업학교 총괄기획가' 위촉.. 인천시교육청 피지컬AI 교육혁신 이끈다",
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=644995",
+      "source": "베리타스알파",
+      "kind": "domestic",
+      "publishedAt": "2026-12-24T09:25:00.000Z",
+      "description": "[베리타스알파=김하연 기자] 인천가톨릭대는 앵커(RISE)사업추진단 부단장이자 산업단지 문화재생센터장인 신일기 교수가 24일 인천시교육청(교육감 도성훈)으로부터 '인천창업학교 총괄기획가'로 위촉됐다고 밝혔다.이번 위촉은 인천 읽걷쓰AI 창의교육 공간 조성과 피지컬AI 교육혁신 사업을 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 47,
+      "score": 68
+    },
+    {
       "id": "943af538c02e",
       "title": "한국 교육부, 몽골어·몽골 문화 교육 확대",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9sT090REdReWZJN1Y5aHl3Ui1lY1plZ2owS3Bqd0gwZ0EwTFlXbUpFaGVFYXBvSjRYUENCdHZabHI1S2M?oc=5",
@@ -395,6 +395,19 @@
       "kind": "domestic",
       "publishedAt": "2026-12-23T23:21:16.000Z",
       "description": "한국 교육부, 몽골어·몽골 문화 교육 확대 한국공공정책신문",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 77,
+      "score": 68
+    },
+    {
+      "id": "b65a675ed781",
+      "title": "경북교육청, 전교조경북지부와 2026년 하반기 정책협의회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93N1Q4SzlRbmpTdEVpMmRKVVNEdFhYRTBSel90LVZndXk3czdDQjRWOF81cU5CdVVIRy1PTjRFNmNBTzRoaTkweWVPYUdXU21INkRkcTdoSVRRcUow?oc=5",
+      "source": "누리일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-23T10:30:16.000Z",
+      "description": "경북교육청, 전교조경북지부와 2026년 하반기 정책협의회 개최 누리일보",
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 77,
@@ -439,7 +452,7 @@
       "policyRelevance": 53,
       "score": 65,
       "originalTitle": "Kyrgyzstan’s school education reform criticized in parliament",
-      "titleKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다",
+      "titleKo": "키르기스스탄의 학교 교육 개혁, 의회에서 비판받아",
       "summaryKo": "키르기스스탄의 학교 교육 개혁이 의회에서 비판받다 open.kg"
     },
     {
@@ -453,6 +466,19 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
+      "score": 63
+    },
+    {
+      "id": "093c5ebf73f3",
+      "title": "금계중학교, ‘2026년 융합형 연구과제 성과발표회’ 교육부장관상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrZUZiSVppOWpRTmhybzNZUnd3ZUk3aXdHMFF5UVhvcEpfMUlsT2hGLS0yN2d5Q0hWcTNfeV81NXdpVzJGb1RhNVRITGFoV2hE?oc=5",
+      "source": "뉴스미터",
+      "kind": "domestic",
+      "publishedAt": "2026-12-24T01:38:15.000Z",
+      "description": "금계중학교, ‘2026년 융합형 연구과제 성과발표회’ 교육부장관상 수상 뉴스미터",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 57,
       "score": 63
     },
     {
@@ -592,32 +618,6 @@
       "score": 61
     },
     {
-      "id": "d815524a806e",
-      "title": "내년 등록금 인상률 2.84%로 제한… 최근 5년 중 최저",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ma3RqU1VGWlhTRHV1OTYydF9rMDlpQWpNUU5YX0g3WHYyZWhQUkR0dFNSWTNmV0ZZazZ4X2NMa3JfbmhEQ2ctemV4M014TjVkM3d3b1JGRl9YVmk3Z2Z4Q0YtNnAyZw?oc=5",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-24T01:00:00.000Z",
-      "description": "내년 등록금 인상률 2.84%로 제한… 최근 5년 중 최저 한국대학신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
-      "id": "8eb18c8909ca",
-      "title": "내년 대학 등록금 인상 한도 2.84%…최근 5년 새 최저",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qN2xjVFEyUkdETnpJTFZZejVlSS1HbDk2d2ZkejdjdVVYZXE3emtUMnVQb3YzTHVvbDZkdFVPV3J2MGh0dWNJOTVIOWZYWk5jdnZxS0V1VDRwYVIx?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-12-24T01:00:00.000Z",
-      "description": "내년 대학 등록금 인상 한도 2.84%…최근 5년 새 최저 뉴스핌",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61
-    },
-    {
       "id": "0871a10b9da9",
       "title": "2028 대입 심층분석｜통합형 수능, 대학마다 달라지는 합격 공식과 예비 고3 학습전략",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2hDSGdCVFNBU0ROczRKUUhQRkYtVm91MDdtYklxZWpFTWdZbXZDeWxXVDcwVnZ1ZzVET0V0SGxtdVN4NHFsVHM5X3JjV01MVERyVkdkZVFkMGh2Vmd2M3lPTEZHVUt3LXNrMzFSVjNqVjlTS2EwaEcwZTdPM19JVjJkT2pNVXp3dElR?oc=5",
@@ -644,7 +644,7 @@
       "score": 59,
       "originalTitle": "Korea revises university admissions rules to prevent disruptions and unfairness",
       "titleKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정",
-      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 규정 개정 조선비즈"
+      "summaryKo": "한국, 혼란과 불공정 방지를 위해 대학 입학 전형 규정 개정 조선비즈"
     },
     {
       "id": "c2c6b56b6f68",
@@ -712,19 +712,6 @@
       "score": 57
     },
     {
-      "id": "d93c13f5aea2",
-      "title": "대전시교육청, ‘대전 동부 국제교육 교원 역량 강화 직무연수’ 운영",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HTmR5X0t0RGhsQ0VVYTdNWVRmb0l5eUNMQTE4TTB2enlvZ2pzX1V1WjE5aEs1R0wydGZzNFhBaGJQMm9kd0ZPdTRNVGg0NGh5N21wVHpIdk5UUTFQ?oc=5",
-      "source": "누리일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-23T01:30:21.000Z",
-      "description": "대전시교육청, ‘대전 동부 국제교육 교원 역량 강화 직무연수’ 운영 누리일보",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 57
-    },
-    {
       "id": "8c5f3c78210c",
       "title": "AI 시대 대학 교육, 운영체계 전반 바꿔야…\"교수 역할·교육 방식도 대전환 필요\"",
       "url": "https://www.msn.com/ko-kr/news/other/ai-%EC%8B%9C%EB%8C%80-%EB%8C%80%ED%95%99-%EA%B5%90%EC%9C%A1-%EC%9A%B4%EC%98%81%EC%B2%B4%EA%B3%84-%EC%A0%84%EB%B0%98-%EB%B0%94%EA%BF%94%EC%95%BC-%EA%B5%90%EC%88%98-%EC%97%AD%ED%95%A0-%EA%B5%90%EC%9C%A1-%EB%B0%A9%EC%8B%9D%EB%8F%84-%EB%8C%80%EC%A0%84%ED%99%98-%ED%95%84%EC%9A%94/ar-AA2kaYQS",
@@ -763,8 +750,8 @@
       "policyRelevance": 44,
       "score": 55,
       "originalTitle": "South Korea tightens university admissions rules: Can students lose their seats over school bullying records?",
-      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나?",
-      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 학생이 입학 자격을 상실할 수 있나? Education Times"
+      "titleKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 잃을 수 있나?",
+      "summaryKo": "한국, 대학 입학 규정 강화: 학교 내 괴롭힘 기록으로 인해 학생들이 입학 자격을 상실할 수 있나? 에듀케이션 타임스"
     },
     {
       "id": "a24d282afb2f",
@@ -779,8 +766,8 @@
       "policyRelevance": 44,
       "score": 55,
       "originalTitle": "Korea plans to close school violence loopholes in university admissions",
-      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점을 보완할 계획",
-      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 - 조선비즈"
+      "titleKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획",
+      "summaryKo": "한국, 대학 입시에서 학교 폭력 관련 허점 보완 계획 Chosunbiz"
     },
     {
       "id": "b8f389e6945c",
@@ -795,7 +782,7 @@
       "policyRelevance": 53,
       "score": 55,
       "originalTitle": "The Ministry of Education and Training is seeking opinions from teachers and experts on revising the high school general education curriculum.",
-      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사 및 전문가의 의견을 구하고 있습니다.",
+      "titleKo": "교육훈련부는 고등학교 일반 교육 과정 개정에 대해 교사와 전문가의 의견을 구하고 있습니다.",
       "summaryKo": "교육훈련부가 고등학교 일반 교육 과정 개정을 위해 교사와 전문가의 의견을 구하고 있습니다. Vietnam.vn"
     },
     {
@@ -838,17 +825,30 @@
       "score": 53
     },
     {
-      "id": "beda7284f94b",
-      "title": "[단독] 교육부, '비교과교사 자격 재검토' 요청 답변 한 차례 연장…\"관계 기관·부서 협조 필요\"",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51bnNXcUxzRndlM0I3c1pwVkxFcGJ4SlZjRHpGYVFyZUllNDVQXzJ5bVJnQ1ZtUEtWdm1JZEl5Qzl1YktxRXJ1UnhQc2dYMXJMenZZaEZtNVdEZi10M2RRcg?oc=5",
-      "source": "전북미래교육신문",
+      "id": "d815524a806e",
+      "title": "내년 등록금 인상률 2.84%로 제한… 최근 5년 중 최저",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ma3RqU1VGWlhTRHV1OTYydF9rMDlpQWpNUU5YX0g3WHYyZWhQUkR0dFNSWTNmV0ZZazZ4X2NMa3JfbmhEQ2ctemV4M014TjVkM3d3b1JGRl9YVmk3Z2Z4Q0YtNnAyZw?oc=5",
+      "source": "한국대학신문",
       "kind": "domestic",
-      "publishedAt": "2026-12-23T01:00:28.000Z",
-      "description": "[단독] 교육부, '비교과교사 자격 재검토' 요청 답변 한 차례 연장…\"관계 기관·부서 협조 필요\" 전북미래교육신문",
-      "category": "교원·조직",
+      "publishedAt": "2026-12-24T01:00:00.000Z",
+      "description": "내년 등록금 인상률 2.84%로 제한… 최근 5년 중 최저 한국대학신문",
+      "category": "고등교육",
       "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 53
+      "policyRelevance": 40,
+      "score": 51
+    },
+    {
+      "id": "8eb18c8909ca",
+      "title": "내년 대학 등록금 인상 한도 2.84%…최근 5년 새 최저",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qN2xjVFEyUkdETnpJTFZZejVlSS1HbDk2d2ZkejdjdVVYZXE3emtUMnVQb3YzTHVvbDZkdFVPV3J2MGh0dWNJOTVIOWZYWk5jdnZxS0V1VDRwYVIx?oc=5",
+      "source": "뉴스핌",
+      "kind": "domestic",
+      "publishedAt": "2026-12-24T01:00:00.000Z",
+      "description": "내년 대학 등록금 인상 한도 2.84%…최근 5년 새 최저 뉴스핌",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 51
     },
     {
       "id": "8d392e10b4ca",
@@ -871,7 +871,7 @@
     "throughDate": "2026-12-27",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-25T15:00:00.000Z",
-    "windowEnd": "2026-12-27T00:58:34.761Z",
+    "windowEnd": "2026-12-27T01:43:40.004Z",
     "itemIds": [
       "524277cdea3f",
       "6ffd448ba31e",
@@ -889,11 +889,11 @@
       "foreign": 3
     },
     "headline": "오늘 아침 교육뉴스는 고등교육·입시·사교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 8건이 확인됐습니다. 국내 언론에서는 안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\"와 교육부, 고등교육법 시행령 개정안 국무회의 의결 등이 주요하게 다뤄졌습니다. 해외에서는 북한의 '교육 개혁'으로 고등학교가 인문계와 이공계로 나뉘고 대학 학점제가 도입된다 관련 보도가 확인됐습니다. 전체적으로는 고등교육·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 8건이 확인됐습니다. 국내 언론에서는 안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\"와 교육부, 고등교육법 시행령 개정안 국무회의 의결 등이 주요하게 다뤄졌습니다. 해외에서는 북한의 '교육 개혁'으로 고등학교가 인문계와 이과로 나뉘고 대학 학점제가 도입된다 관련 보도가 확인됐습니다. 전체적으로는 고등교육·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "고등교육",
-        "summary": "북한의 '교육 개혁'으로 고등학교가 인문계와 이공계로 나뉘고 대학 학점제가 도입된다 · 대학 연구부정 발생부터 자체 판정까지 투명하게 공개된다... 교육부, 실태조사 절차 구체화 · 대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
+        "summary": "북한의 '교육 개혁'으로 고등학교가 인문계와 이과로 나뉘고 대학 학점제가 도입된다 · 대학 연구부정 발생부터 자체 판정까지 투명하게 공개된다... 교육부, 실태조사 절차 구체화 · 대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
         "why": "대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
         "sources": [
           "뉴스1",
