@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:28:45.205Z",
+  "generatedAt": "2026-12-28T02:15:25.125Z",
   "retentionDays": 30,
   "days": [
     "2026-12-28",
@@ -32,6 +32,20 @@
   ],
   "items": [
     {
+      "id": "4c09a0e69d17",
+      "title": "과천시, 맞춤형 교육복지 확대…사교육 부담 줄이고 교육격차 완화",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PTFNrSk1sMDY0XzlOTXI0dUJOZHpEYnFDRmRFQ0ZtREVkWC1SVk5vcXBiaGliMFAzUXEtSDJMSGlQemtzWG1HOVlJOEE0TnlPRUc4UzBZcHZXbEE?oc=5",
+      "source": "경기일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-28T01:59:17.000Z",
+      "description": "과천시, 맞춤형 교육복지 확대…사교육 부담 줄이고 교육격차 완화 경기일보",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 72,
+      "snapshotDate": "2026-12-28"
+    },
+    {
       "id": "3db95172bffe",
       "title": "우석대 앵커사업단, 지방소멸 위기 극복할 지역대학의 새로운 역할 모색",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96dWwxYzJvS045NHlWWmJiVE5TN0RNNUR5cmh0UzFrUjJQMm1oQlBFUHplUUtMdVpodmYtR3VGbE02RVczc0kyTEZ3UTd3dy1RYjlfaGxhcWxKdw?oc=5",
@@ -43,6 +57,20 @@
       "feedProvider": "google",
       "policyRelevance": 40,
       "score": 71,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "id": "9a69c5d35371",
+      "title": "강원교육청, 교권침해 현장에 전문가 88명 투입…2027년부터 학교 직접 지원",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qLTd4cjNBQnFjUkZLc1BxTy1BRGc4SzZJbHRSb1V0MVc1N1pvU1BLYjRseVNXTnNpc0FKNVlndHdVWW9aSHhqcHJNTHgzcDM2SmNVZzM1SXVSdDZZTk9BQjFUdHFPcFVGUG5HRW12ci1ydw?oc=5",
+      "source": "www.reporternside.com",
+      "kind": "domestic",
+      "publishedAt": "2026-12-28T00:46:36.000Z",
+      "description": "강원교육청, 교권침해 현장에 전문가 88명 투입…2027년부터 학교 직접 지원 www.reporternside.com",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 82,
       "snapshotDate": "2026-12-28"
     },
     {
@@ -144,6 +172,20 @@
       "snapshotDate": "2026-12-28"
     },
     {
+      "id": "73ad266c6fcc",
+      "title": "지방소멸·초저출생 위기, AI 기반 정책 혁신에서 해법 찾는다",
+      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%A7%80%EB%B0%A9%EC%86%8C%EB%A9%B8-%EC%B4%88%EC%A0%80%EC%B6%9C%EC%83%9D-%EC%9C%84%EA%B8%B0-ai-%EA%B8%B0%EB%B0%98-%EC%A0%95%EC%B1%85-%ED%98%81%EC%8B%A0%EC%97%90%EC%84%9C-%ED%95%B4%EB%B2%95-%EC%B0%BE%EB%8A%94%EB%8B%A4/ar-AA2krfjK",
+      "source": "브릿지경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-27T17:31:38.000Z",
+      "description": "지방소멸과 초저출생 위기가 심화되고 인공지능(AI) 기술을 기반으로 한 산업구조의 변화가 가속화되는 가운데 AI를 활용한 정책 기획 혁신과 지속가능한 지역발전, 인구구조 변화에 대응하기 위한 다각적인 정책 대안이 제시됐다. 한국자치행정학회(회장 정준호 전북대 교수)는 전북대학교 인문사회관에서 ‘AI 시대 광역화와 분권화의 융합적 발전 전략’을 대주제로 ‘2 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 75,
+      "snapshotDate": "2026-12-28"
+    },
+    {
       "id": "3e6dbe736956",
       "title": "의정부시의회, AI 활용해 정책 분석·의정활동 역량 높인다",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UT04tV09nRC1NdzNWcnV6alNRd0hvcmU3VEwxLWwwSF9IcU4wX0t1Ti16aFY0eHRKSmhYTFFxbnpUT29NdzFlQWpQc2hHNllRQlBNd0ZTLTRmMXFiMmZlb2ZrdE5UQV9zeE9pWFp3?oc=5",
@@ -155,6 +197,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 86,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "id": "70e6992692fb",
+      "title": "교육부-국가유산진흥원, 학교 역사교육 강화 나서",
+      "url": "https://edu.chosun.com/site/data/html_dir/2026/12/28/2026122880039.html",
+      "source": "조선에듀",
+      "kind": "domestic",
+      "publishedAt": "2026-12-27T12:20:00.000Z",
+      "description": "장홍재 교육부 학교정책실장은 “국가유산은 학생들이 역사를 보고 느끼며 배울 수 있는 살아있는 교과서”라며 “국가유산진흥원이 보유한 자원과 역량을 활용해 학교의 역사수업과 현장 체험이 풍성하게 운영되도록 적극 지원하겠다”고 밝혔다.",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 87,
       "snapshotDate": "2026-12-28"
     },
     {
@@ -238,7 +294,7 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 73,
+      "score": 63,
       "snapshotDate": "2026-12-28"
     },
     {
@@ -541,6 +597,20 @@
       "snapshotDate": "2026-12-28"
     },
     {
+      "id": "52db8ead69d4",
+      "title": "'장애학생 등 교육권 보장' 13대 정책 제안‥청와대 “이달 내 교육부와 협의”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qUTVVTGNsVkZ1TFY1UTVrWFl6VVlvRUZqSzdXbllXbUthVmNZeHRwQm5rOHczb0lIM3Q4OTd4NTNNMjN1d015dE41bThCVjlVTWRZYTdBbkdoVUYzZEVINjc0Vl9ydmxfOW02cEpB0gFyQVVfeXFMTXJsdFh3ZXpsOFhZcWctRE84Y0ZWNnZWS1NhbGNjT195RFQ0b0otUjQtclFrSF9mb3hDb25NRjFkM3JIYlhydTF4N0ZVU3FvVGNwQnhUNnRrLS1ETFkyWUNWeEdFNFo4NHNFcHpIYlQ5cW9R?oc=5",
+      "source": "에이블뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-24T08:44:00.000Z",
+      "description": "'장애학생 등 교육권 보장' 13대 정책 제안‥청와대 “이달 내 교육부와 협의” 에이블뉴스",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 87,
+      "score": 72,
+      "snapshotDate": "2026-12-28"
+    },
+    {
       "id": "8408a8e5870d",
       "title": "교육부 직제 개정안에 장애인 교원은 없다",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50ZTZINFR1ZlFSNmJJdE52WUVMZThVNkNTSHBScGpnVDByUzlWZWZpLVBPeURSWWZNa0J5QTV5LUZfWXBTRHVjMzVkUVRidG5hY3N3eV9hd2M3Wlhyb3dCdkZvVm9nZXA1elBhYTV30gFyQVVfeXFMT3FHR3BPejFUZTJ2MVpZUU9vUHRUVW8tRHl3X3F3NUQyWklPTHBxS1Y1T214UF93alFsNXhaT19KQ0VwMVBjanROemg4OUZHZlNvSlQzTlFqSG9tTk9YYUk5VU04Q3haX1NqX2lIZnVGeUxR?oc=5",
@@ -679,7 +749,7 @@
       "feedProvider": "google",
       "policyRelevance": 57,
       "score": 63,
-      "snapshotDate": "2026-12-28"
+      "snapshotDate": "2026-12-27"
     },
     {
       "id": "d815524a806e",
@@ -8349,74 +8419,6 @@
       "policyRelevance": 100,
       "score": 95,
       "snapshotDate": "2026-12-09"
-    },
-    {
-      "id": "69bfd565168c",
-      "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108000&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-06T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "AI·디지털",
-      "policyRelevance": 100,
-      "score": 109,
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "08dc3d94db6e",
-      "title": "“학생 마음건강, 예방부터 위기 지원까지” 「2026년 학생 마음건강 사업 성과공유회」 개최",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108001&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-06T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "유·초중등",
-      "policyRelevance": 100,
-      "score": 105,
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "2113a8b259f2",
-      "title": "학생 마음 돌봄 사례 한자리에…교육부, 마음건강 성과공유회 개최",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRWRtNWRjcld4c3EwbWJUU01Xa3EySUtkRjhyRDZnV0xqenVDU2xEZW0wa3d4UWtYRXgyU3ptRXFPVUZTeDNzX0gwNVp0TFQtbW5BTTFNVUxZajlP?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "description": "학생 마음 돌봄 사례 한자리에…교육부, 마음건강 성과공유회 개최 뉴스핌",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 53,
-      "score": 67,
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "9f8a20c13594",
-      "title": "대학생 AI 구독료 부담 던다…교육부, 내년 200억 지원",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10czJXcUNVektfMW5BbW1CSVJnVE9Hek5Heko2TTQ0NGVaYlpGOUV4LW5HNm9BUUpwZ3pHcTUyN0Q0NEozVzRpNWRhajJBaExqc3p0S3dQVncyUUpC?oc=5",
-      "source": "뉴스핌",
-      "kind": "domestic",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "description": "대학생 AI 구독료 부담 던다…교육부, 내년 200억 지원 뉴스핌",
-      "category": "AI·디지털",
-      "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 67,
-      "snapshotDate": "2026-12-08"
-    },
-    {
-      "id": "aedc243e8451",
-      "title": "교육부, 학생 마음건강 정책 점검…위기학생 지원체계 강화",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJaFB3UVhWSFRNdlZlUUtzZHJRZ0pDM3FKVW1wMkFMTWlsZTE3c3Zsd3RNd0Q4Uzh6NGdVc1FnTHZQZmhwRGFZQUtVREl1WnJ2c3d5TGVxSk0wQQ?oc=5",
-      "source": "뉴스1",
-      "kind": "domestic",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "description": "교육부, 학생 마음건강 정책 점검…위기학생 지원체계 강화 뉴스1",
-      "category": "유·초중등",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 87,
-      "snapshotDate": "2026-12-06"
     }
   ]
 }

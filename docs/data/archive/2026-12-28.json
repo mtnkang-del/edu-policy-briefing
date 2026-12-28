@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-28T01:28:19.401Z",
-  "generatedAtKST": "2026-12-28T10:27:56.873+09:00",
+  "generatedAt": "2026-12-28T02:14:59.286Z",
+  "generatedAtKST": "2026-12-28T11:14:36.757+09:00",
   "date": "2026-12-28",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": false,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 0,
-    "domesticBing": 7,
-    "domesticGoogle": 207,
-    "foreignBing": 4,
-    "foreignGoogle": 251,
-    "carried": 60,
-    "rawUnique": 403,
-    "policyRejected": 353,
-    "policyKept": 50
+    "domesticBing": 11,
+    "domesticGoogle": 210,
+    "foreignBing": 3,
+    "foreignGoogle": 252,
+    "carried": 107,
+    "rawUnique": 411,
+    "policyRejected": 357,
+    "policyKept": 54
   },
   "briefing": [
     "교육부 예산 119조 2288억 원… 고등교육 19조 3240억 원으로 확대 — 한국대학신문",
     "[2026 송년기획/고등교육 10대 키워드②] ‘수능 혼선’ 교육부 장관 사퇴·대학가 시국선언 등 올해 고등교육 핫이슈는? — 한국대학신문",
     "\"학교 역사교육 활성화\"…교육부-국가유산진흥원 업무협약 — 연합뉴스",
-    "의정부시의회, AI 활용해 정책 분석·의정활동 역량 높인다 — 뉴스타운",
-    "교육부, 고등교육법 시행령 개정안 국무회의 의결 — 교육연합신문"
+    "교육부-국가유산진흥원, 학교 역사교육 강화 나서 — 조선에듀",
+    "의정부시의회, AI 활용해 정책 분석·의정활동 역량 높인다 — 뉴스타운"
   ],
   "stats": {
-    "total": 50,
+    "total": 54,
     "official": 0,
-    "domestic": 42,
+    "domestic": 46,
     "foreign": 8
   },
   "items": [
@@ -70,6 +70,19 @@
       "score": 91
     },
     {
+      "id": "70e6992692fb",
+      "title": "교육부-국가유산진흥원, 학교 역사교육 강화 나서",
+      "url": "https://edu.chosun.com/site/data/html_dir/2026/12/28/2026122880039.html",
+      "source": "조선에듀",
+      "kind": "domestic",
+      "publishedAt": "2026-12-27T12:20:00.000Z",
+      "description": "장홍재 교육부 학교정책실장은 “국가유산은 학생들이 역사를 보고 느끼며 배울 수 있는 살아있는 교과서”라며 “국가유산진흥원이 보유한 자원과 역량을 활용해 학교의 역사수업과 현장 체험이 풍성하게 운영되도록 적극 지원하겠다”고 밝혔다.",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 87
+    },
+    {
       "id": "3e6dbe736956",
       "title": "의정부시의회, AI 활용해 정책 분석·의정활동 역량 높인다",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UT04tV09nRC1NdzNWcnV6alNRd0hvcmU3VEwxLWwwSF9IcU4wX0t1Ti16aFY0eHRKSmhYTFFxbnpUT29NdzFlQWpQc2hHNllRQlBNd0ZTLTRmMXFiMmZlb2ZrdE5UQV9zeE9pWFp3?oc=5",
@@ -94,6 +107,19 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 86
+    },
+    {
+      "id": "9a69c5d35371",
+      "title": "강원교육청, 교권침해 현장에 전문가 88명 투입…2027년부터 학교 직접 지원",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qLTd4cjNBQnFjUkZLc1BxTy1BRGc4SzZJbHRSb1V0MVc1N1pvU1BLYjRseVNXTnNpc0FKNVlndHdVWW9aSHhqcHJNTHgzcDM2SmNVZzM1SXVSdDZZTk9BQjFUdHFPcFVGUG5HRW12ci1ydw?oc=5",
+      "source": "www.reporternside.com",
+      "kind": "domestic",
+      "publishedAt": "2026-12-28T00:46:36.000Z",
+      "description": "강원교육청, 교권침해 현장에 전문가 88명 투입…2027년부터 학교 직접 지원 www.reporternside.com",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 82
     },
     {
       "id": "257c934c2a5c",
@@ -213,6 +239,19 @@
       "score": 75
     },
     {
+      "id": "73ad266c6fcc",
+      "title": "지방소멸·초저출생 위기, AI 기반 정책 혁신에서 해법 찾는다",
+      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%A7%80%EB%B0%A9%EC%86%8C%EB%A9%B8-%EC%B4%88%EC%A0%80%EC%B6%9C%EC%83%9D-%EC%9C%84%EA%B8%B0-ai-%EA%B8%B0%EB%B0%98-%EC%A0%95%EC%B1%85-%ED%98%81%EC%8B%A0%EC%97%90%EC%84%9C-%ED%95%B4%EB%B2%95-%EC%B0%BE%EB%8A%94%EB%8B%A4/ar-AA2krfjK",
+      "source": "브릿지경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-27T17:31:38.000Z",
+      "description": "지방소멸과 초저출생 위기가 심화되고 인공지능(AI) 기술을 기반으로 한 산업구조의 변화가 가속화되는 가운데 AI를 활용한 정책 기획 혁신과 지속가능한 지역발전, 인구구조 변화에 대응하기 위한 다각적인 정책 대안이 제시됐다. 한국자치행정학회(회장 정준호 전북대 교수)는 전북대학교 인문사회관에서 ‘AI 시대 광역화와 분권화의 융합적 발전 전략’을 대주제로 ‘2 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 75
+    },
+    {
       "id": "6e725249d15b",
       "title": "성별 고정관념 깨는 학생들…교육부, 양성평등 우수사례 6팀 선정",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZkxPTWVHSWI2d1VZeFVkeE9ycHhJNEFJTjg4a0ZQNldjUkFFb0o5YjRaT25WMFZaUHRuWko4SVVENjE0cE5QVHZYNGlBVWNMU25QalktR2FPNWJ6?oc=5",
@@ -226,17 +265,17 @@
       "score": 73
     },
     {
-      "id": "3eb1ffde0bae",
-      "title": "[교육타파] 교과서엔 '국회', 학생부엔 '입법기관'…헌법기관 이름도 못 쓰나",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zckJ2NkRKRmYwdVlTemMxQjNKZDZSdFhJT3NUNGVXbGVDZ2dkNEVrTHRMZ0pUQ0ZXTDFwc3l2NGxkVllkdkRVTzY2cFpGbi12VmVfNzZEVlNOTEhjRTBWUg?oc=5",
-      "source": "전북미래교육신문",
+      "id": "4c09a0e69d17",
+      "title": "과천시, 맞춤형 교육복지 확대…사교육 부담 줄이고 교육격차 완화",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PTFNrSk1sMDY0XzlOTXI0dUJOZHpEYnFDRmRFQ0ZtREVkWC1SVk5vcXBiaGliMFAzUXEtSDJMSGlQemtzWG1HOVlJOEE0TnlPRUc4UzBZcHZXbEE?oc=5",
+      "source": "경기일보",
       "kind": "domestic",
-      "publishedAt": "2026-12-27T02:13:58.000Z",
-      "description": "[교육타파] 교과서엔 '국회', 학생부엔 '입법기관'…헌법기관 이름도 못 쓰나 전북미래교육신문",
-      "category": "유·초중등",
+      "publishedAt": "2026-12-28T01:59:17.000Z",
+      "description": "과천시, 맞춤형 교육복지 확대…사교육 부담 줄이고 교육격차 완화 경기일보",
+      "category": "입시·사교육",
       "feedProvider": "google",
-      "policyRelevance": 45,
-      "score": 73
+      "policyRelevance": 42,
+      "score": 72
     },
     {
       "id": "1e2502b16419",
@@ -249,6 +288,19 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
+      "score": 72
+    },
+    {
+      "id": "52db8ead69d4",
+      "title": "'장애학생 등 교육권 보장' 13대 정책 제안‥청와대 “이달 내 교육부와 협의”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qUTVVTGNsVkZ1TFY1UTVrWFl6VVlvRUZqSzdXbllXbUthVmNZeHRwQm5rOHczb0lIM3Q4OTd4NTNNMjN1d015dE41bThCVjlVTWRZYTdBbkdoVUYzZEVINjc0Vl9ydmxfOW02cEpB0gFyQVVfeXFMTXJsdFh3ZXpsOFhZcWctRE84Y0ZWNnZWS1NhbGNjT195RFQ0b0otUjQtclFrSF9mb3hDb25NRjFkM3JIYlhydTF4N0ZVU3FvVGNwQnhUNnRrLS1ETFkyWUNWeEdFNFo4NHNFcHpIYlQ5cW9R?oc=5",
+      "source": "에이블뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-24T08:44:00.000Z",
+      "description": "'장애학생 등 교육권 보장' 13대 정책 제안‥청와대 “이달 내 교육부와 협의” 에이블뉴스",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 87,
       "score": 72
     },
     {
@@ -370,6 +422,19 @@
       "score": 65
     },
     {
+      "id": "3eb1ffde0bae",
+      "title": "[교육타파] 교과서엔 '국회', 학생부엔 '입법기관'…헌법기관 이름도 못 쓰나",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zckJ2NkRKRmYwdVlTemMxQjNKZDZSdFhJT3NUNGVXbGVDZ2dkNEVrTHRMZ0pUQ0ZXTDFwc3l2NGxkVllkdkRVTzY2cFpGbi12VmVfNzZEVlNOTEhjRTBWUg?oc=5",
+      "source": "전북미래교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-27T02:13:58.000Z",
+      "description": "[교육타파] 교과서엔 '국회', 학생부엔 '입법기관'…헌법기관 이름도 못 쓰나 전북미래교육신문",
+      "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 63
+    },
+    {
       "id": "b76f6be05939",
       "title": "대학 연구부정 발생부터 자체 판정까지 투명하게 공개된다... 교육부, 실태조사 절차 구체화",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YMDg5X3c1VXF4MHB1MVZSS1ltM3U0UUFUZU1jZ3NFZFRBWlFqTUZmTTZKZUdkeTNzRTNPRzhnQnhLZThxNjhjUE9zaUp3clZCdWdrLTlRY0JfaTEyZG52TmdiN0xPZw?oc=5",
@@ -393,19 +458,6 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 63
-    },
-    {
-      "id": "093c5ebf73f3",
-      "title": "금계중학교, ‘2026년 융합형 연구과제 성과발표회’ 교육부장관상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrZUZiSVppOWpRTmhybzNZUnd3ZUk3aXdHMFF5UVhvcEpfMUlsT2hGLS0yN2d5Q0hWcTNfeV81NXdpVzJGb1RhNVRITGFoV2hE?oc=5",
-      "source": "뉴스미터",
-      "kind": "domestic",
-      "publishedAt": "2026-12-24T01:38:15.000Z",
-      "description": "금계중학교, ‘2026년 융합형 연구과제 성과발표회’ 교육부장관상 수상 뉴스미터",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 57,
       "score": 63
     },
     {
@@ -702,12 +754,14 @@
     "throughDate": "2026-12-28",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-26T15:00:00.000Z",
-    "windowEnd": "2026-12-28T01:28:19.401Z",
+    "windowEnd": "2026-12-28T02:14:59.286Z",
     "itemIds": [
       "09688b647da1",
       "16457fbeaa9e",
       "7668c643b654",
+      "70e6992692fb",
       "3e6dbe736956",
+      "9a69c5d35371",
       "257c934c2a5c",
       "3b1057e48b60",
       "a7552f1e2a5a",
@@ -715,23 +769,35 @@
       "aad1467d9271",
       "22ac7a3a0ffe",
       "903f63562ac2",
+      "73ad266c6fcc",
       "6e725249d15b",
-      "3eb1ffde0bae",
+      "4c09a0e69d17",
       "1e2502b16419",
       "3db95172bffe",
       "05cef3164527",
       "2c128b2ee16e",
-      "1316db45a912"
+      "1316db45a912",
+      "3eb1ffde0bae"
     ],
     "stats": {
-      "total": 18,
+      "total": 22,
       "official": 0,
-      "domestic": 17,
+      "domestic": 21,
       "foreign": 1
     },
-    "headline": "오늘 아침 교육뉴스는 고등교육·입시·사교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 18건이 확인됐습니다. 국내 언론에서는 교육부 예산 119조 2288억 원… 고등교육 19조 3240억 원으로 확대와 [2026 송년기획/고등교육 10대 키워드②] ‘수능 혼선’ 교육부 장관 사퇴·대학가 시국선언 등 올해 고등교육 핫이슈는? 등이 주요하게 다뤄졌습니다. 해외에서는 North Korea's 'Education Reform' Splits High Schools Into Liberal Arts and Science, Adds University Credit System 관련 보도가 확인됐습니다. 전체적으로는 고등교육·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "headline": "오늘 아침 교육뉴스는 입시·사교육·고등교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 22건이 확인됐습니다. 국내 언론에서는 교육부 예산 119조 2288억 원… 고등교육 19조 3240억 원으로 확대와 [2026 송년기획/고등교육 10대 키워드②] ‘수능 혼선’ 교육부 장관 사퇴·대학가 시국선언 등 올해 고등교육 핫이슈는? 등이 주요하게 다뤄졌습니다. 해외에서는 North Korea's 'Education Reform' Splits High Schools Into Liberal Arts and Science, Adds University Credit System 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·고등교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
+      {
+        "title": "입시·사교육",
+        "summary": "[2026 송년기획/고등교육 10대 키워드②] ‘수능 혼선’ 교육부 장관 사퇴·대학가 시국선언 등 올해 고등교육 핫이슈는? · \"학교 역사교육 활성화\"…교육부-국가유산진흥원 업무협약 · 교육부-국가유산진흥원, 학교 역사교육 강화 나서",
+        "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
+        "sources": [
+          "한국대학신문",
+          "연합뉴스",
+          "조선에듀"
+        ]
+      },
       {
         "title": "고등교육",
         "summary": "교육부 예산 119조 2288억 원… 고등교육 19조 3240억 원으로 확대 · [송년기획/고등교육 정책 주요 키워드] 대학 재정의 틀 바꾸는 고등교육 정책… 고등교육 예산 확대, 미래대응기금 신설 · 우석대 앵커사업단, 지방소멸 위기 극복할 지역대학의 새로운 역할 모색",
@@ -742,37 +808,29 @@
         ]
       },
       {
-        "title": "입시·사교육",
-        "summary": "[2026 송년기획/고등교육 10대 키워드②] ‘수능 혼선’ 교육부 장관 사퇴·대학가 시국선언 등 올해 고등교육 핫이슈는? · \"학교 역사교육 활성화\"…교육부-국가유산진흥원 업무협약 · 교육부·국가유산진흥원 업무협약… 학교 역사교육 활성화",
-        "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
-        "sources": [
-          "한국대학신문",
-          "연합뉴스"
-        ]
-      },
-      {
         "title": "AI·디지털",
-        "summary": "의정부시의회, AI 활용해 정책 분석·의정활동 역량 높인다 · 인천광역시교육청, 교사는 수업에 집중하고 학생은 배움에 몰입하는 디지털튜터 지원 확대 · [60초 교육정책] 대학생 AI 구독료 부담 '뚝'…내년 3월부터 공동구독 지원",
+        "summary": "의정부시의회, AI 활용해 정책 분석·의정활동 역량 높인다 · 인천광역시교육청, 교사는 수업에 집중하고 학생은 배움에 몰입하는 디지털튜터 지원 확대 · 지방소멸·초저출생 위기, AI 기반 정책 혁신에서 해법 찾는다",
         "why": "AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다.",
         "sources": [
           "뉴스타운",
           "대한민국교육신문",
-          "뉴스핌"
+          "브릿지경제 on MSN"
         ]
       },
       {
         "title": "교원·조직",
-        "summary": "[신년인터뷰] 권순기경남교육감 \"교권 정상화의 원년으로 삼겠다\" · 강원특별자치도교육청, 2026 국제 바칼로레아(IB) 교원연구회 성과보고회 개최",
+        "summary": "강원교육청, 교권침해 현장에 전문가 88명 투입…2027년부터 학교 직접 지원 · [신년인터뷰] 권순기경남교육감 \"교권 정상화의 원년으로 삼겠다\" · 강원특별자치도교육청, 2026 국제 바칼로레아(IB) 교원연구회 성과보고회 개최",
         "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
         "sources": [
+          "www.reporternside.com",
           "뉴스핌",
           "대한민국교육신문"
         ]
       }
     ],
     "watchpoints": [
-      "고등교육: 대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
       "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
+      "고등교육: 대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
       "AI·디지털: AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다."
     ]
   }
