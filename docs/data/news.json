@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-30T02:01:37.171Z",
-  "generatedAtKST": "2026-12-30T11:01:35.115+09:00",
+  "generatedAt": "2026-12-30T02:51:32.355Z",
+  "generatedAtKST": "2026-12-30T11:51:09.813+09:00",
   "date": "2026-12-30",
   "aiSummaryEnabled": false,
-  "foreignTranslationEnabled": true,
+  "foreignTranslationEnabled": false,
   "retentionDays": 30,
   "collectionHealth": {
-    "officialLive": 10,
-    "domesticBing": 27,
-    "domesticGoogle": 174,
+    "officialLive": 0,
+    "domesticBing": 24,
+    "domesticGoogle": 171,
     "foreignBing": 6,
-    "foreignGoogle": 179,
-    "carried": 127,
-    "rawUnique": 405,
-    "policyRejected": 265,
+    "foreignGoogle": 291,
+    "carried": 204,
+    "rawUnique": 481,
+    "policyRejected": 339,
     "policyKept": 80
   },
   "briefing": [
@@ -25,8 +25,8 @@
   ],
   "stats": {
     "total": 80,
-    "official": 9,
-    "domestic": 69,
+    "official": 6,
+    "domestic": 72,
     "foreign": 2
   },
   "items": [
@@ -194,6 +194,19 @@
       "score": 100
     },
     {
+      "id": "caf2a7fae6d4",
+      "title": "교권보호 전담 조직 보강…교육부, 현장 신뢰 회복 나선다",
+      "url": "https://www.nbnnews.co.kr/news/articleView.html?idxno=1081540",
+      "source": "내외뉴스통신",
+      "kind": "domestic",
+      "publishedAt": "2026-12-29T13:14:00.000Z",
+      "description": "[내외뉴스통신] 신동익 기자교육부가 교권 보호와 청년 정책 기능 강화를 핵심으로 하는 조직개편을 단행한다. 행정안전부와 함께 마련한 이번 '교육부와 그 소속기관 직제 일부 개정령안'은 국무회의 의결을 거쳤으며, 2027년 1월 1일부터 시행될 예정이다. 이번 개편은 정책 수요자를 중심으로 조직 체계를 재정비하여 교육 현장의 신뢰를 회복하고 미래 인재 양성 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
+      "score": 96
+    },
+    {
       "id": "d55eb758a077",
       "title": "경북교육청, AI 시대 맞춤형 교육체계로 전면 개편…사람 중심 AX 대전환 추진",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83ZnAzV0h6V3l1cFJGN3JiQ0dIUDRfbHBKN3RpYjZVa2h6RS13cjdTTlVrZWFYbFRhNVFHZVlROWxkVUVoTGZnTTZwSlRYNGE1UHhfaG80YTQ0azBaNzFZ?oc=5",
@@ -230,18 +243,6 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 95
-    },
-    {
-      "id": "edcf13e9c6a4",
-      "title": "2027학년도 대학(대학원) 등록금 인상률 산정방법 공고",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108161&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-24T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "입시·사교육",
-      "policyRelevance": 100,
       "score": 95
     },
     {
@@ -310,30 +311,6 @@
       "score": 94
     },
     {
-      "id": "258910cc0213",
-      "title": "언어의 장벽을 넘어, 세계와 미래를 잇다 ‘제3차 특수외국어 교육 진흥 기본계획’ 발표",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108151&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-23T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "기타",
-      "policyRelevance": 100,
-      "score": 94
-    },
-    {
-      "id": "767a652038af",
-      "title": "「고등교육법 시행령」 일부개정령안 국무회의 통과",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108145&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-22T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "재정·법령",
-      "policyRelevance": 100,
-      "score": 94
-    },
-    {
       "id": "ce609cd171b9",
       "title": "교육부, 교육공동체 신뢰 회복 및 청년 지원 강화를 위한 교육부 조직개편 추진",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yMzN2NnF0d3N3bUhMcDFZaXdwTl8wSmN6RHo1MmpsS1pzcUpib1pRZlhqa0tmZFJaNnVPeHdGdDd6ZHU0cWdtdU4tcw?oc=5",
@@ -349,7 +326,7 @@
     {
       "id": "2520e9fb2ce7",
       "title": "교육부, 2027년 조직 개편…교권 보호·청년 정책·학생 지원 강화",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBkRENQdFhpLTliRGlFUzgxc2h3TDlIbWZ6VVltQlI3RHlXSEpNeXhoRTBadDRCNEYyOE91X0N3b0NzQUU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02TDJNRVBtZ2U5dlAtb1Z2b0FoVjh1S09JNEtUY2JCNW5ZdTZTUkNmZ2hBUGlGdkFuVXpvUjE3RWNRd1B6?oc=5",
       "source": "한국공공정책신문",
       "kind": "domestic",
       "publishedAt": "2026-12-30T01:41:38.000Z",
@@ -368,6 +345,19 @@
       "publishedAt": "2026-12-29T23:12:44.000Z",
       "description": "교육부 조직개편 의결, ‘학생보호정책과’ 신설… 학교폭력·정서위기 지원 통합 베이비뉴스",
       "category": "유·초중등",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 91
+    },
+    {
+      "id": "4dea0357c653",
+      "title": "교육부 조직개편…교권 보호·청년 지원·학생 안전 강화",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52dGh0elRiSlJTOHVwOFl0czZEMkZGOTByNG5wX0pDczk2dFEwU3g2TW5kS0RXbWxSRGs5XzhmWl83TElHVUhma3prOWZ4U0JXTXJXakQ3UTRXdUJQUEZOOG13VkxEOXF3czloVg?oc=5",
+      "source": "호남교육신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-29T15:01:27.000Z",
+      "description": "교육부 조직개편…교권 보호·청년 지원·학생 안전 강화 호남교육신문",
+      "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 75,
       "score": 91
@@ -633,6 +623,19 @@
       "score": 85
     },
     {
+      "id": "9efbbc4d92e0",
+      "title": "[2026 교육 결산] AI에 흔들린 33년 수능…대입제도 대전환 기로",
+      "url": "https://www.newspim.com/news/view/20261229000845",
+      "source": "뉴스핌",
+      "kind": "domestic",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "description": "[서울=뉴스핌] 황혜영 기자 = 인공지능(AI) 기술의 급속한 발전에 33년간 이어진 대학수학능력시험(수능) 체제가 대전환의 기로에 섰다. 올해 수능에서 스마트안경 등 첨단기기를 활용한 부정행위가 잇따르면서 시험의 공정성뿐 아니라 정답 찾기 중심의 교육·평 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 83
+    },
+    {
       "id": "6e9be708d32b",
       "title": "교육부, 초‧중‧고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51Vjk0UE5Sdm45bmJpVm1rMk9Cd3VYZWg2YVg4RnlWcU9fZ0hmTzNqUk9VN0Z2b21nb242YkxJb3FUeDZhUkRXNFpwbFZfTFFLN3poYU1GeVZUd215S3Vjczg0UQ?oc=5",
@@ -734,6 +737,19 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
+      "score": 82
+    },
+    {
+      "id": "d5da9d46a84b",
+      "title": "교육부, 교권 보호 전담기구 신설…서논술 평가 활성화 기구도(종합)",
+      "url": "https://www.msn.com/ko-kr/news/national/%EA%B5%90%EC%9C%A1%EB%B6%80-%EA%B5%90%EA%B6%8C-%EB%B3%B4%ED%98%B8-%EC%A0%84%EB%8B%B4%EA%B8%B0%EA%B5%AC-%EC%8B%A0%EC%84%A4-%EC%84%9C%EB%85%BC%EC%88%A0-%ED%8F%89%EA%B0%80-%ED%99%9C%EC%84%B1%ED%99%94-%EA%B8%B0%EA%B5%AC%EB%8F%84%EC%A2%85%ED%95%A9/ar-AA2kwmPe",
+      "source": "연합뉴스 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-28T23:21:53.000Z",
+      "description": "'청년 정책 조정' 청년지역인재지원관 신설 (서울=연합뉴스) 노재현 기자 = 교육부가 내년 1월 교육 활동 보호와 교육공동체의 신뢰 회복을 위한 전담기구를 신설한다. 교육부는 29일 이런 내용을 담은 '교육부와 그 소속기관 직제 일부 개정령안'이 국무회의에서 의결돼 다음 달 1일 시행된다고 밝혔다. 개정안에 따르면 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
       "score": 82
     },
     {
@@ -865,9 +881,7 @@
       "feedProvider": "bing",
       "policyRelevance": 53,
       "score": 79,
-      "originalTitle": "Five major reforms that reshaped education sector in 2026",
-      "titleKo": "2026년 교육 부문을 변화시킨 5대 개혁",
-      "summaryKo": "정부는 초등학교 교사 양성 과정 전면 개편, 학교 재정 지원 방식 개정, 수업 시간표 재조정, 교칙 강화 등 일련의 주요 교육 개혁을 도입했습니다..."
+      "originalTitle": "Five major reforms that reshaped education sector in 2026"
     },
     {
       "id": "e91f1da291c9",
@@ -1024,9 +1038,20 @@
       "feedProvider": "google",
       "policyRelevance": 53,
       "score": 75,
-      "originalTitle": "A year of education reforms: What changes did the Ministry of Education and Research implement in 2026?",
-      "titleKo": "교육 개혁의 한 해: 2026년 교육부에서 시행한 변화는 무엇인가요?",
-      "summaryKo": "교육 개혁의 한 해: 2026년 교육연구부가 시행한 변화는 무엇인가? Moldova 1"
+      "originalTitle": "A year of education reforms: What changes did the Ministry of Education and Research implement in 2026?"
+    },
+    {
+      "id": "216c687a6996",
+      "title": "경북교육청, 2027년 ‘사람 중심 AX 교육 대전환’ 본격 추진",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rUlBITWpralR0akN0TktoOXVZdnZYdFlaSW5UeU9KVWhsdGMtOGRoUlJ5cmdmRHF5YVUtZ0d0anQ5bi1RajNXdEtGdUFCd2JKNi1WbUhJd3lNZXhFQWlvdkNqYzZNcm8xY3dmYUpJTQ?oc=5",
+      "source": "프라임경북뉴스",
+      "kind": "domestic",
+      "publishedAt": "2026-12-29T09:39:54.000Z",
+      "description": "경북교육청, 2027년 ‘사람 중심 AX 교육 대전환’ 본격 추진 프라임경북뉴스",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 74
     },
     {
       "id": "ad67772b9ded",
@@ -1040,42 +1065,16 @@
       "feedProvider": "google",
       "policyRelevance": 47,
       "score": 74
-    },
-    {
-      "id": "e875ab79eb21",
-      "title": "전북교육청 - 전북교총 2025-2026 교섭·협의 합의서 조인식 개최",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xZHlnTU5iUzRqTnpfQ2NhNzBQMVgxVmVjY2lUQWdsLTNJTXl5ZHNSVGhwNVR4RW1Ec1VrRV9WMnFjc3ZVWWZUdENmbVlJd3RuR3ZzbGFRYVNfRTFs?oc=5",
-      "source": "누리일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-29T08:50:25.000Z",
-      "description": "전북교육청 - 전북교총 2025-2026 교섭·협의 합의서 조인식 개최 누리일보",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 74
-    },
-    {
-      "id": "dac7c86d2cee",
-      "title": "대전시교육청-대전교총 2026년 교섭·협의 합의서 체결",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CalpHeExTT0F4STBmeXlOTzJXWHFjY3cwX1VWUjc2U0lRQ1hod1A2b1lzLWlET0c4Rmd5eFFTQ19SazhhZnEtZlZVdlVBR2NZc0dXVmJaZ1ppVTZU?oc=5",
-      "source": "누리일보",
-      "kind": "domestic",
-      "publishedAt": "2026-12-29T07:11:18.000Z",
-      "description": "대전시교육청-대전교총 2026년 교섭·협의 합의서 체결 누리일보",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 74
     }
   ],
-  "translationProvider": "MyMemory MT fallback",
+  "translationProvider": "none",
   "dailyDigest": {
     "ai": false,
     "date": "2026-12-29",
     "throughDate": "2026-12-30",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-28T15:00:00.000Z",
-    "windowEnd": "2026-12-30T02:01:37.171Z",
+    "windowEnd": "2026-12-30T02:51:32.355Z",
     "itemIds": [
       "080362117d4d",
       "0420d0ccb995",
@@ -1087,6 +1086,7 @@
       "22ab6e055be4",
       "03679c0a7474",
       "9be296bd09c4",
+      "caf2a7fae6d4",
       "d55eb758a077",
       "bec165454680",
       "673c6c749ce8",
@@ -1095,6 +1095,7 @@
       "ce609cd171b9",
       "2520e9fb2ce7",
       "56d6151307af",
+      "4dea0357c653",
       "3b4e186de9e0",
       "bca96ea43db0",
       "04b8227c26ca",
@@ -1111,6 +1112,7 @@
       "ff86581e8921",
       "96a36cee4f17",
       "1473fc2136ea",
+      "9efbbc4d92e0",
       "6e9be708d32b",
       "a28ad46154d2",
       "67e305aeae6d",
@@ -1119,6 +1121,7 @@
       "b4a3df916915",
       "2dca9c7fd4af",
       "4b9d5524f43a",
+      "d5da9d46a84b",
       "0a5b0563088b",
       "3b5062d5b053",
       "1c8ee084b61c",
@@ -1130,18 +1133,17 @@
       "ece436cf9dd3",
       "7cd4c03dd02a",
       "22e5fa4fb0fb",
-      "ad67772b9ded",
-      "e875ab79eb21",
-      "dac7c86d2cee"
+      "216c687a6996",
+      "ad67772b9ded"
     ],
     "stats": {
-      "total": 56,
+      "total": 59,
       "official": 4,
-      "domestic": 50,
+      "domestic": 53,
       "foreign": 2
     },
     "headline": "오늘 아침 교육뉴스는 교원·조직·AI·디지털·입시·사교육 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 56건이 확인됐습니다. 교육부는 교육공동체 신뢰 회복 및 청년 지원 강화를 위한 교육부 조직개편 추진, 초.중.고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표와 「2025년도 고등교육기관 졸업자 취업통계」 조사 결과 발표 등을 공식 발표했습니다. 국내 언론에서는 김희정 교육위원장, 대입 개편 빠진 국가교육발전계획에 “반쪽짜리 시안” 유감 표명와 [인터뷰] 권순기 경남교육감 \"기초학력·교권회복·AI교육에 정책역량 집중하겠다\" 등이 주요하게 다뤄졌습니다. 해외에서는 2026년 교육 부문을 변화시킨 5대 개혁 관련 보도가 확인됐습니다. 전체적으로는 교원·조직·AI·디지털·입시·사교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 59건이 확인됐습니다. 교육부는 교육공동체 신뢰 회복 및 청년 지원 강화를 위한 교육부 조직개편 추진, 초.중.고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표와 「2025년도 고등교육기관 졸업자 취업통계」 조사 결과 발표 등을 공식 발표했습니다. 국내 언론에서는 김희정 교육위원장, 대입 개편 빠진 국가교육발전계획에 “반쪽짜리 시안” 유감 표명와 [인터뷰] 권순기 경남교육감 \"기초학력·교권회복·AI교육에 정책역량 집중하겠다\" 등이 주요하게 다뤄졌습니다. 해외에서는 Five major reforms that reshaped education sector in 2026 관련 보도가 확인됐습니다. 전체적으로는 교원·조직·AI·디지털·입시·사교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "교원·조직",
