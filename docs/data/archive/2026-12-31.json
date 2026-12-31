@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-31T01:49:21.691Z",
-  "generatedAtKST": "2026-12-31T10:49:17.329+09:00",
+  "generatedAt": "2026-12-31T02:51:40.341Z",
+  "generatedAtKST": "2026-12-31T11:51:38.321+09:00",
   "date": "2026-12-31",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 31,
+    "domesticBing": 30,
     "domesticGoogle": 202,
     "foreignBing": 6,
-    "foreignGoogle": 274,
-    "carried": 182,
-    "rawUnique": 503,
-    "policyRejected": 343,
+    "foreignGoogle": 278,
+    "carried": 260,
+    "rawUnique": 509,
+    "policyRejected": 349,
     "policyKept": 80
   },
   "briefing": [
@@ -36,7 +36,7 @@
       "url": "https://www.idomin.com/news/articleView.html?idxno=2023408",
       "source": "경남도민일보",
       "kind": "domestic",
-      "publishedAt": "2026-12-30T07:04:00.000Z",
+      "publishedAt": "2026-12-30T10:34:00.000Z",
       "description": "2027년은 55년 만의 지방교육재정교부금 산식 개편, 2022 개정 교육과정·고교학점제 전 학년 완성, 통합형 수능 첫 시행이 맞물리는 교육계 전환점이다. 경남도교육청 역시 권순기 교육감 취임 후 정책 방향을 처음 반영한 본예산이 집행되며 학력·디지털·통학 지원 전반에 변화가 시작된다. 개정 지방교육재정교부금법 시행 지난 2일 국회를 통과한 2027년 교 ...",
       "category": "입시·사교육",
       "feedProvider": "bing",
@@ -128,19 +128,6 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 102
-    },
-    {
-      "id": "a503c84d665f",
-      "title": "울산 교육공동체 신뢰회복 탄력 받나…교육부 전담기구 신설",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%9A%B8%EC%82%B0-%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%8F%99%EC%B2%B4-%EC%8B%A0%EB%A2%B0%ED%9A%8C%EB%B3%B5-%ED%83%84%EB%A0%A5-%EB%B0%9B%EB%82%98-%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%A0%84%EB%8B%B4%EA%B8%B0%EA%B5%AC-%EC%8B%A0%EC%84%A4/ar-AA2kCik2",
-      "source": "경상일보 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-30T02:02:00.000Z",
-      "description": "교육부가 교육공동체 신뢰 회복을 위한 전담기구를 신설하면서 울산시교육청 역점 사업인 교육공동체 신뢰 회복 정책에 탄력이 붙을 전망이다.교육부는 ‘교육부와 그 소속기관 직제 일부 개정령안’이 29일 국무회의에서 의결돼 내년 1월1일부터 시행된다고 밝혔다.개정안에 따라 교육부 학교정책실 내 기존 교원교육자치지원관이 폐지되고, 교원의 정당한 교육활동 보호와 교원 ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 100
     },
     {
       "id": "802eaaefbaa5",
@@ -245,6 +232,19 @@
       "score": 94
     },
     {
+      "id": "95dc57901c65",
+      "title": "김문수 의원, 교육부 소관 역사기관 3곳 통합법 대표발의",
+      "url": "https://news.unn.net/news/articleView.html?idxno=603657",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-30T13:26:00.000Z",
+      "description": "[한국대학신문 임지연 기자] 교육부 소관으로 나뉘어 있던 역사기관 세 곳을 통합하는 법안이 발의됐다.국회 교육위원회 소속 김문수 의원(더불어민주당)은 31일 한국학중앙연구원, 한국고전번역원, 동북아역사재단을 통합하는 내용의 「한국학역사고전연구원법안」을 대표발의했다. 이법 법안의 통합 대상 세 기관은 모두 교육부 산하 공공기관이다.한국학중앙연구원은 1978년 ...",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91
+    },
+    {
       "id": "626e7e67a1c1",
       "title": "수능 개편과 무관하다지만…서·논술형 평가 힘 싣는 교육부",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aSUUwWWswU2hVcWxfYXQwaDNYQ19XamUyekttakphTTdxRVRjZGpwQzluNHRBS3ppRzBMdEJNb3lRdVJHdkxJamYxckRhTHV4SENtbDlWUV9yZw?oc=5",
@@ -255,6 +255,19 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 65,
+      "score": 90
+    },
+    {
+      "id": "a503c84d665f",
+      "title": "울산 교육공동체 신뢰회복 탄력 받나…교육부 전담기구 신설",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%9A%B8%EC%82%B0-%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%8F%99%EC%B2%B4-%EC%8B%A0%EB%A2%B0%ED%9A%8C%EB%B3%B5-%ED%83%84%EB%A0%A5-%EB%B0%9B%EB%82%98-%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%A0%84%EB%8B%B4%EA%B8%B0%EA%B5%AC-%EC%8B%A0%EC%84%A4/ar-AA2kCik2",
+      "source": "경상일보 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-30T02:02:00.000Z",
+      "description": "교육부가 교육공동체 신뢰 회복을 위한 전담기구를 신설하면서 울산시교육청 역점 사업인 교육공동체 신뢰 회복 정책에 탄력이 붙을 전망이다.교육부는 ‘교육부와 그 소속기관 직제 일부 개정령안’이 29일 국무회의에서 의결돼 내년 1월1일부터 시행된다고 밝혔다.개정안에 따라 교육부 학교정책실 내 기존 교원교육자치지원관이 폐지되고, 교원의 정당한 교육활동 보호와 교원 ...",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
       "score": 90
     },
     {
@@ -273,7 +286,7 @@
     {
       "id": "c450cbe279f2",
       "title": "교육부, 교권 보호·청년 지원·학생 안전 조직 개편…내년 1월 시행",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2VFJVR1I3SGV1SlRQbUdZa2pzMklYSEsydGtudzdmUkstMXp5X3JRZU9IdmNsbVR1UHBxOVJlYl9MT1JzS2ZfdWplVjZMYm9BbVBLLUhzTU1GX2wzRUlKRmMya1BrS1VPVm8wLWRR0gFyQVVfeXFMTnNJc1k2bjFFRVJmT2xhc2F6OVFNeVBjbGhuOGFxS2FIZHhaUmFud1kyTTRQSElHdzZINTVaU19lZ2JxY3BUMVpzdG5iM3c1SWxLRFRGZWgwTi1YVy1VU3lVU1FUblZtUmxxSWdsVHRiSkl3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ORU5IelBTOENEblVJQ0tfbFhsM1BQR2czLUplWEpVWng1ZXlKZTk4WjBRSzFkdnlvVk9jd0RIZHd3bUs2MlFfYVBxWFJaUVZQZmdNXzNzQi1pbTJsOEwxX28zZjdycnJ1MkxmM0doONIBckFVX3lxTE5zSXNZNm4xRUVSZk9sYXNhejlRTXlQY2xobjhhcUthSGR4WlJhbndZMk00UEhJR3c2SDU1WlNfZWdicWNwVDFac3RuYjN3NUlsS0RURmVoME4tWFctVVN5VVNRVG5WbVJscUlnbFR0YkpJdw?oc=5",
       "source": "시선뉴스",
       "kind": "domestic",
       "publishedAt": "2026-12-29T09:19:23.000Z",
@@ -1037,19 +1050,6 @@
       "score": 76
     },
     {
-      "id": "16457fbeaa9e",
-      "title": "[2026 송년기획/고등교육 10대 키워드②] ‘수능 혼선’ 교육부 장관 사퇴·대학가 시국선언 등 올해 고등교육 핫이슈는?",
-      "url": "https://news.unn.net/news/articleView.html?idxno=603203",
-      "source": "한국대학신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-27T22:35:00.000Z",
-      "description": "[한국대학신문 주지영 기자] 본지는 2026년을 마무리하며 지난 1년간 교육계를 뜨겁게 달군 주요 사건을 돌아봤다. 고등교육 정책 변화부터 인공지능(AI) 확산에 따른 새로운 과제, 사회적 관심을 모은 각종 현안까지 다양한 키워드를 모아봤다. 대학가의 관심과 주목을 받았던 사건들이 교육계에 던지는 의미를 짚어보고, 우리 고등교육이 마주한 과제와 변화의 흐름 ...",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 75
-    },
-    {
       "id": "22e5fa4fb0fb",
       "title": "A year of education reforms: What changes did the Ministry of Education and Research implement in 2026?",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5YdFA1YmNONEpLQTM4NG96MUJVWmF6SGJ6bG9kY2oxZWIzd3lUeDNmYU9CT2taZHJod1Rwa1I1WGU?oc=5",
@@ -1062,8 +1062,8 @@
       "policyRelevance": 53,
       "score": 75,
       "originalTitle": "A year of education reforms: What changes did the Ministry of Education and Research implement in 2026?",
-      "titleKo": "교육 개혁의 해: 2026년에 교육부에서 시행한 변화는 무엇인가요?",
-      "summaryKo": "교육 개혁의 해: 2026년 교육연구부가 시행한 변화는 무엇인가? Moldova 1"
+      "titleKo": "교육 개혁의 한 해: 2026년 교육부에서 시행한 변화는 무엇인가요?",
+      "summaryKo": "교육 개혁의 한 해: 2026년 교육과학부에서 시행한 변화는 무엇인가요? Moldova 1"
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1073,15 +1073,16 @@
     "throughDate": "2026-12-31",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-29T15:00:00.000Z",
-    "windowEnd": "2026-12-31T01:49:21.691Z",
+    "windowEnd": "2026-12-31T02:51:40.341Z",
     "itemIds": [
       "6136346a3d4f",
       "9af6f31ace50",
       "2193dc1453f4",
-      "a503c84d665f",
       "802eaaefbaa5",
       "ad72773be09a",
+      "95dc57901c65",
       "626e7e67a1c1",
+      "a503c84d665f",
       "1dc9387f145d",
       "a06fd1a1d218",
       "2520e9fb2ce7",
@@ -1102,21 +1103,21 @@
       "22e5fa4fb0fb"
     ],
     "stats": {
-      "total": 25,
+      "total": 26,
       "official": 2,
-      "domestic": 22,
+      "domestic": 23,
       "foreign": 1
     },
     "headline": "오늘 아침 교육뉴스는 교원·조직·입시·사교육·고등교육 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 25건이 확인됐습니다. 교육부는 제3차 인문학 및 인문정신문화 진흥 기본계획 발표와 EBS 특집 다큐멘터리 2부작 「선생님, 부모님」 방영 예정 등을 공식 발표했습니다. 국내 언론에서는 통합형 수능 체제 시작…경남은 학력·인성·AI 교육 강화와 울산 교육공동체 신뢰회복 탄력 받나…교육부 전담기구 신설 등이 주요하게 다뤄졌습니다. 해외에서는 교육 개혁의 해: 2026년에 교육부에서 시행한 변화는 무엇인가요? 관련 보도가 확인됐습니다. 전체적으로는 교원·조직·입시·사교육·고등교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 26건이 확인됐습니다. 교육부는 제3차 인문학 및 인문정신문화 진흥 기본계획 발표와 EBS 특집 다큐멘터리 2부작 「선생님, 부모님」 방영 예정 등을 공식 발표했습니다. 국내 언론에서는 통합형 수능 체제 시작…경남은 학력·인성·AI 교육 강화와 3살 어린이집 무료, 지방국립대 등록금 무료…유아부터 대학까지 지원 확대 [2027년 달라지는 교육정책] 등이 주요하게 다뤄졌습니다. 해외에서는 교육 개혁의 한 해: 2026년 교육부에서 시행한 변화는 무엇인가요? 관련 보도가 확인됐습니다. 전체적으로는 교원·조직·입시·사교육·고등교육 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
         "title": "교원·조직",
-        "summary": "울산 교육공동체 신뢰회복 탄력 받나…교육부 전담기구 신설 · 경기도교육청, 사립학교 교원 인사제도 개선 방안 정책연구 협의회 개최 · '교육정책·교육자치 정통' 이강복 신임 전북교육청 부교육감 임명",
+        "summary": "경기도교육청, 사립학교 교원 인사제도 개선 방안 정책연구 협의회 개최 · 울산 교육공동체 신뢰회복 탄력 받나…교육부 전담기구 신설 · '교육정책·교육자치 정통' 이강복 신임 전북교육청 부교육감 임명",
         "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
         "sources": [
-          "경상일보 on MSN",
           "뉴스미터",
+          "경상일보 on MSN",
           "프레시안"
         ]
       },
@@ -1132,12 +1133,11 @@
       },
       {
         "title": "고등교육",
-        "summary": "3살 어린이집 무료, 지방국립대 등록금 무료…유아부터 대학까지 지원 확대 [2027년 달라지는 교육정책] · 교육부, 최대 600억 원 지원 인문사회 연구지원사업 선정 대학 명단 잘못 발표 · 인문학 진흥 5개년 기본계획 확정 … “거점국립대 인문학 교육·연구 중심지로 육성”",
+        "summary": "3살 어린이집 무료, 지방국립대 등록금 무료…유아부터 대학까지 지원 확대 [2027년 달라지는 교육정책] · 김문수 의원, 교육부 소관 역사기관 3곳 통합법 대표발의 · 교육부, 최대 600억 원 지원 인문사회 연구지원사업 선정 대학 명단 잘못 발표",
         "why": "대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
         "sources": [
           "헤럴드경제",
-          "한국대학신문",
-          "대학지성 In&Out"
+          "한국대학신문"
         ]
       },
       {
