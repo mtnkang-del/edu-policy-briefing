@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:59:06.379Z",
+  "generatedAt": "2027-01-01T02:56:54.477Z",
   "retentionDays": 30,
   "days": [
     "2027-01-01",
@@ -131,6 +131,20 @@
       "snapshotDate": "2027-01-01"
     },
     {
+      "id": "13d373f89dde",
+      "title": "정근식 서울교육감 “교육재정 녹록지 않아…꼭 필요한 교육 지키겠다”",
+      "url": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500044",
+      "source": "서울신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-31T12:16:00.000Z",
+      "description": "정근식 서울교육감이 신년사에서 교육재정 여건이 녹록지 않다면서도 학생들에게 꼭 필요한 교육은 흔들림 없이 지키고 교원들이 안심하고 가르칠 수 있도록 지원하겠다고 밝혔다. 또 교육격차 해소와 기본 역량 강화의 필요성도 강조했다.",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91,
+      "snapshotDate": "2027-01-01"
+    },
+    {
       "id": "a1bb7cecd618",
       "title": "[인터뷰] 권순기 경남교육감 \"기초학력·교권회복·AI교육에 정책역량 집중할 터...\"",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tUXlIZ0NTc2Y0Y0NUVFI4Q2s2OXE3MnE0MU0wRzRTRzl1NFQxSkVWcXQ2bVBXUE5nWkcxbHdRY21NRVA0SG5pczM4S2t5WmtLc1hCOEp6RjBRV3RuS0VUMHNJR1NWTjBWNmQw?oc=5",
@@ -183,38 +197,7 @@
       "category": "고등교육",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 96,
-      "snapshotDate": "2027-01-01"
-    },
-    {
-      "id": "dcda6660a50e",
-      "title": "['26 교육] AI가 뒤흔든 교실…교육정책 대전환 원년",
-      "url": "https://news.tf.co.kr/read/life/2407266.htm",
-      "source": "더팩트",
-      "kind": "domestic",
-      "publishedAt": "2026-12-31T02:00:00.000Z",
-      "description": "[더팩트｜이한림 기자] 2026년 국내 교육계는 인공지능 (AI) 기술이 교실 수업과 대학입시 현장을 정면으로 강타하며 평가와 교육정책 전반의 재설계를 촉발한 한 해였다. 연초 등록금 인상과 사교육비 급증 여파부터 대입 지형 변화까지 1년 내내 굵직한 정책 변곡점이 이어졌다.",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2027-01-01"
-    },
-    {
-      "id": "fe5597a35fc2",
-      "title": "Free daycare meals, free tuition at regional national universities: South Korea's education policy changes for 2027",
-      "url": "https://biz.heraldcorp.com/article/10984804",
-      "source": "Herald Business",
-      "kind": "foreign",
-      "publishedAt": "2026-12-31T02:00:00.000Z",
-      "description": "With 2027 just one day away, the Ministry of Education is set to roll out a sweeping expansion of education and childcare policies in the new year, covering eve ...",
-      "category": "지역·평생교육",
-      "feedProvider": "bing",
-      "policyRelevance": 69,
-      "score": 78,
-      "originalTitle": "Free daycare meals, free tuition at regional national universities: South Korea's education policy changes for 2027",
-      "titleKo": "무료 보육 급식, 지역 국립대 수업료 무료: 2027년 한국 교육 정책 변화",
-      "summaryKo": "2027년이 단 하루 앞으로 다가온 가운데, 교육부는 새해에 교육 및 보육 정책을 대대적으로 확대할 예정이며, 이는 모든 ...",
+      "score": 86,
       "snapshotDate": "2027-01-01"
     },
     {
@@ -1458,8 +1441,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 82,
-      "snapshotDate": "2026-12-31"
+      "score": 72,
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "3b5062d5b053",
@@ -8435,6 +8418,20 @@
       "feedProvider": "google",
       "policyRelevance": 52,
       "score": 56,
+      "snapshotDate": "2026-12-14"
+    },
+    {
+      "id": "2d7523302703",
+      "title": "체육계 폭력·성폭력 예방 앞장 스포츠윤리센터, 교육부 장관 표창 수상... 맞춤형 윤리 교육 성과 인정",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%B2%B4%EC%9C%A1%EA%B3%84-%ED%8F%AD%EB%A0%A5-%EC%84%B1%ED%8F%AD%EB%A0%A5-%EC%98%88%EB%B0%A9-%EC%95%9E%EC%9E%A5-%EC%8A%A4%ED%8F%AC%EC%B8%A0%EC%9C%A4%EB%A6%AC%EC%84%BC%ED%84%B0-%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%9E%A5%EA%B4%80-%ED%91%9C%EC%B0%BD-%EC%88%98%EC%83%81-%EB%A7%9E%EC%B6%A4%ED%98%95-%EC%9C%A4%EB%A6%AC-%EA%B5%90%EC%9C%A1-%EC%84%B1%EA%B3%BC-%EC%9D%B8%EC%A0%95/ar-AA2jkNS8",
+      "source": "머니투데이 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-11T00:45:59.000Z",
+      "description": "스포츠윤리센터가 체육 현장의 폭력과 성폭력, 인권침해 예방을 위한 교육 확대에 기여한 공로를 인정받아 교육부 장관 표창을 받았다. 학생 선수부터 지도자, 심판, 학부모까지 교육 대상을 넓히고 온라인과 현장을 결합한 맞춤형 프로그램을 운영한 성과다. 문화체육관광부 산하 스포츠윤리센터는 11일 \"경북 경주시 더케이호텔에서 열린 제15회 대한민국 교육기부 대상 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 57,
+      "score": 59,
       "snapshotDate": "2026-12-14"
     }
   ]

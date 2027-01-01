@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-01T01:58:44.315Z",
-  "generatedAtKST": "2027-01-01T10:58:41.078+09:00",
+  "generatedAt": "2027-01-01T02:56:34.117Z",
+  "generatedAtKST": "2027-01-01T11:56:31.381+09:00",
   "date": "2027-01-01",
   "aiSummaryEnabled": false,
   "foreignTranslationEnabled": true,
   "retentionDays": 30,
   "collectionHealth": {
     "officialLive": 10,
-    "domesticBing": 35,
-    "domesticGoogle": 222,
+    "domesticBing": 33,
+    "domesticGoogle": 220,
     "foreignBing": 8,
-    "foreignGoogle": 270,
-    "carried": 214,
+    "foreignGoogle": 271,
+    "carried": 286,
     "rawUnique": 502,
-    "policyRejected": 346,
+    "policyRejected": 347,
     "policyKept": 80
   },
   "briefing": [
@@ -26,8 +26,8 @@
   "stats": {
     "total": 80,
     "official": 8,
-    "domestic": 71,
-    "foreign": 1
+    "domestic": 72,
+    "foreign": 0
   },
   "items": [
     {
@@ -144,19 +144,6 @@
       "score": 96
     },
     {
-      "id": "802eaaefbaa5",
-      "title": "3살 어린이집 무료, 지방국립대 등록금 무료…유아부터 대학까지 지원 확대 [2027년 달라지는 교육정책]",
-      "url": "https://biz.heraldcorp.com/article/10984803",
-      "source": "헤럴드경제",
-      "kind": "domestic",
-      "publishedAt": "2026-12-31T02:12:00.000Z",
-      "description": "31일 재정경제부의 ‘2027년부터 이렇게 달라집니다’에 따르면 교육부 소관 주요 제도는 시행 시기에 따라 순차적으로 적용된다. 영유아부터 대학생, 성인 학습자까지 교육비 부담을 낮추고 교육 기회를 넓히는 데 초점을 맞췄다.",
-      "category": "고등교육",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 96
-    },
-    {
       "id": "0fea90d5c483",
       "title": "성착취 피해·가정 밖 청소년, 초기 대응부터 퇴소 후 관리까지 촘촘하게 지원한다",
       "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108192&lev=0&m=020402",
@@ -217,6 +204,19 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 92
+    },
+    {
+      "id": "13d373f89dde",
+      "title": "정근식 서울교육감 “교육재정 녹록지 않아…꼭 필요한 교육 지키겠다”",
+      "url": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500044",
+      "source": "서울신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-31T12:16:00.000Z",
+      "description": "정근식 서울교육감이 신년사에서 교육재정 여건이 녹록지 않다면서도 학생들에게 꼭 필요한 교육은 흔들림 없이 지키고 교원들이 안심하고 가르칠 수 있도록 지원하겠다고 밝혔다. 또 교육격차 해소와 기본 역량 강화의 필요성도 강조했다.",
+      "category": "교원·조직",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 91
     },
     {
       "id": "a9aa9519dd91",
@@ -319,6 +319,19 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
+      "score": 86
+    },
+    {
+      "id": "802eaaefbaa5",
+      "title": "3살 어린이집 무료, 지방국립대 등록금 무료…유아부터 대학까지 지원 확대 [2027년 달라지는 교육정책]",
+      "url": "https://biz.heraldcorp.com/article/10984803",
+      "source": "헤럴드경제",
+      "kind": "domestic",
+      "publishedAt": "2026-12-31T02:12:00.000Z",
+      "description": "31일 재정경제부의 ‘2027년부터 이렇게 달라집니다’에 따르면 교육부 소관 주요 제도는 시행 시기에 따라 순차적으로 적용된다. 영유아부터 대학생, 성인 학습자까지 교육비 부담을 낮추고 교육 기회를 넓히는 데 초점을 맞췄다.",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
       "score": 86
     },
     {
@@ -686,19 +699,6 @@
       "score": 79
     },
     {
-      "id": "dcda6660a50e",
-      "title": "['26 교육] AI가 뒤흔든 교실…교육정책 대전환 원년",
-      "url": "https://news.tf.co.kr/read/life/2407266.htm",
-      "source": "더팩트",
-      "kind": "domestic",
-      "publishedAt": "2026-12-31T02:00:00.000Z",
-      "description": "[더팩트｜이한림 기자] 2026년 국내 교육계는 인공지능 (AI) 기술이 교실 수업과 대학입시 현장을 정면으로 강타하며 평가와 교육정책 전반의 재설계를 촉발한 한 해였다. 연초 등록금 인상과 사교육비 급증 여파부터 대입 지형 변화까지 1년 내내 굵직한 정책 변곡점이 이어졌다.",
-      "category": "입시·사교육",
-      "feedProvider": "bing",
-      "policyRelevance": 40,
-      "score": 79
-    },
-    {
       "id": "dafa273611dc",
       "title": "국교위, 향후 10년 교육정책 청사진 공개…대입 개편안은 제외",
       "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B5%AD%EA%B5%90%EC%9C%84-%ED%96%A5%ED%9B%84-10%EB%85%84-%EA%B5%90%EC%9C%A1%EC%A0%95%EC%B1%85-%EC%B2%AD%EC%82%AC%EC%A7%84-%EA%B3%B5%EA%B0%9C-%EB%8C%80%EC%9E%85-%EA%B0%9C%ED%8E%B8%EC%95%88%EC%9D%80-%EC%A0%9C%EC%99%B8/ar-AA2kvcDw",
@@ -710,22 +710,6 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 79
-    },
-    {
-      "id": "fe5597a35fc2",
-      "title": "Free daycare meals, free tuition at regional national universities: South Korea's education policy changes for 2027",
-      "url": "https://biz.heraldcorp.com/article/10984804",
-      "source": "Herald Business",
-      "kind": "foreign",
-      "publishedAt": "2026-12-31T02:00:00.000Z",
-      "description": "With 2027 just one day away, the Ministry of Education is set to roll out a sweeping expansion of education and childcare policies in the new year, covering eve ...",
-      "category": "지역·평생교육",
-      "feedProvider": "bing",
-      "policyRelevance": 69,
-      "score": 78,
-      "originalTitle": "Free daycare meals, free tuition at regional national universities: South Korea's education policy changes for 2027",
-      "titleKo": "무료 보육 급식, 지역 국립대 수업료 무료: 2027년 한국 교육 정책 변화",
-      "summaryKo": "2027년이 단 하루 앞으로 다가온 가운데, 교육부는 새해에 교육 및 보육 정책을 대대적으로 확대할 예정이며, 이는 모든 ..."
     },
     {
       "id": "f2fae42b4d5d",
@@ -1064,6 +1048,19 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 72
+    },
+    {
+      "id": "0a5b0563088b",
+      "title": "임종식 경북교육감 \"AI시대 대응 교육 대전환 선도하겠다\"",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%9E%84%EC%A2%85%EC%8B%9D-%EA%B2%BD%EB%B6%81%EA%B5%90%EC%9C%A1%EA%B0%90-ai%EC%8B%9C%EB%8C%80-%EB%8C%80%EC%9D%91-%EA%B5%90%EC%9C%A1-%EB%8C%80%EC%A0%84%ED%99%98-%EC%84%A0%EB%8F%84%ED%95%98%EA%B2%A0%EB%8B%A4/ar-AA2kvx5M",
+      "source": "시대신문 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-28T19:52:42.000Z",
+      "description": "임종식 경북도교육감이 2027년 정미년(丁未年) 새해를 맞아 '사람 중심 AX 교육 대전환'을 경북교육의 핵심 정책 방향으로 제시했다.임 교육감은 29일 경북교육청 본청 웅비관에서 신년 기자회견을 열고 \"2027년을 '경북교육 2030 대전환'의 본격적인 실행 첫해로 삼아 인공지능(AI) 시대에 대응하는 교육 혁신을 추진하겠다\"고 밝혔다.임 교육감은 \"학령 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 77,
+      "score": 72
     }
   ],
   "translationProvider": "MyMemory MT fallback",
@@ -1073,50 +1070,49 @@
     "throughDate": "2027-01-01",
     "basis": "previous-day-plus-early-morning",
     "windowStart": "2026-12-30T15:00:00.000Z",
-    "windowEnd": "2027-01-01T01:58:44.315Z",
+    "windowEnd": "2027-01-01T02:56:34.117Z",
     "itemIds": [
       "1729820b3c09",
       "a63b7f1d41af",
       "f2e0d182d8a8",
-      "802eaaefbaa5",
+      "13d373f89dde",
       "a9aa9519dd91",
       "a1bb7cecd618",
+      "802eaaefbaa5",
       "626e7e67a1c1",
       "1fed4336d420",
-      "dcda6660a50e",
-      "fe5597a35fc2",
       "f2fae42b4d5d",
       "e255b99274fd",
       "be0ba252e24a",
       "16f501eecdcd"
     ],
     "stats": {
-      "total": 14,
+      "total": 13,
       "official": 0,
       "domestic": 13,
-      "foreign": 1
+      "foreign": 0
     },
-    "headline": "오늘 아침 교육뉴스는 입시·사교육·교원·조직·AI·디지털 이슈를 중심으로 형성됐습니다.",
-    "summary": "브리핑 범위에서 교육 관련 기사 14건이 확인됐습니다. 국내 언론에서는 강원교육청, 2027년 10대 핵심 정책 추진…중1 학습코칭·신입생 체육복비 10만 원와 교육부·문체부, 2027~2031년 인문학 진흥계획 발표…AI 시대 인문교육·독서교육 강화 등이 주요하게 다뤄졌습니다. 해외에서는 무료 보육 급식, 지역 국립대 수업료 무료: 2027년 한국 교육 정책 변화 관련 보도가 확인됐습니다. 전체적으로는 입시·사교육·교원·조직·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
+    "headline": "오늘 아침 교육뉴스는 교원·조직·입시·사교육·AI·디지털 이슈를 중심으로 형성됐습니다.",
+    "summary": "브리핑 범위에서 교육 관련 기사 13건이 확인됐습니다. 국내 언론에서는 강원교육청, 2027년 10대 핵심 정책 추진…중1 학습코칭·신입생 체육복비 10만 원와 교육부·문체부, 2027~2031년 인문학 진흥계획 발표…AI 시대 인문교육·독서교육 강화 등이 주요하게 다뤄졌습니다. 전체적으로는 교원·조직·입시·사교육·AI·디지털 분야의 정책 변화와 후속 집행·현장 반응을 함께 살펴볼 필요가 있습니다.",
     "issues": [
       {
+        "title": "교원·조직",
+        "summary": "전북교육청, ‘함께하는 도전학교’ 내년 본격 추진…교원 1인당 최대 600만 원 지원 · 정근식 서울교육감 “교육재정 녹록지 않아…꼭 필요한 교육 지키겠다” · [인터뷰] 권순기 경남교육감 \"기초학력·교권회복·AI교육에 정책역량 집중할 터...\"",
+        "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
+        "sources": [
+          "아시아투데이",
+          "서울신문",
+          "내외경제TV"
+        ]
+      },
+      {
         "title": "입시·사교육",
-        "summary": "강원교육청, 2027년 10대 핵심 정책 추진…중1 학습코칭·신입생 체육복비 10만 원 · 수능 개편과 무관하다지만…서·논술형 평가 힘 싣는 교육부 · ['26 교육] AI가 뒤흔든 교실…교육정책 대전환 원년",
+        "summary": "강원교육청, 2027년 10대 핵심 정책 추진…중1 학습코칭·신입생 체육복비 10만 원 · 수능 개편과 무관하다지만…서·논술형 평가 힘 싣는 교육부 · 전문대가 생긴 해, 수능이 태동한 해… ‘양의 해’로 읽는 대학가 60년[신년기획/대학가 60년史]",
         "why": "대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
         "sources": [
           "베이비뉴스",
           "뉴스1",
-          "더팩트"
-        ]
-      },
-      {
-        "title": "교원·조직",
-        "summary": "전북교육청, ‘함께하는 도전학교’ 내년 본격 추진…교원 1인당 최대 600만 원 지원 · [인터뷰] 권순기 경남교육감 \"기초학력·교권회복·AI교육에 정책역량 집중할 터...\" · 전남공고 ‘반도체 마이스터고’ 전환 추진… 올해 2월 교육부 공모 참여",
-        "why": "교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
-        "sources": [
-          "아시아투데이",
-          "내외경제TV",
-          "베이비뉴스"
+          "한국대학신문"
         ]
       },
       {
@@ -1131,17 +1127,17 @@
       },
       {
         "title": "고등교육",
-        "summary": "3살 어린이집 무료, 지방국립대 등록금 무료…유아부터 대학까지 지원 확대 [2027년 달라지는 교육정책] · 미 상원, 북한 연계 교육 협력 의무 신고 법안 발의…국무장관에 금지 권한",
+        "summary": "미 상원, 북한 연계 교육 협력 의무 신고 법안 발의…국무장관에 금지 권한 · 3살 어린이집 무료, 지방국립대 등록금 무료…유아부터 대학까지 지원 확대 [2027년 달라지는 교육정책]",
         "why": "대학 운영·재정·입학·연구 정책과 연결되는 만큼 대학 현장과 이해관계자 반응을 점검할 필요가 있습니다.",
         "sources": [
-          "헤럴드경제",
-          "VOA 한국어"
+          "VOA 한국어",
+          "헤럴드경제"
         ]
       }
     ],
     "watchpoints": [
-      "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
       "교원·조직: 교원 업무·교권·인사와 직접 연결될 수 있어 현장 반응과 제도 운영상 쟁점을 살펴볼 필요가 있습니다.",
+      "입시·사교육: 대입·수능·사교육 이슈는 학생·학부모 체감도가 높고 후속 안내와 현장 반응 점검이 중요합니다.",
       "AI·디지털: AI·디지털 전환 정책은 교육과정·교원역량·인프라와 연결되므로 실행 여건과 현장 적용성을 함께 봐야 합니다."
     ]
   }
