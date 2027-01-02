@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2027-01-01T02:56:54.477Z",
+  "generatedAt": "2027-01-02T02:15:01.682Z",
   "retentionDays": 30,
   "days": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -28,10 +29,65 @@
     "2026-12-07",
     "2026-12-06",
     "2026-12-05",
-    "2026-12-04",
-    "2026-12-03"
+    "2026-12-04"
   ],
   "items": [
+    {
+      "id": "bca96ea43db0",
+      "title": "청년·지역대학 지원 한데 묶는다…‘청년지역인재지원관’ 신설 등 교육부 조직개편",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wMlVsMjZoYmdNM1lOdDdlaG40N1hVU2FGUS13M2pPSjdscVdCYVRTMDVIbkZvc09sUDNWMXZPcEk1SzZZMk1PRUs3b1NwUTJBbnVSOXhGUjl2SS1yUEN0dHRIN2ZmNVE?oc=5",
+      "source": "교수신문",
+      "kind": "domestic",
+      "publishedAt": "2027-01-02T00:10:47.000Z",
+      "description": "청년·지역대학 지원 한데 묶는다…‘청년지역인재지원관’ 신설 등 교육부 조직개편 교수신문",
+      "category": "고등교육",
+      "feedProvider": "google",
+      "policyRelevance": 75,
+      "score": 91,
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "8497614dd922",
+      "title": "문과도 과학, 이과도 사회… 34년 만에 달라지는 올해 수능",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RQjVyckIxSWJYZWNjSFYxZnZiZWtsMGtTWURhSEhaTGZ6OGpYeG1xNkJFaC1iWWV4elhBTmhYemVBb09lOUVMYjVzclZ5VENkMUQ4VnZYLURCZHVoMzBJOU12TnRnZw?oc=5",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2027-01-01T20:55:00.000Z",
+      "description": "문과도 과학, 이과도 사회… 34년 만에 달라지는 올해 수능 한국대학신문",
+      "category": "입시·사교육",
+      "feedProvider": "google",
+      "policyRelevance": 40,
+      "score": 75,
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "13ee7833e6a6",
+      "title": "보은군 최국정 학교운영위원장, 교육부 장관 표창…교육 발전 공로",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798213",
+      "source": "국제뉴스",
+      "kind": "domestic",
+      "publishedAt": "2027-01-01T10:45:00.000Z",
+      "description": "(보은=국제뉴스) 이재기 기자 = 충북 보은 세중초등학교 최국정 학교운영위원장이 지난해 12월 30일 충청북도교육청의 '2026년 국민교육발전 유공자 표창장 전수식'에서 교육부 장관 표창을 받았다고 밝혔다.최국정 위원장은 지역 교육환경을 개선하고 청렴문화를 확산하는 등 보은교육에 기여한 공로를 인정받았다.2025년부터 현재까지는 보은군 교육정책자문위원회 위 ...",
+      "category": "유·초중등",
+      "feedProvider": "bing",
+      "policyRelevance": 75,
+      "score": 87,
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "802de3d78aaf",
+      "title": "2027년 달라지는 교육정책, 장학금·무상교육 지원 확대",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41YkdRSGtVZEpoUTZLQ3A4V0o3N0pWNGl3cENQT1JodkNaVUpZWlpQcUt0bHRxWXBVU0tSenZDR0JDRzE0YUFwazhWa1dnRzJGSWZoWWFKZHhHNkti?oc=5",
+      "source": "www.culturegb.com",
+      "kind": "domestic",
+      "publishedAt": "2027-01-01T09:10:00.000Z",
+      "description": "2027년 달라지는 교육정책, 장학금·무상교육 지원 확대 www.culturegb.com",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 72,
+      "snapshotDate": "2027-01-02"
+    },
     {
       "id": "f2fae42b4d5d",
       "title": "[2027 신년사] 도성훈 인천시교육감 “인간 중심 AI 교육으로 학생성공시대 열겠다”",
@@ -43,8 +99,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2027-01-01"
+      "score": 67,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "e255b99274fd",
@@ -57,8 +113,22 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2027-01-01"
+      "score": 67,
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "16f501eecdcd",
+      "title": "전문대에 1조 원 투입… AI·기술 인재 키운다[신년기획/2027 달라지는 교육정책]",
+      "url": "https://news.unn.net/news/articleView.html?idxno=603649",
+      "source": "한국대학신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-31T21:55:00.000Z",
+      "description": "[한국대학신문 김소현 기자] 올해 전문대에 대한 정부 재정지원 예산이 지난해보다 58.3%(약 3600억 원) 늘어난 1조 원으로 확대된다. 학생들의 현장 실무 역량을 높이고 인공지능(AI) 시대에 대응할 수 있는 교육환경을 구축하는 데 속도가 붙을 것으로 전망된다. 외국인 유학생의 가파른 증가세에 힘입어 해외 인재 양성기관으로서 전문대학의 역할도 더욱 커 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 90,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "be0ba252e24a",
@@ -71,8 +141,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 75,
-      "snapshotDate": "2027-01-01"
+      "score": 65,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "16f501eecdcd",
@@ -89,6 +159,20 @@
       "snapshotDate": "2027-01-01"
     },
     {
+      "id": "6a574964e78e",
+      "title": "제주도, 2027년 교육 분야 1,635억 원 투입…초·중·고 교육복지 1,148억 원",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%A0%9C%EC%A3%BC%EB%8F%84-2027%EB%85%84-%EA%B5%90%EC%9C%A1-%EB%B6%84%EC%95%BC-1635%EC%96%B5-%EC%9B%90-%ED%88%AC%EC%9E%85-%EC%B4%88-%EC%A4%91-%EA%B3%A0-%EA%B5%90%EC%9C%A1%EB%B3%B5%EC%A7%80-1148%EC%96%B5-%EC%9B%90/ar-AA2kIamC",
+      "source": "베이비뉴스 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-31T20:19:00.000Z",
+      "description": "제주특별자치도가 올해 교육정책 분야에 총 1,635억 원을 투입해 학교 교육부터 평생학습까지 도민의 생애주기별 교육지원을 강화한다고 지난달 31일 밝혔다. 도는 초·중·고 학생의 교육복지를 확대하고, 도내 대학의 경쟁력 강화와 지역인재 양성, 도민의 평생학습 기회 ...",
+      "category": "고등교육",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 82,
+      "snapshotDate": "2027-01-02"
+    },
+    {
       "id": "1729820b3c09",
       "title": "강원교육청, 2027년 10대 핵심 정책 추진…중1 학습코칭·신입생 체육복비 10만 원",
       "url": "https://www.ibabynews.com/news/articleView.html?idxno=159354",
@@ -99,8 +183,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 96,
-      "snapshotDate": "2027-01-01"
+      "score": 86,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "1fed4336d420",
@@ -113,8 +197,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 57,
-      "score": 79,
-      "snapshotDate": "2027-01-01"
+      "score": 69,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "a63b7f1d41af",
@@ -127,8 +211,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 96,
-      "snapshotDate": "2027-01-01"
+      "score": 86,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "13d373f89dde",
@@ -141,8 +225,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 91,
-      "snapshotDate": "2027-01-01"
+      "score": 81,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "a1bb7cecd618",
@@ -155,8 +239,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 86,
-      "snapshotDate": "2027-01-01"
+      "score": 76,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "a9aa9519dd91",
@@ -169,8 +253,8 @@
       "category": "고등교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 91,
-      "snapshotDate": "2027-01-01"
+      "score": 81,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "f2e0d182d8a8",
@@ -183,8 +267,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 96,
-      "snapshotDate": "2027-01-01"
+      "score": 86,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "802eaaefbaa5",
@@ -198,7 +282,38 @@
       "feedProvider": "bing",
       "policyRelevance": 87,
       "score": 86,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "dcda6660a50e",
+      "title": "['26 교육] AI가 뒤흔든 교실…교육정책 대전환 원년",
+      "url": "https://news.tf.co.kr/read/life/2407266.htm",
+      "source": "더팩트",
+      "kind": "domestic",
+      "publishedAt": "2026-12-31T02:00:00.000Z",
+      "description": "[더팩트｜이한림 기자] 2026년 국내 교육계는 인공지능 (AI) 기술이 교실 수업과 대학입시 현장을 정면으로 강타하며 평가와 교육정책 전반의 재설계를 촉발한 한 해였다. 연초 등록금 인상과 사교육비 급증 여파부터 대입 지형 변화까지 1년 내내 굵직한 정책 변곡점이 이어졌다.",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 69,
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "fe5597a35fc2",
+      "title": "Free daycare meals, free tuition at regional national universities: South Korea's education policy changes for 2027",
+      "url": "https://biz.heraldcorp.com/article/10984804",
+      "source": "Herald Business",
+      "kind": "foreign",
+      "publishedAt": "2026-12-31T02:00:00.000Z",
+      "description": "With 2027 just one day away, the Ministry of Education is set to roll out a sweeping expansion of education and childcare policies in the new year, covering eve ...",
+      "category": "지역·평생교육",
+      "feedProvider": "bing",
+      "policyRelevance": 69,
+      "score": 68,
+      "originalTitle": "Free daycare meals, free tuition at regional national universities: South Korea's education policy changes for 2027",
+      "titleKo": "무료 보육 식사, 지역 국립대학교 수업료 무료: 2027년 한국의 교육 정책 변화",
+      "summaryKo": "2027년이 단 하루 앞으로 다가온 가운데, 교육부는 새해에 교육 및 보육 정책을 대대적으로 확대할 예정이며, 이는 모든 ...",
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "626e7e67a1c1",
@@ -212,7 +327,7 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 80,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "7b390b05a550",
@@ -225,8 +340,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 52,
-      "score": 76,
-      "snapshotDate": "2026-12-31"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "95dc57901c65",
@@ -240,7 +355,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 81,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "a06fd1a1d218",
@@ -254,7 +369,7 @@
       "feedProvider": "bing",
       "policyRelevance": 40,
       "score": 73,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "1dc9387f145d",
@@ -268,7 +383,7 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 77,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "6136346a3d4f",
@@ -282,7 +397,7 @@
       "feedProvider": "bing",
       "policyRelevance": 77,
       "score": 102,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "8f3bfdda4f11",
@@ -295,8 +410,8 @@
       "category": "고등교육",
       "feedProvider": "google",
       "policyRelevance": 47,
-      "score": 78,
-      "snapshotDate": "2026-12-31"
+      "score": 68,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "64314074dfda",
@@ -309,8 +424,8 @@
       "category": "재정·법령",
       "feedProvider": "google",
       "policyRelevance": 42,
-      "score": 76,
-      "snapshotDate": "2026-12-31"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "22e5fa4fb0fb",
@@ -323,11 +438,11 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 53,
-      "score": 75,
+      "score": 65,
       "originalTitle": "A year of education reforms: What changes did the Ministry of Education and Research implement in 2026?",
       "titleKo": "교육 개혁의 한 해: 2026년 교육부에서 시행한 변화는 무엇인가요?",
-      "summaryKo": "교육 개혁의 한 해: 2026년 교육과학부에서 시행한 변화는 무엇인가요? Moldova 1",
-      "snapshotDate": "2026-12-31"
+      "summaryKo": "교육 개혁의 해: 2026년 교육연구부가 시행한 변화는 무엇인가? Moldova 1",
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ed1cbd70a5c6",
@@ -340,8 +455,8 @@
       "category": "재정·법령",
       "feedProvider": "google",
       "policyRelevance": 42,
-      "score": 76,
-      "snapshotDate": "2026-12-31"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "f40d8791cdb0",
@@ -354,8 +469,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 57,
-      "score": 79,
-      "snapshotDate": "2026-12-31"
+      "score": 69,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ad72773be09a",
@@ -369,7 +484,7 @@
       "feedProvider": "google",
       "policyRelevance": 87,
       "score": 86,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "a09df35dbd0a",
@@ -382,8 +497,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2026-12-31"
+      "score": 67,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "bed23fb4bccb",
@@ -396,8 +511,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2026-12-31"
+      "score": 67,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ced012a25f1f",
@@ -410,8 +525,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 45,
-      "score": 77,
-      "snapshotDate": "2026-12-31"
+      "score": 67,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "09c95eb14d32",
@@ -424,8 +539,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 79,
-      "snapshotDate": "2026-12-31"
+      "score": 69,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "a503c84d665f",
@@ -438,13 +553,13 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 90,
-      "snapshotDate": "2027-01-01"
+      "score": 80,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "2520e9fb2ce7",
       "title": "교육부, 2027년 조직 개편…교권 보호·청년 정책·학생 지원 강화",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBkRENQdFhpLTliRGlFUzgxc2h3TDlIbWZ6VVltQlI3RHlXSEpNeXhoRTBadDRCNEYyOE91X0N3b0NzQUU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02TDJNRVBtZ2U5dlAtb1Z2b0FoVjh1S09JNEtUY2JCNW5ZdTZTUkNmZ2hBUGlGdkFuVXpvUjE3RWNRd1B6?oc=5",
       "source": "한국공공정책신문",
       "kind": "domestic",
       "publishedAt": "2026-12-30T01:41:38.000Z",
@@ -452,8 +567,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 71,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "5c0adedef73c",
@@ -466,8 +581,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 77,
-      "snapshotDate": "2027-01-01"
+      "score": 67,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "0eef53bed513",
@@ -480,8 +595,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2027-01-01"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "9af6f31ace50",
@@ -493,8 +608,8 @@
       "description": "교육부 공식 보도자료",
       "category": "기타",
       "policyRelevance": 100,
-      "score": 109,
-      "snapshotDate": "2027-01-01"
+      "score": 99,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "2193dc1453f4",
@@ -506,8 +621,8 @@
       "description": "교육부 공식 보도자료",
       "category": "기타",
       "policyRelevance": 100,
-      "score": 105,
-      "snapshotDate": "2027-01-01"
+      "score": 95,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "eae1ad5ef8c1",
@@ -520,8 +635,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 80,
-      "snapshotDate": "2027-01-01"
+      "score": 70,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "56d6151307af",
@@ -534,8 +649,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 71,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "9adbc459095a",
@@ -562,8 +677,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 40,
-      "score": 73,
-      "snapshotDate": "2027-01-01"
+      "score": 63,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "359bd68b6ca4",
@@ -605,8 +720,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 71,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ec25523fbd9a",
@@ -619,8 +734,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 90,
-      "snapshotDate": "2027-01-01"
+      "score": 80,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "caf2a7fae6d4",
@@ -633,8 +748,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 86,
-      "snapshotDate": "2027-01-01"
+      "score": 76,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "3b4e186de9e0",
@@ -647,8 +762,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 71,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "cf981757db3b",
@@ -661,8 +776,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 82,
-      "snapshotDate": "2027-01-01"
+      "score": 72,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "216c687a6996",
@@ -689,8 +804,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 87,
-      "score": 90,
-      "snapshotDate": "2027-01-01"
+      "score": 80,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ad67772b9ded",
@@ -717,8 +832,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2027-01-01"
+      "score": 62,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "67e305aeae6d",
@@ -731,8 +846,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2027-01-01"
+      "score": 62,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "73ea74a7126c",
@@ -745,8 +860,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 82,
-      "snapshotDate": "2027-01-01"
+      "score": 72,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "dbd33daac525",
@@ -773,8 +888,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 87,
-      "score": 90,
-      "snapshotDate": "2027-01-01"
+      "score": 80,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "bec165454680",
@@ -787,8 +902,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 85,
-      "snapshotDate": "2027-01-01"
+      "score": 75,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ce609cd171b9",
@@ -815,8 +930,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 57,
-      "score": 73,
-      "snapshotDate": "2027-01-01"
+      "score": 63,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "673c6c749ce8",
@@ -829,8 +944,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 85,
-      "snapshotDate": "2027-01-01"
+      "score": 75,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "5b228c723ac0",
@@ -857,8 +972,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 77,
-      "snapshotDate": "2027-01-01"
+      "score": 67,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "3f41815fb002",
@@ -871,8 +986,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 82,
-      "snapshotDate": "2027-01-01"
+      "score": 72,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "45cdb6c66e15",
@@ -885,8 +1000,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2027-01-01"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "d55eb758a077",
@@ -899,8 +1014,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 77,
-      "score": 86,
-      "snapshotDate": "2027-01-01"
+      "score": 76,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "78f2f966182e",
@@ -913,8 +1028,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2027-01-01"
+      "score": 62,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "03fc18c1a3b4",
@@ -941,8 +1056,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 94,
-      "snapshotDate": "2027-01-01"
+      "score": 84,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "a186c3d8dd2c",
@@ -955,8 +1070,8 @@
       "category": "AI·디지털",
       "feedProvider": "bing",
       "policyRelevance": 77,
-      "score": 82,
-      "snapshotDate": "2027-01-01"
+      "score": 72,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "03679c0a7474",
@@ -969,8 +1084,8 @@
       "category": "교원·조직",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 90,
-      "snapshotDate": "2027-01-01"
+      "score": 80,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "02fdeaeee1e9",
@@ -983,8 +1098,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 47,
-      "score": 72,
-      "snapshotDate": "2027-01-01"
+      "score": 62,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "be260293a6ea",
@@ -997,22 +1112,8 @@
       "category": "기타",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2027-01-01"
-    },
-    {
-      "id": "bca96ea43db0",
-      "title": "청년·지역대학 지원 한데 묶는다…‘청년지역인재지원관’ 신설 등 교육부 조직개편",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wMlVsMjZoYmdNM1lOdDdlaG40N1hVU2FGUS13M2pPSjdscVdCYVRTMDVIbkZvc09sUDNWMXZPcEk1SzZZMk1PRUs3b1NwUTJBbnVSOXhGUjl2SS1yUEN0dHRIN2ZmNVE?oc=5",
-      "source": "교수신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-29T04:56:05.000Z",
-      "description": "청년·지역대학 지원 한데 묶는다…‘청년지역인재지원관’ 신설 등 교육부 조직개편 교수신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "9be296bd09c4",
@@ -1039,8 +1140,8 @@
       "category": "고등교육",
       "feedProvider": "bing",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 71,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ebff7647f9bc",
@@ -1067,8 +1168,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 71,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ece436cf9dd3",
@@ -1095,8 +1196,8 @@
       "category": "유·초중등",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2027-01-01"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "b4a3df916915",
@@ -1123,8 +1224,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 76,
-      "snapshotDate": "2027-01-01"
+      "score": 66,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "080362117d4d",
@@ -1137,8 +1238,8 @@
       "category": "입시·사교육",
       "feedProvider": "bing",
       "policyRelevance": 87,
-      "score": 102,
-      "snapshotDate": "2027-01-01"
+      "score": 92,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "2dca9c7fd4af",
@@ -1179,8 +1280,8 @@
       "category": "AI·디지털",
       "feedProvider": "google",
       "policyRelevance": 75,
-      "score": 81,
-      "snapshotDate": "2027-01-01"
+      "score": 71,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "43d084882537",
@@ -1305,7 +1406,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "9ae52cf3d999",
@@ -1318,7 +1419,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "0fea90d5c483",
@@ -1331,7 +1432,20 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "9eb1151f39dd",
+      "title": "2026년 국제교육교류 성과 한자리에, 유공자 표창 및 국제교육협력 우수사례 공유",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108189&lev=0&m=020402",
+      "source": "교육부",
+      "kind": "official",
+      "publishedAt": "2026-12-29T09:00:00+09:00",
+      "description": "교육부 공식 보도자료",
+      "category": "기타",
+      "policyRelevance": 100,
+      "score": 95,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "0420d0ccb995",
@@ -2021,7 +2135,7 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "71f4074718c0",
@@ -2034,7 +2148,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "09688b647da1",
@@ -2823,7 +2937,7 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 90,
-      "snapshotDate": "2027-01-01"
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "943af538c02e",
@@ -8321,118 +8435,6 @@
       "policyRelevance": 47,
       "score": 64,
       "snapshotDate": "2026-12-13"
-    },
-    {
-      "id": "74b87c275d93",
-      "title": "경기도 안민석 교육감, ‘AI 프리 스쿨’ 필요성 제기…1월 5일 경기교육 정책 방향 발표",
-      "url": "https://www.metroseoul.co.kr/article/20261211500038",
-      "source": "메트로신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T02:39:00.000Z",
-      "description": "경기도교육청이 학생의 인공지능(AI) 활용 시기와 범위를 놓고 국내외 교육 전문가와 학생들의 의견을 들었다. 안민석 교육감은 ‘AI 프리 스쿨’의 필요성을 제기하며 학생·학부모·교사·전문가가 참여하는 토론회를 추진하겠다고 밝혔다. 경기도교육청은 지난 10일 조원청사 별 ...",
-      "category": "AI·디지털",
-      "feedProvider": "bing",
-      "policyRelevance": 87,
-      "score": 80,
-      "snapshotDate": "2026-12-14"
-    },
-    {
-      "id": "06819dce9c86",
-      "title": "교총 설문 91.8% 국교위 해체 요구…교육정책 책임 일원화 촉구",
-      "url": "https://www.nbnnews.co.kr/news/articleView.html?idxno=1077143",
-      "source": "내외뉴스통신",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T02:25:00.000Z",
-      "description": "[내외뉴스통신] 박서영 기자한국교원단체총연합회(교총)가 국가교육위원회(국교위) 해체와 교육정책 결정 체계의 전면적인 개편을 촉구했다. 교총이 전국 유·초·중·고·대학 교원 및 교육행정직 4455명을 대상으로 실시한 긴급 인식조사 결과에 따르면, 응답자의 91.8%가 국교위 해체 또는 전면 재설계가 필요하다고 응답했다. 이는 교육 현장의 혼란을 줄이고 정책 ...",
-      "category": "교원·조직",
-      "feedProvider": "bing",
-      "policyRelevance": 75,
-      "score": 75,
-      "snapshotDate": "2026-12-14"
-    },
-    {
-      "id": "06819dce9c86",
-      "title": "교총 설문 91.8% 국교위 해체 요구…교육정책 책임 일원화 촉구",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RFplN0Jja3M4ekJNTkgwdU91UVA4bGFPbVJRbEpWNWVBRGxKZ3R6dEIxeUlEclVtYWdNVzkyM3Z0SUk5TVlyZWlzTHlCTDQ2a05NMTZZOC1DclZuRVkzYXM5VllOT0JaMEt1YWZR0gFwQVVfeXFMT2JLcE1ZaHJpVl85WHEtNlZXeVZFQnhtZXNHNWlOdXlrX1EwT2dMQk9KRmNhREJCNVBORDhZaWFlY0p4d0RBX3dRU2R4ZV8wRS1PRVBQWU00cFl2VGxXSkx4UVRNZHZvNFp5cVM3c2RieA?oc=5",
-      "source": "내외뉴스통신",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T01:16:47.000Z",
-      "description": "교총 설문 91.8% 국교위 해체 요구…교육정책 책임 일원화 촉구 내외뉴스통신",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2026-12-13"
-    },
-    {
-      "id": "132a9f289e0b",
-      "title": "교육부, 영유아 사교육 미디어 제작·송출 가이드라인 마련…과도한 조기교육 경쟁 막는다",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOU1FtUllEWGZRTEJjNXRmM3p6NWRJSkxob0NPMWsyY0hEekh0NEdka3JYU0p6VG5ET0FLVWczSlcxLXBlNUlZdUMzTTBHd2FLdTVUNFhTRUFjWHpWOHlfaUo3WEZSenRRdndsckNrM1M?oc=5",
-      "source": "한국강사신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T01:02:00.000Z",
-      "description": "교육부, 영유아 사교육 미디어 제작·송출 가이드라인 마련…과도한 조기교육 경쟁 막는다 한국강사신문",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2026-12-12"
-    },
-    {
-      "id": "6cacf15b8137",
-      "title": "[2027 정시] 대한민국 최초의 ‘1도 1국립대학’, 강원대 80년의 역사 위에 미래 100년의 길을 열다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBscElNb1IxOHJsdTZoR05TeTRRYnM3WmFSM3NqLUhDYlRiM3lHaXo4dlhpUklvTzJWbzZTT2tSTFJTd2NPYnV3MnZfMFB3cU1wWlFZZTRDb05rSVdnRGRYcGwwWlFiNVVWLWNsRg?oc=5",
-      "source": "유니메이트 알파",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T01:00:00.000Z",
-      "description": "[2027 정시] 대한민국 최초의 ‘1도 1국립대학’, 강원대 80년의 역사 위에 미래 100년의 길을 열다 유니메이트 알파",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-13"
-    },
-    {
-      "id": "6e70f7a76bbc",
-      "title": "수능 중대 부정행위 땐 10년간 응시 제한…국회 통과",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qUlVuNlVyRkVWWG1YQnZtMV9wWElmYmo5allYTzRFOVNzVWIzSWZsV283WVF1c2dlSnY1S0ZtRjJVSW9DNVZNNU0wODRaal95dml4ZXE1U0JlZE01TklSOF94S0VUZVJLc2FR?oc=5",
-      "source": "애드뉴스인천",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T00:55:00.000Z",
-      "description": "수능 중대 부정행위 땐 10년간 응시 제한…국회 통과 애드뉴스인천",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 66,
-      "snapshotDate": "2026-12-14"
-    },
-    {
-      "id": "30e60ce1735c",
-      "title": "백석대, 호서지역총장협의회 정기총회 개최…지역대학 공동 발전 모색 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5OY21PUWVoRHRMd0dKUmozc1h0UC1xUDFZckVER1dHMFBmX0hTRWVVdkJ4LTRCbnl1SHdnN01XM0ZTMDA?oc=5",
-      "source": "천안신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T00:49:07.000Z",
-      "description": "백석대, 호서지역총장협의회 정기총회 개최…지역대학 공동 발전 모색 > 뉴스 천안신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 52,
-      "score": 56,
-      "snapshotDate": "2026-12-14"
-    },
-    {
-      "id": "2d7523302703",
-      "title": "체육계 폭력·성폭력 예방 앞장 스포츠윤리센터, 교육부 장관 표창 수상... 맞춤형 윤리 교육 성과 인정",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%B2%B4%EC%9C%A1%EA%B3%84-%ED%8F%AD%EB%A0%A5-%EC%84%B1%ED%8F%AD%EB%A0%A5-%EC%98%88%EB%B0%A9-%EC%95%9E%EC%9E%A5-%EC%8A%A4%ED%8F%AC%EC%B8%A0%EC%9C%A4%EB%A6%AC%EC%84%BC%ED%84%B0-%EA%B5%90%EC%9C%A1%EB%B6%80-%EC%9E%A5%EA%B4%80-%ED%91%9C%EC%B0%BD-%EC%88%98%EC%83%81-%EB%A7%9E%EC%B6%A4%ED%98%95-%EC%9C%A4%EB%A6%AC-%EA%B5%90%EC%9C%A1-%EC%84%B1%EA%B3%BC-%EC%9D%B8%EC%A0%95/ar-AA2jkNS8",
-      "source": "머니투데이 on MSN",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T00:45:59.000Z",
-      "description": "스포츠윤리센터가 체육 현장의 폭력과 성폭력, 인권침해 예방을 위한 교육 확대에 기여한 공로를 인정받아 교육부 장관 표창을 받았다. 학생 선수부터 지도자, 심판, 학부모까지 교육 대상을 넓히고 온라인과 현장을 결합한 맞춤형 프로그램을 운영한 성과다. 문화체육관광부 산하 스포츠윤리센터는 11일 \"경북 경주시 더케이호텔에서 열린 제15회 대한민국 교육기부 대상 ...",
-      "category": "유·초중등",
-      "feedProvider": "bing",
-      "policyRelevance": 57,
-      "score": 59,
-      "snapshotDate": "2026-12-14"
     }
   ]
 }
