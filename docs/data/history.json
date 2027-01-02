@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:15:01.682Z",
+  "generatedAt": "2027-01-02T02:47:21.926Z",
   "retentionDays": 30,
   "days": [
     "2027-01-02",
@@ -32,6 +32,20 @@
     "2026-12-04"
   ],
   "items": [
+    {
+      "id": "7b0c49515fea",
+      "title": "세종시교육청 조직개편… 조직은 커졌지만 인력은 그대로",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10QUx5dkx1bExsZTZYMUUzN2luM2dic2daZWgtUDc2Xy1yV3djSkgwY3E5UjRtU2dnQUlqZjcxNXh2ZDFVd19nc1NiSnpncDR0UE1aRXhHX0h0WFRNS0l5aHUwOEl6UGcxdDVweHozTQ?oc=5",
+      "source": "내외일보",
+      "kind": "domestic",
+      "publishedAt": "2027-01-02T02:12:14.000Z",
+      "description": "세종시교육청 조직개편… 조직은 커졌지만 인력은 그대로 내외일보",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 65,
+      "score": 86,
+      "snapshotDate": "2027-01-02"
+    },
     {
       "id": "bca96ea43db0",
       "title": "청년·지역대학 지원 한데 묶는다…‘청년지역인재지원관’ 신설 등 교육부 조직개편",
@@ -72,6 +86,20 @@
       "feedProvider": "bing",
       "policyRelevance": 75,
       "score": 87,
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "4a7761f54b22",
+      "title": "일련의 새로운 교육 정책들이 2027년 1월부터 시행될 예정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZmdvRl82Qm9yNXB6eFlFXzZXS3B6QVBVQUxIRTRFc0JsckJGZ0tHeDFfNG1EWm9DenFJS2NtMXUwSWtZMzhTOHhHRmtodGJiNjlkTDZWeU96b0ZndU1NS1ZwOXljS1JjenBPOFlrSURFYnhZUkg5SGxnbHVyNlNLOGw1RkdRN1ZuVE1sSFU5UFI?oc=5",
+      "source": "Vietnam.vn",
+      "kind": "domestic",
+      "publishedAt": "2027-01-01T09:25:30.000Z",
+      "description": "일련의 새로운 교육 정책들이 2027년 1월부터 시행될 예정입니다. Vietnam.vn",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 42,
+      "score": 76,
       "snapshotDate": "2027-01-02"
     },
     {
@@ -311,7 +339,7 @@
       "policyRelevance": 69,
       "score": 68,
       "originalTitle": "Free daycare meals, free tuition at regional national universities: South Korea's education policy changes for 2027",
-      "titleKo": "무료 보육 식사, 지역 국립대학교 수업료 무료: 2027년 한국의 교육 정책 변화",
+      "titleKo": "무료 보육 식사, 지역 국립대학교 무료 수업: 2027년 한국의 교육 정책 변화",
       "summaryKo": "2027년이 단 하루 앞으로 다가온 가운데, 교육부는 새해에 교육 및 보육 정책을 대대적으로 확대할 예정이며, 이는 모든 ...",
       "snapshotDate": "2027-01-02"
     },
@@ -327,6 +355,20 @@
       "feedProvider": "google",
       "policyRelevance": 65,
       "score": 80,
+      "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "c28ad251de0f",
+      "title": "교사 체험학습 부담, 교육청이 나눠 진다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wY0Y2bVI2Z3poWkF4UGE0R3ZCbFBJelhqN09relpVdE0zc185YkEwX1JxemFIUDdjT21EckttalFYX1Z0bUk4OXlhWFYtU3pMdUVJTmJQbzI5clEyTDhLcEhabk05QdIBZkFVX3lxTE0wY0Y2bVI2Z3poWkF4UGE0R3ZCbFBJelhqN09relpVdE0zc185YkEwX1JxemFIUDdjT21EckttalFYX1Z0bUk4OXlhWFYtU3pMdUVJTmJQbzI5clEyTDhLcEhabk05QQ?oc=5",
+      "source": "동아일보",
+      "kind": "domestic",
+      "publishedAt": "2026-12-30T19:30:00.000Z",
+      "description": "교사 체험학습 부담, 교육청이 나눠 진다 동아일보",
+      "category": "교원·조직",
+      "feedProvider": "google",
+      "policyRelevance": 45,
+      "score": 63,
       "snapshotDate": "2027-01-02"
     },
     {
@@ -386,6 +428,20 @@
       "snapshotDate": "2027-01-02"
     },
     {
+      "id": "4368e883b13a",
+      "title": "인천교육청, 중고교 논·서술형 평가 30% 이상 확대 논의",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQdmhNb01XS1RmWkplYmt0LXc2TnI1Wi1pdFRhaDNndUFQbEVadUd2U3o2d1ZiRXFNekRFd0FJN2RYRUdscWc?oc=5",
+      "source": "경인미래신문",
+      "kind": "domestic",
+      "publishedAt": "2026-12-30T11:02:00.000Z",
+      "description": "인천교육청, 중고교 논·서술형 평가 30% 이상 확대 논의 경인미래신문",
+      "category": "기타",
+      "feedProvider": "google",
+      "policyRelevance": 47,
+      "score": 64,
+      "snapshotDate": "2027-01-02"
+    },
+    {
       "id": "6136346a3d4f",
       "title": "통합형 수능 체제 시작…경남은 학력·인성·AI 교육 강화",
       "url": "https://www.idomin.com/news/articleView.html?idxno=2023408",
@@ -441,7 +497,7 @@
       "score": 65,
       "originalTitle": "A year of education reforms: What changes did the Ministry of Education and Research implement in 2026?",
       "titleKo": "교육 개혁의 한 해: 2026년 교육부에서 시행한 변화는 무엇인가요?",
-      "summaryKo": "교육 개혁의 해: 2026년 교육연구부가 시행한 변화는 무엇인가? Moldova 1",
+      "summaryKo": "교육 개혁의 한 해: 2026년 교육연구부가 시행한 변화는 무엇인가요? Moldova 1",
       "snapshotDate": "2027-01-02"
     },
     {
@@ -515,6 +571,20 @@
       "snapshotDate": "2027-01-02"
     },
     {
+      "id": "5b466f933118",
+      "title": "[2026 교육계 연말결산] '수시 먹통·AI 커닝·대학가 총궐기'까지…대입 신뢰 흔들리고 캠퍼스 들끓었던 2026년 교육계",
+      "url": "https://www.msn.com/ko-kr/news/other/2026-%EA%B5%90%EC%9C%A1%EA%B3%84-%EC%97%B0%EB%A7%90%EA%B2%B0%EC%82%B0-%EC%88%98%EC%8B%9C-%EB%A8%B9%ED%86%B5-ai-%EC%BB%A4%EB%8B%9D-%EB%8C%80%ED%95%99%EA%B0%80-%EC%B4%9D%EA%B6%90%EA%B8%B0%EA%B9%8C%EC%A7%80-%EB%8C%80%EC%9E%85-%EC%8B%A0%EB%A2%B0-%ED%9D%94%EB%93%A4%EB%A6%AC%EA%B3%A0-%EC%BA%A0%ED%8D%BC%EC%8A%A4-%EB%93%A4%EB%81%93%EC%97%88%EB%8D%98-2026%EB%85%84-%EA%B5%90%EC%9C%A1%EA%B3%84/ar-AA2kzu88",
+      "source": "아주경제 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-30T03:53:00.000Z",
+      "description": "2026년 대한민국 교육계는 ‘공정’과 ‘신뢰’라는 두 기둥이 동시에 시험대에 오른 격동의 한 해였다. 가을 문턱에서 터진 대입 수시 원서접수 전산 ‘먹통’ 사태는 민관 공동 관리 체계의 허점을 고스란히 드러냈고, 겨울의 초입을 강타한 인공지능(AI) 부정행위 쇼크는 ...",
+      "category": "입시·사교육",
+      "feedProvider": "bing",
+      "policyRelevance": 40,
+      "score": 69,
+      "snapshotDate": "2027-01-02"
+    },
+    {
       "id": "ced012a25f1f",
       "title": "전북교육청 새 부교육감에 이강복 교육부 교원교육자치지원관… 석 달 공석 끝난다",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DX203NkRBeWF5Qm1kWVZBZVhoOU9jNG9BVE5Wb2JUZWR3OGNGZWhIY1N1bDlSM0g2cVByYkdJdkgxc09vSWtNR1prZWlNSnpNanNMdXVZRHF5NTZfQW5ILQ?oc=5",
@@ -539,8 +609,8 @@
       "category": "입시·사교육",
       "feedProvider": "google",
       "policyRelevance": 40,
-      "score": 69,
-      "snapshotDate": "2027-01-02"
+      "score": 79,
+      "snapshotDate": "2026-12-31"
     },
     {
       "id": "a503c84d665f",
@@ -726,7 +796,7 @@
     {
       "id": "ec25523fbd9a",
       "title": "[인터뷰] 권순기 경남교육감 \"기초학력·교권회복·AI교육에 정책역량 집중하겠다\"",
-      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EA%B6%8C%EC%88%9C%EA%B8%B0-%EA%B2%BD%EB%82%A8%EA%B5%90%EC%9C%A1%EA%B0%90-%EA%B8%B0%EC%B4%88%ED%95%99%EB%A0%A5-%EA%B5%90%EA%B6%8C%ED%9A%8C%EB%B3%B5-ai%EA%B5%90%EC%9C%A1%EC%97%90-%EC%A0%95%EC%B1%85%EC%97%AD%EB%9F%89-%EC%A7%91%EC%A4%91%ED%95%98%EA%B2%A0%EB%8B%A4/ar-AA2kyYNa",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EA%B6%8C%EC%88%9C%EA%B8%B0-%EA%B2%BD%EB%82%A8%EA%B5%90%EC%9C%A1%EA%B0%90-%EA%B8%B0%EC%B4%88%ED%95%99%EB%A0%A5-%EA%B5%90%EA%B6%8C%ED%9A%8C%EB%B3%B5-ai%EA%B5%90%EC%9C%A1%EC%97%90-%EC%A0%95%EC%B1%85%EC%97%AD%EB%9F%89-%EC%A7%91%EC%A4%91%ED%95%98%EA%B2%A0%EB%8B%A4/ar-AA2kyYNa",
       "source": "시대신문 on MSN",
       "kind": "domestic",
       "publishedAt": "2026-12-29T14:30:57.000Z",
@@ -736,6 +806,20 @@
       "policyRelevance": 87,
       "score": 80,
       "snapshotDate": "2027-01-02"
+    },
+    {
+      "id": "ec25523fbd9a",
+      "title": "[인터뷰] 권순기 경남교육감 \"기초학력·교권회복·AI교육에 정책역량 집중하겠다\"",
+      "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EA%B6%8C%EC%88%9C%EA%B8%B0-%EA%B2%BD%EB%82%A8%EA%B5%90%EC%9C%A1%EA%B0%90-%EA%B8%B0%EC%B4%88%ED%95%99%EB%A0%A5-%EA%B5%90%EA%B6%8C%ED%9A%8C%EB%B3%B5-ai%EA%B5%90%EC%9C%A1%EC%97%90-%EC%A0%95%EC%B1%85%EC%97%AD%EB%9F%89-%EC%A7%91%EC%A4%91%ED%95%98%EA%B2%A0%EB%8B%A4/ar-AA2kyYNa",
+      "source": "시대신문 on MSN",
+      "kind": "domestic",
+      "publishedAt": "2026-12-29T14:30:57.000Z",
+      "description": "권순기 경남도교육감이 취임 6개월을 맞았다. 권 교육감은 기존 교육정책의 성과를 계승하면서 기초학력 책임교육과 교권 회복, 인공지능(AI)·디지털 교육을 중심으로 경남교육의 변화를 추진하고 있다.취임 이후 교육행정의 방향을 학교 현장과 학생 성장에 맞추는 데 주력했으며 2027년 예산안에도 새로운 정책 기조를 반영했다. 시대신문과 경남언론협회 공동취재단은 ...",
+      "category": "AI·디지털",
+      "feedProvider": "bing",
+      "policyRelevance": 87,
+      "score": 90,
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "caf2a7fae6d4",
@@ -1210,8 +1294,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2027-01-01"
+      "score": 62,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "ff86581e8921",
@@ -1252,8 +1336,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2027-01-01"
+      "score": 62,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "4b9d5524f43a",
@@ -1266,8 +1350,8 @@
       "category": "교원·조직",
       "feedProvider": "google",
       "policyRelevance": 65,
-      "score": 72,
-      "snapshotDate": "2027-01-01"
+      "score": 62,
+      "snapshotDate": "2027-01-02"
     },
     {
       "id": "36fd23fb4459",
@@ -1406,7 +1490,7 @@
       "category": "AI·디지털",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2027-01-02"
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "9ae52cf3d999",
@@ -1419,7 +1503,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 99,
-      "snapshotDate": "2027-01-02"
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "0fea90d5c483",
@@ -1432,20 +1516,7 @@
       "category": "기타",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2027-01-02"
-    },
-    {
-      "id": "9eb1151f39dd",
-      "title": "2026년 국제교육교류 성과 한자리에, 유공자 표창 및 국제교육협력 우수사례 공유",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108189&lev=0&m=020402",
-      "source": "교육부",
-      "kind": "official",
-      "publishedAt": "2026-12-29T09:00:00+09:00",
-      "description": "교육부 공식 보도자료",
-      "category": "기타",
-      "policyRelevance": 100,
-      "score": 95,
-      "snapshotDate": "2027-01-02"
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "0420d0ccb995",
@@ -2135,7 +2206,7 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2027-01-02"
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "71f4074718c0",
@@ -2148,7 +2219,7 @@
       "category": "유·초중등",
       "policyRelevance": 100,
       "score": 95,
-      "snapshotDate": "2027-01-02"
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "09688b647da1",
@@ -2937,7 +3008,7 @@
       "category": "입시·사교육",
       "policyRelevance": 100,
       "score": 90,
-      "snapshotDate": "2027-01-02"
+      "snapshotDate": "2027-01-01"
     },
     {
       "id": "943af538c02e",
@@ -8365,76 +8436,6 @@
       "policyRelevance": 65,
       "score": 62,
       "snapshotDate": "2026-12-14"
-    },
-    {
-      "id": "702526039294",
-      "title": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5Za1JFRVpNQkM5dDlENkhMWXRLdWJpSlBvbDJzUkVVeHVYLXFPczhvR25CSmJaRWZvUFhyREZyM1pNbms?oc=5",
-      "source": "한국공공정책신문",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T04:18:51.000Z",
-      "description": "난민 청년 10명 중 1명만 대학 문턱 넘는다 — 유엔난민기구 에이밍 하이어와 한국 교육의 과제 한국공공정책신문",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-13"
-    },
-    {
-      "id": "caad5fcb96d1",
-      "title": "전자·통신기기와 인공지능 이용 대학수학능력시험 등 부정행위 응시자격 10년 정지 고등교육법 개정안 국회 통과",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHQ1FUZXhHNThWbktGNmM4QlZRYnk0dTdIcHFvUWwtT1M2V3Utb19XQ09ZU2s0dC1lN2xZZnF0bGNjOVRkRXlmZHp5NVJXNjJqcEZmSjYwRHdpOVhJRlBlVGFESQ?oc=5",
-      "source": "시사뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T03:43:52.000Z",
-      "description": "전자·통신기기와 인공지능 이용 대학수학능력시험 등 부정행위 응시자격 10년 정지 고등교육법 개정안 국회 통과 시사뉴스",
-      "category": "입시·사교육",
-      "feedProvider": "google",
-      "policyRelevance": 75,
-      "score": 67,
-      "snapshotDate": "2026-12-14"
-    },
-    {
-      "id": "7dbbe98b5775",
-      "title": "베트남 국회의장이 아스타나 강연장에서 열린 '젊은 세대와 양국 관계를 위한 제도적 비전의 연결' 행사에서 영예를 안았습니다.",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVTJxZEh3X25uV1FBcnM5dzV4TlNJejNDTFFPQlhYM0ZEYk9kSmhMcnZPUElQV0VxYURJNGlEWlQtNFZVS0dfV1ZjZ1gybkI1XzlZRURDNWhpYy1LLVdIcHoyUmtGNWRvX0FSQlBkOFo2WE5Od2dpWndCQVdfYW9hUTNTVU5kSjV6TTlnMmdBQnc4SGZsZU8xRUMycV85enBmVVFsZkdKTjdoTnpkWVg2VEx6N3YtVXlJVzdvYjlJWjVINzJVS1F4UEZTMVA4SDlyTmw1bElDNjdYVkNkYk9sOVpobWNRVHc?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T03:38:06.000Z",
-      "description": "베트남 국회의장이 아스타나 강연장에서 열린 '젊은 세대와 양국 관계를 위한 제도적 비전의 연결' 행사에서 영예를 안았습니다. Vietnam.vn",
-      "category": "기타",
-      "feedProvider": "google",
-      "policyRelevance": 65,
-      "score": 62,
-      "snapshotDate": "2026-12-14"
-    },
-    {
-      "id": "2ebc3910c4b1",
-      "title": "거점국립대 교수들 근시안적 교육정책 폐기하라…서울대 10개 만들기 전면 재검토 촉구",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LTC1KSGRtN1o0S2VrYnFVcjkzalBjcGZoNlZsVW9CQmtRRmVTdjN4OThCdk1WS2tnTEpyTThmcmhsYUR2SnZNNmJVWl9FMW42WlJwQTFIQmxpd9IBWEFVX3lxTE9tYVhaSTJ1Q2JSak1SUDNoMkZyNGM2TWIweUltU3RtYkdOQmlMZndEN0I1Vnlxb2JlbTRXY2lXTmxZWUptaXVvY0J2LU1aVERMaDJ1RGJKYk0?oc=5",
-      "source": "아주경제",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T03:20:14.000Z",
-      "description": "거점국립대 교수들 근시안적 교육정책 폐기하라…서울대 10개 만들기 전면 재검토 촉구 아주경제",
-      "category": "고등교육",
-      "feedProvider": "google",
-      "policyRelevance": 40,
-      "score": 61,
-      "snapshotDate": "2026-12-13"
-    },
-    {
-      "id": "49d5b647c3ba",
-      "title": "대한민국교육감협의회, 시·도교육청의 국제교류 역량을 잇고 글로벌 교육협력의 새로운 방향 제시",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZDN4OFUzUHE2Z1luVVp4d2l4d0hBaTZsMWFNclFOdVVNZWtWei1BU0Z0WlREZ3lieWFSTV9UU051YmNzd2JXajFrT3QwcHZqbllZWWROYXAwZXNGSThUajRzNG9PT1VVRkNzYjd3?oc=5",
-      "source": "하나뉴스",
-      "kind": "domestic",
-      "publishedAt": "2026-12-11T03:06:28.000Z",
-      "description": "대한민국교육감협의회, 시·도교육청의 국제교류 역량을 잇고 글로벌 교육협력의 새로운 방향 제시 하나뉴스",
-      "category": "교원·조직",
-      "feedProvider": "google",
-      "policyRelevance": 47,
-      "score": 64,
-      "snapshotDate": "2026-12-13"
     }
   ]
 }
